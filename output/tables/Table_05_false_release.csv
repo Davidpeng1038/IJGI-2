@@ -1,0 +1,17 @@
+﻿Scenario,Rounds,Labels per round,False-release rate,Bound
+"Independent normal errors, normal quantile",1,100,0.052,–
+Independent normal errors,1,100,0.052,0.050
+Independent normal errors,3,100,0.049,0.050
+Independent normal errors,5,100,0.050,0.050
+Drift equal to a bound of 0.05,3,150,0.049,0.050
+"30 labels, normal quantile",3,30,0.062,–
+30 labels,3,30,0.050,0.050
+"Within-address correlation 0.3, corrected",3,100,0.049,0.050
+"Within-address correlation 0.3, ignored",3,100,0.090,–
+"Project-level correlation 0.05, ignored",3,100,0.111,–
+"Project-level correlation 0.10, ignored",3,100,0.172,–
+"Heavy-tailed errors, t_3",3,100,0.045,–
+"Drift of 0.10, bound set to 0",3,100,1.000,–
+"Same drift, included in the bound",3,100,0.048,0.050
+"Bound exceeded with probability 0.10, in all rounds together",3,100,0.145,0.150
+"Bound exceeded with probability 0.10, rounds independent",3,100,0.311,0.321

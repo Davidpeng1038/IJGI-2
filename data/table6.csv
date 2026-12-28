@@ -1,0 +1,17 @@
+price,drift_bound,delta,released,miscalibrated,evaluable,rounds,coverage_pct,drift_pp
+nominal,d_pred,0.1,0,0,0,0,,
+deflated,d_pred,0.1,0,0,0,0,,
+nominal,d_pred,0.2,0,0,0,0,,
+deflated,d_pred,0.2,0,0,0,0,,
+nominal,d90,0.1,0,0,0,0,,
+deflated,d90,0.1,0,0,0,0,,
+nominal,d90,0.2,0,0,0,0,,
+deflated,d90,0.2,0,0,0,0,,
+nominal,median,0.1,0,0,0,0,,
+deflated,median,0.1,0,0,0,0,,
+nominal,median,0.2,5,5,5,21,19.047619047619047,-25.408421598468827
+deflated,median,0.2,7,3,7,36,75.0,-8.053219966416517
+nominal,zero,0.1,29,15,29,91,18.681318681318682,-16.607941382330456
+deflated,zero,0.1,33,9,33,89,31.46067415730337,-4.070156960216891
+nominal,zero,0.2,36,18,35,175,33.714285714285715,-15.237093028325264
+deflated,zero,0.2,36,10,36,167,52.09580838323353,-3.2632303007918577

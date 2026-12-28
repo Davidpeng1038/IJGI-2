@@ -1,0 +1,66 @@
+﻿item,quantity,manuscript,this_run
+Data,Sales after filtering,299093,299093
+Data,Addresses,38529,38529
+Data,Repeated records,2216,2216
+Table 4,Audits with level calibration (of 260),142,149
+Table 4,Audits with empirical Bayes (of 260),118,111
+Table 4,sigma_w minimum,0.21,0.231
+Table 4,sigma_w maximum,0.38,0.444
+Table 4,rho_c minimum,0.61,0.735
+Table 4,rho_c maximum,0.84,0.888
+Table 5,Rate: 3 rounds of 100 labels,0.049,0.049
+Table 5,Rate: within-address correlation ignored,0.091,0.090
+Table 5,Rate: project correlation 0.05 ignored,0.111,0.111
+Table 5,Rate: bound exceeded in all rounds together,0.145,0.145
+Table 5,Rate: bound exceeded independently,0.301,0.311
+Section 4.2,Default audits returning Observe (of 260),260,260
+Section 4.2,Smallest 90th-percentile statistic,0.15,0.150
+Section 4.2,Largest 90th-percentile statistic,0.39,0.388
+Figure 3a,"p90 absolute change, nominal, 6 months",0.12,0.124
+Figure 3a,"p90 absolute change, nominal, 30 months",0.29,0.294
+Figure 3a,"p90 absolute change, deflated, 6 months",0.11,0.121
+Figure 3a,"p90 absolute change, deflated, 30 months",0.17,0.214
+Figure 3a,"Mean change at 30 months, nominal (pp)",-17.7,-17.0
+Figure 3a,"Mean change at 30 months, deflated (pp)",-2.9,-2.3
+Table 6,"Nominal, d=0, delta=0.10: released",30,29
+Table 6,"Nominal, d=0, delta=0.10: miscalibrated",13,15
+Table 6,"Nominal, d=0, delta=0.10: coverage (%)",22.7,18.7
+Table 6,"Nominal, d=0, delta=0.10: drift (pp)",-14.8,-16.6
+Table 6,"Deflated, d=0, delta=0.10: released",32,33
+Table 6,"Deflated, d=0, delta=0.10: miscalibrated",8,9
+Table 6,"Deflated, d=0, delta=0.10: coverage (%)",37.8,31.5
+Table 6,"Deflated, d=0, delta=0.10: drift (pp)",-3.0,-4.1
+Figure 4,Nominal: 90th percentile exceeded (of 117),40,38 (of 117)
+Figure 4,Deflated: 90th percentile exceeded (of 117),23,23 (of 117)
+Figure 4,Nominal: d_pred exceeded (of 49),1,5 (of 49)
+Figure 4,Deflated: d_pred exceeded (of 49),2,2 (of 49)
+Table 7,Nominal share (%): uncal,54.6,52.1
+Table 7,Nominal share (%): cal,42.7,42.7
+Table 7,Nominal share (%): probe,43.4,41.9
+Table 7,Nominal share (%): one_round,38.7,39.6
+Table 7,Nominal share (%): bias_only,39.4,40.7
+Table 7,Nominal share (%): dmva,43.3,51.7
+Table 7,Deflated share (%): uncal,61.3,63.0
+Table 7,Deflated share (%): cal,25.6,32.5
+Table 7,Deflated share (%): probe,21.7,29.6
+Table 7,Deflated share (%): one_round,22.8,34.5
+Table 7,Deflated share (%): bias_only,23.3,35.7
+Table 7,Deflated share (%): dmva,25.0,27.3
+Table 7,Nominal: DMVA minus probe (pp),-0.1,9.8
+Table 7,Deflated: DMVA minus probe (pp),3.3,-2.4
+Table 8,"All units, regional: d below tau",7,38
+Table 8,"All units, regional: exceeded (of 111)",2,6 (of 113)
+Table 8,"All units, regional: released",0,0
+Table 8,"All units, national: released",0,0
+Table 8,"All units, none: released",0,0
+Table 8,"Active, regional: released",1,2
+Table 8,"Active, national: released",2,0
+Table 8,"Active, none: released",2,0
+Table 9,Nominal: Release / O2 / O3-O4 unit-dates,30 / 57 / 30,29 / 70 / 18
+Table 9,Deflated: Release / O2 / O3-O4 unit-dates,32 / 59 / 26,33 / 70 / 14
+Table 10,Difference: Reference run,-0.1,9.8
+Table 10,Difference: No source sales within 10 km of the hub,6.2,5.9
+Table 10,Difference: No business density,7.1,13.9
+Table 10,"Difference: No city, district or hub identifiers",-1.4,3.7
+Table 10,Difference: Probe ends 60 days before the cut-off,2.1,5.0
+Table 10,Difference: Probe at random from the preceding 12 months (one draw),-3.1,14.1

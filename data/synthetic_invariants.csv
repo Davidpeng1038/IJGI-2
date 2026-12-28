@@ -1,0 +1,10 @@
+safeguard_disabled,inputs,release,observe,inputs_with_violation
+None (complete program),20000,11449,8551,0
+probe,4000,3145,855,3145
+late,4000,3191,809,1048
+size,4000,3112,888,797
+record,4000,1975,2025,0
+address,4000,3184,816,1055
+sealed,4000,3127,873,1880
+se,4000,4000,0,4000
+record + address,4000,3158,842,1506

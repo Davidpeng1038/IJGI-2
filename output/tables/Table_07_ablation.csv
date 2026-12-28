@@ -1,0 +1,8 @@
+﻿Rule,Labels,Nominal,Share,NB(2),Deflated,Share ,NB(2) 
+"Release all, uncalibrated",0,57/62,52.1%,−67,44/75,63.0%,−106
+Release all after 30-label calibration,30,67/50,42.7%,−33,79/38,32.5%,3
+Single-round probe (30 + 10 labels),40,61/44,41.9%,−27,76/32,29.6%,12
+One round with DMVA-sized V and sampling margin,139–140,32/21,39.6%,−10,36/19,34.5%,−2
+"Several rounds, bias gate only",141–144,32/22,40.7%,−12,36/20,35.7%,−4
+"DMVA (bias, Q and S gates)",173–182,14/15,51.7%,−16,24/9,27.3%,6
+Always Observe,–,0/0,–,0,0/0,–,0

@@ -1,0 +1,204 @@
+
+=== Data preparation
+                                step  records
+                         Raw records   303607
+Positive land and main building area   302478
+    Unit price at least NT$10,000/m2   302325
+       Dated August 2012 to May 2026   301410
+    Within 10 km of the assigned hub   299093
+    (6 s)
+
+=== Source models
+models: all predictions cached
+    (2 s)
+
+=== Audits
+  Stage A done
+  audits done: 3640 checked, 0 violations
+  short horizon: regional index done
+  short horizon: national index done
+  short horizon: none index done
+  robustness: Reference run
+  robustness: No source sales within 10 km of the hub
+  robustness: No business density
+  robustness: No city, district or hub identifiers
+  robustness: Probe ends 60 days before the cut-off
+  robustness: Random probe, draw 1
+  robustness: Random probe, draw 2
+  robustness: Random probe, draw 3
+  robustness: Random probe, draw 4
+  robustness: Random probe, draw 5
+  robustness: Random probe, draw 6
+  robustness: Random probe, draw 7
+  robustness: Random probe, draw 8
+  robustness: Random probe, draw 9
+  robustness: Random probe, draw 10
+  robustness: Random probe, draw 11
+  robustness: Random probe, draw 12
+  robustness: Random probe, draw 13
+  robustness: Random probe, draw 14
+  robustness: Random probe, draw 15
+  robustness: Random probe, draw 16
+  robustness: Random probe, draw 17
+  robustness: Random probe, draw 18
+  robustness: Random probe, draw 19
+  robustness: Random probe, draw 20
+    (843 s)
+
+=== Synthetic tests (used by Tables 3 and 5)
+  table 5: Independent normal errors, normal quantile: 0.052
+  table 5: Independent normal errors: 0.052
+  table 5: Independent normal errors: 0.049
+  table 5: Independent normal errors: 0.050
+  table 5: Drift equal to a bound of 0.05: 0.049
+  table 5: 30 labels, normal quantile: 0.062
+  table 5: 30 labels: 0.050
+  table 5: Within-address correlation 0.3, corrected: 0.049
+  table 5: Within-address correlation 0.3, ignored: 0.090
+  table 5: Project-level correlation 0.05, ignored: 0.111
+  table 5: Project-level correlation 0.10, ignored: 0.172
+  table 5: Heavy-tailed errors, t3: 0.045
+  table 5: Drift of 0.10, bound set to 0: 1.000
+  table 5: Same drift, included in the bound: 0.048
+  table 5: Bound exceeded with probability 0.10, in all rounds together: 0.145
+  table 5: Bound exceeded with probability 0.10, rounds independent: 0.311
+     safeguard_disabled  inputs  release  observe  inputs_with_violation
+None (complete program)   20000    11449     8551                      0
+                  probe    4000     3145      855                   3145
+                   late    4000     3191      809                   1048
+                   size    4000     3112      888                    797
+                 record    4000     1975     2025                      0
+                address    4000     3184      816                   1055
+                 sealed    4000     3127      873                   1880
+                     se    4000     4000        0                   4000
+       record + address    4000     3158      842                   1506
+  table: Table_05_false_release
+
+=== 2.3  Release Decisions and Risk Control: Table 1
+  table: Table_01_approaches
+    (0 s)
+
+=== 3.2  Algorithm: Figure 1, Table 2
+  figure: Figure_01_algorithm
+  table: Table_02_label_roles
+    (1 s)
+
+=== 3.7  Data: Figure 2
+  figure: Figure_02_map
+    (0 s)
+
+=== 3.8  Control of Data Leakage: Table 3
+  table: Table_03_leakage
+    (1 s)
+
+=== 3.9  Reference Run and Settings: Table 4
+  table: Table_04_settings
+    (0 s)
+
+=== 4.1  Synthetic Tests: Table 5
+     safeguard_disabled  inputs  release  observe  inputs_with_violation
+None (complete program)   20000    11449     8551                      0
+                  probe    4000     3145      855                   3145
+                   late    4000     3191      809                   1048
+                   size    4000     3112      888                    797
+                 record    4000     1975     2025                      0
+                address    4000     3184      816                   1055
+                 sealed    4000     3127      873                   1880
+                     se    4000     4000        0                   4000
+       record + address    4000     3158      842                   1506
+  table: Table_05_false_release
+    (0 s)
+
+=== 4.2  H1: Figure 3, Table 6, Figure 4
+  figure: Figure_03_drift_and_labels
+  table: Table_06_drift_bounds
+  figure: Figure_04_h2_test
+    (1 s)
+
+=== 4.4  Which Components Changed the Result: Table 7, Figure 5
+  table: Table_07_ablation
+  figure: Figure_05_release_rules
+    (1 s)
+
+=== 4.5  A Deployment Setting in Which Release Is Possible: Table 8
+  table: Table_08_short_horizon
+    (0 s)
+
+=== 4.6  What Observe Reveals: Table 9
+  table: Table_09_observe
+    (0 s)
+
+=== 4.7  Geographic Independence and Robustness: Table 10
+  table: Table_10_robustness
+    (0 s)
+
+=== Comparison with the values printed in the manuscript
+       item                                                            quantity   manuscript     this_run
+       Data                                               Sales after filtering       299093       299093
+       Data                                                           Addresses        38529        38529
+       Data                                                    Repeated records         2216         2216
+    Table 4                              Audits with level calibration (of 260)          142          149
+    Table 4                                Audits with empirical Bayes (of 260)          118          111
+    Table 4                                                     sigma_w minimum         0.21        0.231
+    Table 4                                                     sigma_w maximum         0.38        0.444
+    Table 4                                                       rho_c minimum         0.61        0.735
+    Table 4                                                       rho_c maximum         0.84        0.888
+    Table 5                                        Rate: 3 rounds of 100 labels        0.049        0.049
+    Table 5                            Rate: within-address correlation ignored        0.091        0.090
+    Table 5                              Rate: project correlation 0.05 ignored        0.111        0.111
+    Table 5                         Rate: bound exceeded in all rounds together        0.145        0.145
+    Table 5                                  Rate: bound exceeded independently        0.301        0.311
+Section 4.2                           Default audits returning Observe (of 260)          260          260
+Section 4.2                                  Smallest 90th-percentile statistic         0.15        0.150
+Section 4.2                                   Largest 90th-percentile statistic         0.39        0.388
+  Figure 3a                              p90 absolute change, nominal, 6 months         0.12        0.124
+  Figure 3a                             p90 absolute change, nominal, 30 months         0.29        0.294
+  Figure 3a                             p90 absolute change, deflated, 6 months         0.11        0.121
+  Figure 3a                            p90 absolute change, deflated, 30 months         0.17        0.214
+  Figure 3a                              Mean change at 30 months, nominal (pp)        -17.7        -17.0
+  Figure 3a                             Mean change at 30 months, deflated (pp)         -2.9         -2.3
+    Table 6                                  Nominal, d=0, delta=0.10: released           30           29
+    Table 6                             Nominal, d=0, delta=0.10: miscalibrated           13           15
+    Table 6                              Nominal, d=0, delta=0.10: coverage (%)         22.7         18.7
+    Table 6                                Nominal, d=0, delta=0.10: drift (pp)        -14.8        -16.6
+    Table 6                                 Deflated, d=0, delta=0.10: released           32           33
+    Table 6                            Deflated, d=0, delta=0.10: miscalibrated            8            9
+    Table 6                             Deflated, d=0, delta=0.10: coverage (%)         37.8         31.5
+    Table 6                               Deflated, d=0, delta=0.10: drift (pp)         -3.0         -4.1
+   Figure 4                          Nominal: 90th percentile exceeded (of 117)           40  38 (of 117)
+   Figure 4                         Deflated: 90th percentile exceeded (of 117)           23  23 (of 117)
+   Figure 4                                    Nominal: d_pred exceeded (of 49)            1    5 (of 49)
+   Figure 4                                   Deflated: d_pred exceeded (of 49)            2    2 (of 49)
+    Table 7                                            Nominal share (%): uncal         54.6         52.1
+    Table 7                                              Nominal share (%): cal         42.7         42.7
+    Table 7                                            Nominal share (%): probe         43.4         41.9
+    Table 7                                        Nominal share (%): one_round         38.7         39.6
+    Table 7                                        Nominal share (%): bias_only         39.4         40.7
+    Table 7                                             Nominal share (%): dmva         43.3         51.7
+    Table 7                                           Deflated share (%): uncal         61.3         63.0
+    Table 7                                             Deflated share (%): cal         25.6         32.5
+    Table 7                                           Deflated share (%): probe         21.7         29.6
+    Table 7                                       Deflated share (%): one_round         22.8         34.5
+    Table 7                                       Deflated share (%): bias_only         23.3         35.7
+    Table 7                                            Deflated share (%): dmva         25.0         27.3
+    Table 7                                      Nominal: DMVA minus probe (pp)         -0.1          9.8
+    Table 7                                     Deflated: DMVA minus probe (pp)          3.3         -2.4
+    Table 8                                    All units, regional: d below tau            7           38
+    Table 8                              All units, regional: exceeded (of 111)            2   6 (of 113)
+    Table 8                                       All units, regional: released            0            0
+    Table 8                                       All units, national: released            0            0
+    Table 8                                           All units, none: released            0            0
+    Table 8                                          Active, regional: released            1            2
+    Table 8                                          Active, national: released            2            0
+    Table 8                                              Active, none: released            2            0
+    Table 9                            Nominal: Release / O2 / O3-O4 unit-dates 30 / 57 / 30 29 / 70 / 18
+    Table 9                           Deflated: Release / O2 / O3-O4 unit-dates 32 / 59 / 26 33 / 70 / 14
+   Table 10                                           Difference: Reference run         -0.1          9.8
+   Table 10                 Difference: No source sales within 10 km of the hub          6.2          5.9
+   Table 10                                     Difference: No business density          7.1         13.9
+   Table 10                    Difference: No city, district or hub identifiers         -1.4          3.7
+   Table 10                   Difference: Probe ends 60 days before the cut-off          2.1          5.0
+   Table 10 Difference: Probe at random from the preceding 12 months (one draw)         -3.1         14.1
+    (0 s)
+
+Done. See output/figures and output/tables.

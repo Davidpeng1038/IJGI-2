@@ -1,0 +1,3121 @@
+price,cutoff,hub,drift,delta,decision,code,bias,n_sealed
+nominal,2019-04-11,Songzhu,d_pred,0.1,Observe,O1,,7039
+nominal,2019-04-11,Songzhu,d_pred,0.15,Observe,O1,,7039
+nominal,2019-04-11,Songzhu,d_pred,0.2,Observe,O1,,7039
+nominal,2019-04-11,Songzhu,d90,0.1,Observe,O1,,7039
+nominal,2019-04-11,Songzhu,d90,0.15,Observe,O1,,7039
+nominal,2019-04-11,Songzhu,d90,0.2,Observe,O2,,7039
+nominal,2019-04-11,Songzhu,median,0.1,Observe,O1,,7039
+nominal,2019-04-11,Songzhu,median,0.15,Observe,O1,,7039
+nominal,2019-04-11,Songzhu,median,0.2,Observe,O2,,7039
+nominal,2019-04-11,Songzhu,zero,0.1,Release,,-0.2900818932195939,7039
+nominal,2019-04-11,Songzhu,zero,0.15,Release,,-0.2900818932195939,7039
+nominal,2019-04-11,Songzhu,zero,0.2,Release,,-0.2900818932195939,7039
+nominal,2019-04-11,Taoyuan,d_pred,0.1,Observe,O1,,5913
+nominal,2019-04-11,Taoyuan,d_pred,0.15,Observe,O1,,5913
+nominal,2019-04-11,Taoyuan,d_pred,0.2,Observe,O1,,5913
+nominal,2019-04-11,Taoyuan,d90,0.1,Observe,O1,,5913
+nominal,2019-04-11,Taoyuan,d90,0.15,Observe,O1,,5913
+nominal,2019-04-11,Taoyuan,d90,0.2,Observe,O1,,5913
+nominal,2019-04-11,Taoyuan,median,0.1,Observe,O1,,5913
+nominal,2019-04-11,Taoyuan,median,0.15,Observe,O1,,5913
+nominal,2019-04-11,Taoyuan,median,0.2,Observe,O2,,5913
+nominal,2019-04-11,Taoyuan,zero,0.1,Release,,-0.24399482443146434,5913
+nominal,2019-04-11,Taoyuan,zero,0.15,Observe,O3,,5913
+nominal,2019-04-11,Taoyuan,zero,0.2,Observe,O3,,5913
+nominal,2019-04-11,Fu Jen University,d_pred,0.1,Observe,O1,,2454
+nominal,2019-04-11,Fu Jen University,d_pred,0.15,Observe,O1,,2454
+nominal,2019-04-11,Fu Jen University,d_pred,0.2,Observe,O1,,2454
+nominal,2019-04-11,Fu Jen University,d90,0.1,Observe,O1,,2454
+nominal,2019-04-11,Fu Jen University,d90,0.15,Observe,O1,,2454
+nominal,2019-04-11,Fu Jen University,d90,0.2,Observe,O1,,2454
+nominal,2019-04-11,Fu Jen University,median,0.1,Observe,O1,,2454
+nominal,2019-04-11,Fu Jen University,median,0.15,Observe,O2,,2454
+nominal,2019-04-11,Fu Jen University,median,0.2,Observe,O2,,2454
+nominal,2019-04-11,Fu Jen University,zero,0.1,Release,,-0.2686192321204687,2454
+nominal,2019-04-11,Fu Jen University,zero,0.15,Release,,-0.26155484641889165,2454
+nominal,2019-04-11,Fu Jen University,zero,0.2,Release,,-0.26476764729343466,2454
+nominal,2019-04-11,Hsinchu,d_pred,0.1,Observe,O1,,4700
+nominal,2019-04-11,Hsinchu,d_pred,0.15,Observe,O1,,4700
+nominal,2019-04-11,Hsinchu,d_pred,0.2,Observe,O1,,4700
+nominal,2019-04-11,Hsinchu,d90,0.1,Observe,O1,,4700
+nominal,2019-04-11,Hsinchu,d90,0.15,Observe,O1,,4700
+nominal,2019-04-11,Hsinchu,d90,0.2,Observe,O1,,4700
+nominal,2019-04-11,Hsinchu,median,0.1,Observe,O1,,4700
+nominal,2019-04-11,Hsinchu,median,0.15,Observe,O1,,4700
+nominal,2019-04-11,Hsinchu,median,0.2,Observe,O2,,4700
+nominal,2019-04-11,Hsinchu,zero,0.1,Release,,-0.31094216819829623,4700
+nominal,2019-04-11,Hsinchu,zero,0.15,Observe,O4,,4700
+nominal,2019-04-11,Hsinchu,zero,0.2,Release,,-0.33682474702732507,4700
+nominal,2019-04-11,Banqiao,d_pred,0.1,Observe,O1,,2335
+nominal,2019-04-11,Banqiao,d_pred,0.15,Observe,O1,,2335
+nominal,2019-04-11,Banqiao,d_pred,0.2,Observe,O1,,2335
+nominal,2019-04-11,Banqiao,d90,0.1,Observe,O1,,2335
+nominal,2019-04-11,Banqiao,d90,0.15,Observe,O1,,2335
+nominal,2019-04-11,Banqiao,d90,0.2,Observe,O1,,2335
+nominal,2019-04-11,Banqiao,median,0.1,Observe,O1,,2335
+nominal,2019-04-11,Banqiao,median,0.15,Observe,O2,,2335
+nominal,2019-04-11,Banqiao,median,0.2,Observe,O3,,2335
+nominal,2019-04-11,Banqiao,zero,0.1,Observe,O3,,2335
+nominal,2019-04-11,Banqiao,zero,0.15,Observe,O3,,2335
+nominal,2019-04-11,Banqiao,zero,0.2,Observe,O3,,2335
+nominal,2019-04-11,Wenxin Forest Park,d_pred,0.1,Observe,O1,,1382
+nominal,2019-04-11,Wenxin Forest Park,d_pred,0.15,Observe,O1,,1382
+nominal,2019-04-11,Wenxin Forest Park,d_pred,0.2,Observe,O1,,1382
+nominal,2019-04-11,Wenxin Forest Park,d90,0.1,Observe,O1,,1382
+nominal,2019-04-11,Wenxin Forest Park,d90,0.15,Observe,O1,,1382
+nominal,2019-04-11,Wenxin Forest Park,d90,0.2,Observe,O1,,1382
+nominal,2019-04-11,Wenxin Forest Park,median,0.1,Observe,O1,,1382
+nominal,2019-04-11,Wenxin Forest Park,median,0.15,Observe,O2,,1382
+nominal,2019-04-11,Wenxin Forest Park,median,0.2,Observe,O2,,1382
+nominal,2019-04-11,Wenxin Forest Park,zero,0.1,Release,,-0.23540022410764042,1382
+nominal,2019-04-11,Wenxin Forest Park,zero,0.15,Release,,-0.23540022410764042,1382
+nominal,2019-04-11,Wenxin Forest Park,zero,0.2,Release,,-0.23540022410764042,1382
+nominal,2019-04-11,Zuoying,d_pred,0.1,Observe,O1,,1805
+nominal,2019-04-11,Zuoying,d_pred,0.15,Observe,O1,,1805
+nominal,2019-04-11,Zuoying,d_pred,0.2,Observe,O1,,1805
+nominal,2019-04-11,Zuoying,d90,0.1,Observe,O1,,1805
+nominal,2019-04-11,Zuoying,d90,0.15,Observe,O1,,1805
+nominal,2019-04-11,Zuoying,d90,0.2,Observe,O1,,1805
+nominal,2019-04-11,Zuoying,median,0.1,Observe,O1,,1805
+nominal,2019-04-11,Zuoying,median,0.15,Observe,O1,,1805
+nominal,2019-04-11,Zuoying,median,0.2,Observe,O2,,1805
+nominal,2019-04-11,Zuoying,zero,0.1,Release,,-0.30481642780765406,1805
+nominal,2019-04-11,Zuoying,zero,0.15,Release,,-0.30481642780765406,1805
+nominal,2019-04-11,Zuoying,zero,0.2,Observe,O3,,1805
+nominal,2019-04-11,Kaohsiung,d_pred,0.1,Observe,O1,,1605
+nominal,2019-04-11,Kaohsiung,d_pred,0.15,Observe,O1,,1605
+nominal,2019-04-11,Kaohsiung,d_pred,0.2,Observe,O1,,1605
+nominal,2019-04-11,Kaohsiung,d90,0.1,Observe,O1,,1605
+nominal,2019-04-11,Kaohsiung,d90,0.15,Observe,O1,,1605
+nominal,2019-04-11,Kaohsiung,d90,0.2,Observe,O1,,1605
+nominal,2019-04-11,Kaohsiung,median,0.1,Observe,O1,,1605
+nominal,2019-04-11,Kaohsiung,median,0.15,Observe,O2,,1605
+nominal,2019-04-11,Kaohsiung,median,0.2,Observe,O2,,1605
+nominal,2019-04-11,Kaohsiung,zero,0.1,Release,,-0.15272301849095749,1605
+nominal,2019-04-11,Kaohsiung,zero,0.15,Release,,-0.1277945210899439,1605
+nominal,2019-04-11,Kaohsiung,zero,0.2,Release,,-0.12844984946305943,1605
+nominal,2019-04-11,Taichung,d_pred,0.1,Observe,O1,,1056
+nominal,2019-04-11,Taichung,d_pred,0.15,Observe,O1,,1056
+nominal,2019-04-11,Taichung,d_pred,0.2,Observe,O1,,1056
+nominal,2019-04-11,Taichung,d90,0.1,Observe,O1,,1056
+nominal,2019-04-11,Taichung,d90,0.15,Observe,O1,,1056
+nominal,2019-04-11,Taichung,d90,0.2,Observe,O1,,1056
+nominal,2019-04-11,Taichung,median,0.1,Observe,O1,,1056
+nominal,2019-04-11,Taichung,median,0.15,Observe,O1,,1056
+nominal,2019-04-11,Taichung,median,0.2,Observe,O1,,1056
+nominal,2019-04-11,Taichung,zero,0.1,Observe,O2,,1056
+nominal,2019-04-11,Taichung,zero,0.15,Observe,O2,,1056
+nominal,2019-04-11,Taichung,zero,0.2,Release,,-0.34368244674592374,1056
+nominal,2019-04-11,Yingge,d_pred,0.1,Observe,O1,,1396
+nominal,2019-04-11,Yingge,d_pred,0.15,Observe,O1,,1396
+nominal,2019-04-11,Yingge,d_pred,0.2,Observe,O1,,1396
+nominal,2019-04-11,Yingge,d90,0.1,Observe,O1,,1396
+nominal,2019-04-11,Yingge,d90,0.15,Observe,O1,,1396
+nominal,2019-04-11,Yingge,d90,0.2,Observe,O1,,1396
+nominal,2019-04-11,Yingge,median,0.1,Observe,O1,,1396
+nominal,2019-04-11,Yingge,median,0.15,Observe,O2,,1396
+nominal,2019-04-11,Yingge,median,0.2,Observe,O2,,1396
+nominal,2019-04-11,Yingge,zero,0.1,Observe,O2,,1396
+nominal,2019-04-11,Yingge,zero,0.15,Release,,-0.16487570543636812,1396
+nominal,2019-04-11,Yingge,zero,0.2,Release,,-0.16838608292148144,1396
+nominal,2019-04-11,Nangang,d_pred,0.1,Observe,O1,,843
+nominal,2019-04-11,Nangang,d_pred,0.15,Observe,O1,,843
+nominal,2019-04-11,Nangang,d_pred,0.2,Observe,O1,,843
+nominal,2019-04-11,Nangang,d90,0.1,Observe,O1,,843
+nominal,2019-04-11,Nangang,d90,0.15,Observe,O1,,843
+nominal,2019-04-11,Nangang,d90,0.2,Observe,O1,,843
+nominal,2019-04-11,Nangang,median,0.1,Observe,O1,,843
+nominal,2019-04-11,Nangang,median,0.15,Observe,O2,,843
+nominal,2019-04-11,Nangang,median,0.2,Observe,O2,,843
+nominal,2019-04-11,Nangang,zero,0.1,Observe,O2,,843
+nominal,2019-04-11,Nangang,zero,0.15,Observe,O3,,843
+nominal,2019-04-11,Nangang,zero,0.2,Observe,O4,,843
+nominal,2019-04-11,Daan Forest Park,d_pred,0.1,Observe,O1,,623
+nominal,2019-04-11,Daan Forest Park,d_pred,0.15,Observe,O1,,623
+nominal,2019-04-11,Daan Forest Park,d_pred,0.2,Observe,O1,,623
+nominal,2019-04-11,Daan Forest Park,d90,0.1,Observe,O1,,623
+nominal,2019-04-11,Daan Forest Park,d90,0.15,Observe,O1,,623
+nominal,2019-04-11,Daan Forest Park,d90,0.2,Observe,O1,,623
+nominal,2019-04-11,Daan Forest Park,median,0.1,Observe,O1,,623
+nominal,2019-04-11,Daan Forest Park,median,0.15,Observe,O2,,623
+nominal,2019-04-11,Daan Forest Park,median,0.2,Observe,O2,,623
+nominal,2019-04-11,Daan Forest Park,zero,0.1,Observe,O2,,623
+nominal,2019-04-11,Daan Forest Park,zero,0.15,Observe,O4,,623
+nominal,2019-04-11,Daan Forest Park,zero,0.2,Observe,O4,,623
+nominal,2019-04-11,Pingtung,d_pred,0.1,Observe,O1,,809
+nominal,2019-04-11,Pingtung,d_pred,0.15,Observe,O1,,809
+nominal,2019-04-11,Pingtung,d_pred,0.2,Observe,O1,,809
+nominal,2019-04-11,Pingtung,d90,0.1,Observe,O1,,809
+nominal,2019-04-11,Pingtung,d90,0.15,Observe,O1,,809
+nominal,2019-04-11,Pingtung,d90,0.2,Observe,O1,,809
+nominal,2019-04-11,Pingtung,median,0.1,Observe,O1,,809
+nominal,2019-04-11,Pingtung,median,0.15,Observe,O1,,809
+nominal,2019-04-11,Pingtung,median,0.2,Observe,O2,,809
+nominal,2019-04-11,Pingtung,zero,0.1,Observe,O2,,809
+nominal,2019-04-11,Pingtung,zero,0.15,Observe,O2,,809
+nominal,2019-04-11,Pingtung,zero,0.2,Observe,O3,,809
+nominal,2019-04-11,Tainan,d_pred,0.1,Observe,O1,,1393
+nominal,2019-04-11,Tainan,d_pred,0.15,Observe,O1,,1393
+nominal,2019-04-11,Tainan,d_pred,0.2,Observe,O1,,1393
+nominal,2019-04-11,Tainan,d90,0.1,Observe,O1,,1393
+nominal,2019-04-11,Tainan,d90,0.15,Observe,O1,,1393
+nominal,2019-04-11,Tainan,d90,0.2,Observe,O1,,1393
+nominal,2019-04-11,Tainan,median,0.1,Observe,O1,,1393
+nominal,2019-04-11,Tainan,median,0.15,Observe,O1,,1393
+nominal,2019-04-11,Tainan,median,0.2,Observe,O2,,1393
+nominal,2019-04-11,Tainan,zero,0.1,Observe,O2,,1393
+nominal,2019-04-11,Tainan,zero,0.15,Observe,O2,,1393
+nominal,2019-04-11,Tainan,zero,0.2,Observe,O2,,1393
+nominal,2019-04-11,Taipei,d_pred,0.1,Observe,O1,,385
+nominal,2019-04-11,Taipei,d_pred,0.15,Observe,O1,,385
+nominal,2019-04-11,Taipei,d_pred,0.2,Observe,O1,,385
+nominal,2019-04-11,Taipei,d90,0.1,Observe,O1,,385
+nominal,2019-04-11,Taipei,d90,0.15,Observe,O1,,385
+nominal,2019-04-11,Taipei,d90,0.2,Observe,O1,,385
+nominal,2019-04-11,Taipei,median,0.1,Observe,O1,,385
+nominal,2019-04-11,Taipei,median,0.15,Observe,O1,,385
+nominal,2019-04-11,Taipei,median,0.2,Observe,O2,,385
+nominal,2019-04-11,Taipei,zero,0.1,Observe,O2,,385
+nominal,2019-04-11,Taipei,zero,0.15,Observe,O2,,385
+nominal,2019-04-11,Taipei,zero,0.2,Observe,O3,,385
+nominal,2019-04-11,Central Park,d_pred,0.1,Observe,O1,,386
+nominal,2019-04-11,Central Park,d_pred,0.15,Observe,O1,,386
+nominal,2019-04-11,Central Park,d_pred,0.2,Observe,O1,,386
+nominal,2019-04-11,Central Park,d90,0.1,Observe,O1,,386
+nominal,2019-04-11,Central Park,d90,0.15,Observe,O1,,386
+nominal,2019-04-11,Central Park,d90,0.2,Observe,O1,,386
+nominal,2019-04-11,Central Park,median,0.1,Observe,O1,,386
+nominal,2019-04-11,Central Park,median,0.15,Observe,O2,,386
+nominal,2019-04-11,Central Park,median,0.2,Observe,O2,,386
+nominal,2019-04-11,Central Park,zero,0.1,Observe,O2,,386
+nominal,2019-04-11,Central Park,zero,0.15,Observe,O2,,386
+nominal,2019-04-11,Central Park,zero,0.2,Observe,O2,,386
+nominal,2019-04-11,Songshan,d_pred,0.1,Observe,O1,,325
+nominal,2019-04-11,Songshan,d_pred,0.15,Observe,O1,,325
+nominal,2019-04-11,Songshan,d_pred,0.2,Observe,O1,,325
+nominal,2019-04-11,Songshan,d90,0.1,Observe,O1,,325
+nominal,2019-04-11,Songshan,d90,0.15,Observe,O1,,325
+nominal,2019-04-11,Songshan,d90,0.2,Observe,O1,,325
+nominal,2019-04-11,Songshan,median,0.1,Observe,O1,,325
+nominal,2019-04-11,Songshan,median,0.15,Observe,O1,,325
+nominal,2019-04-11,Songshan,median,0.2,Observe,O2,,325
+nominal,2019-04-11,Songshan,zero,0.1,Observe,O2,,325
+nominal,2019-04-11,Songshan,zero,0.15,Observe,O2,,325
+nominal,2019-04-11,Songshan,zero,0.2,Observe,O2,,325
+nominal,2019-04-11,Yilan,d_pred,0.1,Observe,O1,,354
+nominal,2019-04-11,Yilan,d_pred,0.15,Observe,O1,,354
+nominal,2019-04-11,Yilan,d_pred,0.2,Observe,O1,,354
+nominal,2019-04-11,Yilan,d90,0.1,Observe,O1,,354
+nominal,2019-04-11,Yilan,d90,0.15,Observe,O1,,354
+nominal,2019-04-11,Yilan,d90,0.2,Observe,O1,,354
+nominal,2019-04-11,Yilan,median,0.1,Observe,O1,,354
+nominal,2019-04-11,Yilan,median,0.15,Observe,O2,,354
+nominal,2019-04-11,Yilan,median,0.2,Observe,O2,,354
+nominal,2019-04-11,Yilan,zero,0.1,Observe,O2,,354
+nominal,2019-04-11,Yilan,zero,0.15,Observe,O2,,354
+nominal,2019-04-11,Yilan,zero,0.2,Observe,O2,,354
+nominal,2019-04-11,Gangshan,d_pred,0.1,Observe,O1,,341
+nominal,2019-04-11,Gangshan,d_pred,0.15,Observe,O1,,341
+nominal,2019-04-11,Gangshan,d_pred,0.2,Observe,O1,,341
+nominal,2019-04-11,Gangshan,d90,0.1,Observe,O1,,341
+nominal,2019-04-11,Gangshan,d90,0.15,Observe,O1,,341
+nominal,2019-04-11,Gangshan,d90,0.2,Observe,O1,,341
+nominal,2019-04-11,Gangshan,median,0.1,Observe,O1,,341
+nominal,2019-04-11,Gangshan,median,0.15,Observe,O1,,341
+nominal,2019-04-11,Gangshan,median,0.2,Observe,O2,,341
+nominal,2019-04-11,Gangshan,zero,0.1,Observe,O2,,341
+nominal,2019-04-11,Gangshan,zero,0.15,Observe,O2,,341
+nominal,2019-04-11,Gangshan,zero,0.2,Observe,O2,,341
+nominal,2019-04-11,Taitung,d_pred,0.1,Observe,O1,,251
+nominal,2019-04-11,Taitung,d_pred,0.15,Observe,O1,,251
+nominal,2019-04-11,Taitung,d_pred,0.2,Observe,O1,,251
+nominal,2019-04-11,Taitung,d90,0.1,Observe,O1,,251
+nominal,2019-04-11,Taitung,d90,0.15,Observe,O1,,251
+nominal,2019-04-11,Taitung,d90,0.2,Observe,O1,,251
+nominal,2019-04-11,Taitung,median,0.1,Observe,O1,,251
+nominal,2019-04-11,Taitung,median,0.15,Observe,O1,,251
+nominal,2019-04-11,Taitung,median,0.2,Observe,O2,,251
+nominal,2019-04-11,Taitung,zero,0.1,Observe,O2,,251
+nominal,2019-04-11,Taitung,zero,0.15,Observe,O2,,251
+nominal,2019-04-11,Taitung,zero,0.2,Observe,O2,,251
+nominal,2019-04-11,Chiayi,d_pred,0.1,Observe,O1,,564
+nominal,2019-04-11,Chiayi,d_pred,0.15,Observe,O1,,564
+nominal,2019-04-11,Chiayi,d_pred,0.2,Observe,O1,,564
+nominal,2019-04-11,Chiayi,d90,0.1,Observe,O1,,564
+nominal,2019-04-11,Chiayi,d90,0.15,Observe,O1,,564
+nominal,2019-04-11,Chiayi,d90,0.2,Observe,O1,,564
+nominal,2019-04-11,Chiayi,median,0.1,Observe,O1,,564
+nominal,2019-04-11,Chiayi,median,0.15,Observe,O1,,564
+nominal,2019-04-11,Chiayi,median,0.2,Observe,O2,,564
+nominal,2019-04-11,Chiayi,zero,0.1,Observe,O2,,564
+nominal,2019-04-11,Chiayi,zero,0.15,Observe,O2,,564
+nominal,2019-04-11,Chiayi,zero,0.2,Observe,O2,,564
+nominal,2019-04-11,Hualien,d_pred,0.1,Observe,O1,,225
+nominal,2019-04-11,Hualien,d_pred,0.15,Observe,O1,,225
+nominal,2019-04-11,Hualien,d_pred,0.2,Observe,O1,,225
+nominal,2019-04-11,Hualien,d90,0.1,Observe,O1,,225
+nominal,2019-04-11,Hualien,d90,0.15,Observe,O1,,225
+nominal,2019-04-11,Hualien,d90,0.2,Observe,O1,,225
+nominal,2019-04-11,Hualien,median,0.1,Observe,O1,,225
+nominal,2019-04-11,Hualien,median,0.15,Observe,O1,,225
+nominal,2019-04-11,Hualien,median,0.2,Observe,O2,,225
+nominal,2019-04-11,Hualien,zero,0.1,Observe,O2,,225
+nominal,2019-04-11,Hualien,zero,0.15,Observe,O2,,225
+nominal,2019-04-11,Hualien,zero,0.2,Observe,O2,,225
+nominal,2019-04-11,Yunlin,d_pred,0.1,Observe,O1,,148
+nominal,2019-04-11,Yunlin,d_pred,0.15,Observe,O1,,148
+nominal,2019-04-11,Yunlin,d_pred,0.2,Observe,O1,,148
+nominal,2019-04-11,Yunlin,d90,0.1,Observe,O1,,148
+nominal,2019-04-11,Yunlin,d90,0.15,Observe,O1,,148
+nominal,2019-04-11,Yunlin,d90,0.2,Observe,O1,,148
+nominal,2019-04-11,Yunlin,median,0.1,Observe,O1,,148
+nominal,2019-04-11,Yunlin,median,0.15,Observe,O1,,148
+nominal,2019-04-11,Yunlin,median,0.2,Observe,O2,,148
+nominal,2019-04-11,Yunlin,zero,0.1,Observe,O2,,148
+nominal,2019-04-11,Yunlin,zero,0.15,Observe,O2,,148
+nominal,2019-04-11,Yunlin,zero,0.2,Observe,O2,,148
+nominal,2019-04-11,Changhua,d_pred,0.1,Observe,O1,,275
+nominal,2019-04-11,Changhua,d_pred,0.15,Observe,O1,,275
+nominal,2019-04-11,Changhua,d_pred,0.2,Observe,O1,,275
+nominal,2019-04-11,Changhua,d90,0.1,Observe,O1,,275
+nominal,2019-04-11,Changhua,d90,0.15,Observe,O1,,275
+nominal,2019-04-11,Changhua,d90,0.2,Observe,O1,,275
+nominal,2019-04-11,Changhua,median,0.1,Observe,O1,,275
+nominal,2019-04-11,Changhua,median,0.15,Observe,O1,,275
+nominal,2019-04-11,Changhua,median,0.2,Observe,O2,,275
+nominal,2019-04-11,Changhua,zero,0.1,Observe,O2,,275
+nominal,2019-04-11,Changhua,zero,0.15,Observe,O2,,275
+nominal,2019-04-11,Changhua,zero,0.2,Observe,O2,,275
+nominal,2019-04-11,Miaoli,d_pred,0.1,Observe,O1,,72
+nominal,2019-04-11,Miaoli,d_pred,0.15,Observe,O1,,72
+nominal,2019-04-11,Miaoli,d_pred,0.2,Observe,O1,,72
+nominal,2019-04-11,Miaoli,d90,0.1,Observe,O1,,72
+nominal,2019-04-11,Miaoli,d90,0.15,Observe,O1,,72
+nominal,2019-04-11,Miaoli,d90,0.2,Observe,O1,,72
+nominal,2019-04-11,Miaoli,median,0.1,Observe,O1,,72
+nominal,2019-04-11,Miaoli,median,0.15,Observe,O1,,72
+nominal,2019-04-11,Miaoli,median,0.2,Observe,O2,,72
+nominal,2019-04-11,Miaoli,zero,0.1,Observe,O2,,72
+nominal,2019-04-11,Miaoli,zero,0.15,Observe,O2,,72
+nominal,2019-04-11,Miaoli,zero,0.2,Observe,O2,,72
+nominal,2019-04-11,Keelung,d_pred,0.1,Observe,O1,,57
+nominal,2019-04-11,Keelung,d_pred,0.15,Observe,O1,,57
+nominal,2019-04-11,Keelung,d_pred,0.2,Observe,O1,,57
+nominal,2019-04-11,Keelung,d90,0.1,Observe,O1,,57
+nominal,2019-04-11,Keelung,d90,0.15,Observe,O1,,57
+nominal,2019-04-11,Keelung,d90,0.2,Observe,O1,,57
+nominal,2019-04-11,Keelung,median,0.1,Observe,O1,,57
+nominal,2019-04-11,Keelung,median,0.15,Observe,O1,,57
+nominal,2019-04-11,Keelung,median,0.2,Observe,O2,,57
+nominal,2019-04-11,Keelung,zero,0.1,Observe,O2,,57
+nominal,2019-04-11,Keelung,zero,0.15,Observe,O2,,57
+nominal,2019-04-11,Keelung,zero,0.2,Observe,O2,,57
+nominal,2020-04-11,Songzhu,d_pred,0.1,Observe,O1,,2641
+nominal,2020-04-11,Songzhu,d_pred,0.15,Observe,O1,,2641
+nominal,2020-04-11,Songzhu,d_pred,0.2,Observe,O1,,2641
+nominal,2020-04-11,Songzhu,d90,0.1,Observe,O1,,2641
+nominal,2020-04-11,Songzhu,d90,0.15,Observe,O1,,2641
+nominal,2020-04-11,Songzhu,d90,0.2,Observe,O2,,2641
+nominal,2020-04-11,Songzhu,median,0.1,Observe,O1,,2641
+nominal,2020-04-11,Songzhu,median,0.15,Observe,O2,,2641
+nominal,2020-04-11,Songzhu,median,0.2,Observe,O3,,2641
+nominal,2020-04-11,Songzhu,zero,0.1,Observe,O3,,2641
+nominal,2020-04-11,Songzhu,zero,0.15,Observe,O3,,2641
+nominal,2020-04-11,Songzhu,zero,0.2,Release,,-0.38614969222749507,2641
+nominal,2020-04-11,Taoyuan,d_pred,0.1,Observe,O1,,4711
+nominal,2020-04-11,Taoyuan,d_pred,0.15,Observe,O1,,4711
+nominal,2020-04-11,Taoyuan,d_pred,0.2,Observe,O1,,4711
+nominal,2020-04-11,Taoyuan,d90,0.1,Observe,O1,,4711
+nominal,2020-04-11,Taoyuan,d90,0.15,Observe,O1,,4711
+nominal,2020-04-11,Taoyuan,d90,0.2,Observe,O1,,4711
+nominal,2020-04-11,Taoyuan,median,0.1,Observe,O1,,4711
+nominal,2020-04-11,Taoyuan,median,0.15,Observe,O2,,4711
+nominal,2020-04-11,Taoyuan,median,0.2,Release,,-0.32879159038348027,4711
+nominal,2020-04-11,Taoyuan,zero,0.1,Release,,-0.32879159038348027,4711
+nominal,2020-04-11,Taoyuan,zero,0.15,Release,,-0.35127421974606293,4711
+nominal,2020-04-11,Taoyuan,zero,0.2,Release,,-0.3612863435373086,4711
+nominal,2020-04-11,Fu Jen University,d_pred,0.1,Observe,O1,,1534
+nominal,2020-04-11,Fu Jen University,d_pred,0.15,Observe,O1,,1534
+nominal,2020-04-11,Fu Jen University,d_pred,0.2,Observe,O1,,1534
+nominal,2020-04-11,Fu Jen University,d90,0.1,Observe,O1,,1534
+nominal,2020-04-11,Fu Jen University,d90,0.15,Observe,O1,,1534
+nominal,2020-04-11,Fu Jen University,d90,0.2,Observe,O1,,1534
+nominal,2020-04-11,Fu Jen University,median,0.1,Observe,O1,,1534
+nominal,2020-04-11,Fu Jen University,median,0.15,Observe,O2,,1534
+nominal,2020-04-11,Fu Jen University,median,0.2,Observe,O3,,1534
+nominal,2020-04-11,Fu Jen University,zero,0.1,Observe,O3,,1534
+nominal,2020-04-11,Fu Jen University,zero,0.15,Release,,-0.2886329395406493,1534
+nominal,2020-04-11,Fu Jen University,zero,0.2,Observe,O3,,1534
+nominal,2020-04-11,Hsinchu,d_pred,0.1,Observe,O1,,2303
+nominal,2020-04-11,Hsinchu,d_pred,0.15,Observe,O1,,2303
+nominal,2020-04-11,Hsinchu,d_pred,0.2,Observe,O1,,2303
+nominal,2020-04-11,Hsinchu,d90,0.1,Observe,O1,,2303
+nominal,2020-04-11,Hsinchu,d90,0.15,Observe,O1,,2303
+nominal,2020-04-11,Hsinchu,d90,0.2,Observe,O1,,2303
+nominal,2020-04-11,Hsinchu,median,0.1,Observe,O1,,2303
+nominal,2020-04-11,Hsinchu,median,0.15,Observe,O2,,2303
+nominal,2020-04-11,Hsinchu,median,0.2,Release,,-0.45659009564343195,2303
+nominal,2020-04-11,Hsinchu,zero,0.1,Observe,O3,,2303
+nominal,2020-04-11,Hsinchu,zero,0.15,Release,,-0.43726909453502755,2303
+nominal,2020-04-11,Hsinchu,zero,0.2,Observe,O3,,2303
+nominal,2020-04-11,Banqiao,d_pred,0.1,Observe,O1,,1102
+nominal,2020-04-11,Banqiao,d_pred,0.15,Observe,O1,,1102
+nominal,2020-04-11,Banqiao,d_pred,0.2,Observe,O1,,1102
+nominal,2020-04-11,Banqiao,d90,0.1,Observe,O1,,1102
+nominal,2020-04-11,Banqiao,d90,0.15,Observe,O1,,1102
+nominal,2020-04-11,Banqiao,d90,0.2,Observe,O1,,1102
+nominal,2020-04-11,Banqiao,median,0.1,Observe,O1,,1102
+nominal,2020-04-11,Banqiao,median,0.15,Observe,O2,,1102
+nominal,2020-04-11,Banqiao,median,0.2,Observe,O3,,1102
+nominal,2020-04-11,Banqiao,zero,0.1,Observe,O3,,1102
+nominal,2020-04-11,Banqiao,zero,0.15,Observe,O3,,1102
+nominal,2020-04-11,Banqiao,zero,0.2,Observe,O3,,1102
+nominal,2020-04-11,Wenxin Forest Park,d_pred,0.1,Observe,O1,,673
+nominal,2020-04-11,Wenxin Forest Park,d_pred,0.15,Observe,O1,,673
+nominal,2020-04-11,Wenxin Forest Park,d_pred,0.2,Observe,O1,,673
+nominal,2020-04-11,Wenxin Forest Park,d90,0.1,Observe,O1,,673
+nominal,2020-04-11,Wenxin Forest Park,d90,0.15,Observe,O1,,673
+nominal,2020-04-11,Wenxin Forest Park,d90,0.2,Observe,O1,,673
+nominal,2020-04-11,Wenxin Forest Park,median,0.1,Observe,O1,,673
+nominal,2020-04-11,Wenxin Forest Park,median,0.15,Observe,O2,,673
+nominal,2020-04-11,Wenxin Forest Park,median,0.2,Observe,O3,,673
+nominal,2020-04-11,Wenxin Forest Park,zero,0.1,Release,,-0.31352775522214615,673
+nominal,2020-04-11,Wenxin Forest Park,zero,0.15,Release,,-0.31352775522214615,673
+nominal,2020-04-11,Wenxin Forest Park,zero,0.2,Release,,-0.31352775522214615,673
+nominal,2020-04-11,Zuoying,d_pred,0.1,Observe,O1,,1399
+nominal,2020-04-11,Zuoying,d_pred,0.15,Observe,O1,,1399
+nominal,2020-04-11,Zuoying,d_pred,0.2,Observe,O1,,1399
+nominal,2020-04-11,Zuoying,d90,0.1,Observe,O1,,1399
+nominal,2020-04-11,Zuoying,d90,0.15,Observe,O1,,1399
+nominal,2020-04-11,Zuoying,d90,0.2,Observe,O1,,1399
+nominal,2020-04-11,Zuoying,median,0.1,Observe,O1,,1399
+nominal,2020-04-11,Zuoying,median,0.15,Observe,O2,,1399
+nominal,2020-04-11,Zuoying,median,0.2,Release,,-0.23379286646608552,1399
+nominal,2020-04-11,Zuoying,zero,0.1,Release,,-0.23379286646608552,1399
+nominal,2020-04-11,Zuoying,zero,0.15,Observe,O4,,1399
+nominal,2020-04-11,Zuoying,zero,0.2,Observe,O4,,1399
+nominal,2020-04-11,Kaohsiung,d_pred,0.1,Observe,O1,,722
+nominal,2020-04-11,Kaohsiung,d_pred,0.15,Observe,O1,,722
+nominal,2020-04-11,Kaohsiung,d_pred,0.2,Observe,O1,,722
+nominal,2020-04-11,Kaohsiung,d90,0.1,Observe,O1,,722
+nominal,2020-04-11,Kaohsiung,d90,0.15,Observe,O1,,722
+nominal,2020-04-11,Kaohsiung,d90,0.2,Observe,O1,,722
+nominal,2020-04-11,Kaohsiung,median,0.1,Observe,O1,,722
+nominal,2020-04-11,Kaohsiung,median,0.15,Observe,O2,,722
+nominal,2020-04-11,Kaohsiung,median,0.2,Observe,O2,,722
+nominal,2020-04-11,Kaohsiung,zero,0.1,Release,,-0.23825837176257422,722
+nominal,2020-04-11,Kaohsiung,zero,0.15,Release,,-0.23825837176257422,722
+nominal,2020-04-11,Kaohsiung,zero,0.2,Release,,-0.23825837176257422,722
+nominal,2020-04-11,Taichung,d_pred,0.1,Observe,O1,,751
+nominal,2020-04-11,Taichung,d_pred,0.15,Observe,O1,,751
+nominal,2020-04-11,Taichung,d_pred,0.2,Observe,O1,,751
+nominal,2020-04-11,Taichung,d90,0.1,Observe,O1,,751
+nominal,2020-04-11,Taichung,d90,0.15,Observe,O1,,751
+nominal,2020-04-11,Taichung,d90,0.2,Observe,O2,,751
+nominal,2020-04-11,Taichung,median,0.1,Observe,O1,,751
+nominal,2020-04-11,Taichung,median,0.15,Observe,O2,,751
+nominal,2020-04-11,Taichung,median,0.2,Observe,O2,,751
+nominal,2020-04-11,Taichung,zero,0.1,Observe,O2,,751
+nominal,2020-04-11,Taichung,zero,0.15,Release,,-0.3179618361153942,751
+nominal,2020-04-11,Taichung,zero,0.2,Release,,-0.3179618361153942,751
+nominal,2020-04-11,Yingge,d_pred,0.1,Observe,O1,,627
+nominal,2020-04-11,Yingge,d_pred,0.15,Observe,O1,,627
+nominal,2020-04-11,Yingge,d_pred,0.2,Observe,O1,,627
+nominal,2020-04-11,Yingge,d90,0.1,Observe,O1,,627
+nominal,2020-04-11,Yingge,d90,0.15,Observe,O1,,627
+nominal,2020-04-11,Yingge,d90,0.2,Observe,O1,,627
+nominal,2020-04-11,Yingge,median,0.1,Observe,O1,,627
+nominal,2020-04-11,Yingge,median,0.15,Observe,O2,,627
+nominal,2020-04-11,Yingge,median,0.2,Observe,O2,,627
+nominal,2020-04-11,Yingge,zero,0.1,Observe,O2,,627
+nominal,2020-04-11,Yingge,zero,0.15,Release,,-0.2667446667453775,627
+nominal,2020-04-11,Yingge,zero,0.2,Release,,-0.2540284670522487,627
+nominal,2020-04-11,Nangang,d_pred,0.1,Observe,O1,,307
+nominal,2020-04-11,Nangang,d_pred,0.15,Observe,O1,,307
+nominal,2020-04-11,Nangang,d_pred,0.2,Observe,O1,,307
+nominal,2020-04-11,Nangang,d90,0.1,Observe,O1,,307
+nominal,2020-04-11,Nangang,d90,0.15,Observe,O1,,307
+nominal,2020-04-11,Nangang,d90,0.2,Observe,O1,,307
+nominal,2020-04-11,Nangang,median,0.1,Observe,O1,,307
+nominal,2020-04-11,Nangang,median,0.15,Observe,O2,,307
+nominal,2020-04-11,Nangang,median,0.2,Observe,O2,,307
+nominal,2020-04-11,Nangang,zero,0.1,Observe,O2,,307
+nominal,2020-04-11,Nangang,zero,0.15,Observe,O3,,307
+nominal,2020-04-11,Nangang,zero,0.2,Observe,O3,,307
+nominal,2020-04-11,Daan Forest Park,d_pred,0.1,Observe,O1,,418
+nominal,2020-04-11,Daan Forest Park,d_pred,0.15,Observe,O1,,418
+nominal,2020-04-11,Daan Forest Park,d_pred,0.2,Observe,O1,,418
+nominal,2020-04-11,Daan Forest Park,d90,0.1,Observe,O1,,418
+nominal,2020-04-11,Daan Forest Park,d90,0.15,Observe,O1,,418
+nominal,2020-04-11,Daan Forest Park,d90,0.2,Observe,O1,,418
+nominal,2020-04-11,Daan Forest Park,median,0.1,Observe,O1,,418
+nominal,2020-04-11,Daan Forest Park,median,0.15,Observe,O2,,418
+nominal,2020-04-11,Daan Forest Park,median,0.2,Observe,O2,,418
+nominal,2020-04-11,Daan Forest Park,zero,0.1,Observe,O2,,418
+nominal,2020-04-11,Daan Forest Park,zero,0.15,Observe,O3,,418
+nominal,2020-04-11,Daan Forest Park,zero,0.2,Observe,O3,,418
+nominal,2020-04-11,Pingtung,d_pred,0.1,Observe,O1,,683
+nominal,2020-04-11,Pingtung,d_pred,0.15,Observe,O1,,683
+nominal,2020-04-11,Pingtung,d_pred,0.2,Observe,O1,,683
+nominal,2020-04-11,Pingtung,d90,0.1,Observe,O1,,683
+nominal,2020-04-11,Pingtung,d90,0.15,Observe,O1,,683
+nominal,2020-04-11,Pingtung,d90,0.2,Observe,O1,,683
+nominal,2020-04-11,Pingtung,median,0.1,Observe,O1,,683
+nominal,2020-04-11,Pingtung,median,0.15,Observe,O2,,683
+nominal,2020-04-11,Pingtung,median,0.2,Observe,O2,,683
+nominal,2020-04-11,Pingtung,zero,0.1,Observe,O2,,683
+nominal,2020-04-11,Pingtung,zero,0.15,Release,,-0.278905331884457,683
+nominal,2020-04-11,Pingtung,zero,0.2,Release,,-0.278905331884457,683
+nominal,2020-04-11,Tainan,d_pred,0.1,Observe,O1,,537
+nominal,2020-04-11,Tainan,d_pred,0.15,Observe,O1,,537
+nominal,2020-04-11,Tainan,d_pred,0.2,Observe,O1,,537
+nominal,2020-04-11,Tainan,d90,0.1,Observe,O1,,537
+nominal,2020-04-11,Tainan,d90,0.15,Observe,O1,,537
+nominal,2020-04-11,Tainan,d90,0.2,Observe,O1,,537
+nominal,2020-04-11,Tainan,median,0.1,Observe,O1,,537
+nominal,2020-04-11,Tainan,median,0.15,Observe,O2,,537
+nominal,2020-04-11,Tainan,median,0.2,Observe,O2,,537
+nominal,2020-04-11,Tainan,zero,0.1,Observe,O2,,537
+nominal,2020-04-11,Tainan,zero,0.15,Observe,O2,,537
+nominal,2020-04-11,Tainan,zero,0.2,Observe,O2,,537
+nominal,2020-04-11,Taipei,d_pred,0.1,Observe,O1,,215
+nominal,2020-04-11,Taipei,d_pred,0.15,Observe,O1,,215
+nominal,2020-04-11,Taipei,d_pred,0.2,Observe,O1,,215
+nominal,2020-04-11,Taipei,d90,0.1,Observe,O1,,215
+nominal,2020-04-11,Taipei,d90,0.15,Observe,O1,,215
+nominal,2020-04-11,Taipei,d90,0.2,Observe,O1,,215
+nominal,2020-04-11,Taipei,median,0.1,Observe,O1,,215
+nominal,2020-04-11,Taipei,median,0.15,Observe,O2,,215
+nominal,2020-04-11,Taipei,median,0.2,Observe,O2,,215
+nominal,2020-04-11,Taipei,zero,0.1,Observe,O2,,215
+nominal,2020-04-11,Taipei,zero,0.15,Observe,O3,,215
+nominal,2020-04-11,Taipei,zero,0.2,Observe,O3,,215
+nominal,2020-04-11,Central Park,d_pred,0.1,Observe,O1,,84
+nominal,2020-04-11,Central Park,d_pred,0.15,Observe,O1,,84
+nominal,2020-04-11,Central Park,d_pred,0.2,Observe,O1,,84
+nominal,2020-04-11,Central Park,d90,0.1,Observe,O1,,84
+nominal,2020-04-11,Central Park,d90,0.15,Observe,O1,,84
+nominal,2020-04-11,Central Park,d90,0.2,Observe,O1,,84
+nominal,2020-04-11,Central Park,median,0.1,Observe,O1,,84
+nominal,2020-04-11,Central Park,median,0.15,Observe,O2,,84
+nominal,2020-04-11,Central Park,median,0.2,Observe,O2,,84
+nominal,2020-04-11,Central Park,zero,0.1,Observe,O2,,84
+nominal,2020-04-11,Central Park,zero,0.15,Observe,O2,,84
+nominal,2020-04-11,Central Park,zero,0.2,Release,,-0.2595163390806687,84
+nominal,2020-04-11,Songshan,d_pred,0.1,Observe,O1,,226
+nominal,2020-04-11,Songshan,d_pred,0.15,Observe,O1,,226
+nominal,2020-04-11,Songshan,d_pred,0.2,Observe,O1,,226
+nominal,2020-04-11,Songshan,d90,0.1,Observe,O1,,226
+nominal,2020-04-11,Songshan,d90,0.15,Observe,O2,,226
+nominal,2020-04-11,Songshan,d90,0.2,Observe,O2,,226
+nominal,2020-04-11,Songshan,median,0.1,Observe,O1,,226
+nominal,2020-04-11,Songshan,median,0.15,Observe,O2,,226
+nominal,2020-04-11,Songshan,median,0.2,Observe,O2,,226
+nominal,2020-04-11,Songshan,zero,0.1,Observe,O2,,226
+nominal,2020-04-11,Songshan,zero,0.15,Observe,O2,,226
+nominal,2020-04-11,Songshan,zero,0.2,Observe,O4,,226
+nominal,2020-04-11,Yilan,d_pred,0.1,Observe,O1,,496
+nominal,2020-04-11,Yilan,d_pred,0.15,Observe,O1,,496
+nominal,2020-04-11,Yilan,d_pred,0.2,Observe,O1,,496
+nominal,2020-04-11,Yilan,d90,0.1,Observe,O1,,496
+nominal,2020-04-11,Yilan,d90,0.15,Observe,O1,,496
+nominal,2020-04-11,Yilan,d90,0.2,Observe,O1,,496
+nominal,2020-04-11,Yilan,median,0.1,Observe,O1,,496
+nominal,2020-04-11,Yilan,median,0.15,Observe,O2,,496
+nominal,2020-04-11,Yilan,median,0.2,Observe,O2,,496
+nominal,2020-04-11,Yilan,zero,0.1,Observe,O2,,496
+nominal,2020-04-11,Yilan,zero,0.15,Observe,O2,,496
+nominal,2020-04-11,Yilan,zero,0.2,Observe,O2,,496
+nominal,2020-04-11,Gangshan,d_pred,0.1,Observe,O1,,114
+nominal,2020-04-11,Gangshan,d_pred,0.15,Observe,O1,,114
+nominal,2020-04-11,Gangshan,d_pred,0.2,Observe,O1,,114
+nominal,2020-04-11,Gangshan,d90,0.1,Observe,O1,,114
+nominal,2020-04-11,Gangshan,d90,0.15,Observe,O1,,114
+nominal,2020-04-11,Gangshan,d90,0.2,Observe,O2,,114
+nominal,2020-04-11,Gangshan,median,0.1,Observe,O1,,114
+nominal,2020-04-11,Gangshan,median,0.15,Observe,O2,,114
+nominal,2020-04-11,Gangshan,median,0.2,Observe,O2,,114
+nominal,2020-04-11,Gangshan,zero,0.1,Observe,O2,,114
+nominal,2020-04-11,Gangshan,zero,0.15,Observe,O2,,114
+nominal,2020-04-11,Gangshan,zero,0.2,Observe,O2,,114
+nominal,2020-04-11,Taitung,d_pred,0.1,Observe,O1,,145
+nominal,2020-04-11,Taitung,d_pred,0.15,Observe,O1,,145
+nominal,2020-04-11,Taitung,d_pred,0.2,Observe,O1,,145
+nominal,2020-04-11,Taitung,d90,0.1,Observe,O1,,145
+nominal,2020-04-11,Taitung,d90,0.15,Observe,O1,,145
+nominal,2020-04-11,Taitung,d90,0.2,Observe,O2,,145
+nominal,2020-04-11,Taitung,median,0.1,Observe,O1,,145
+nominal,2020-04-11,Taitung,median,0.15,Observe,O2,,145
+nominal,2020-04-11,Taitung,median,0.2,Observe,O2,,145
+nominal,2020-04-11,Taitung,zero,0.1,Observe,O2,,145
+nominal,2020-04-11,Taitung,zero,0.15,Observe,O2,,145
+nominal,2020-04-11,Taitung,zero,0.2,Observe,O2,,145
+nominal,2020-04-11,Chiayi,d_pred,0.1,Observe,O1,,660
+nominal,2020-04-11,Chiayi,d_pred,0.15,Observe,O1,,660
+nominal,2020-04-11,Chiayi,d_pred,0.2,Observe,O1,,660
+nominal,2020-04-11,Chiayi,d90,0.1,Observe,O1,,660
+nominal,2020-04-11,Chiayi,d90,0.15,Observe,O1,,660
+nominal,2020-04-11,Chiayi,d90,0.2,Observe,O1,,660
+nominal,2020-04-11,Chiayi,median,0.1,Observe,O1,,660
+nominal,2020-04-11,Chiayi,median,0.15,Observe,O2,,660
+nominal,2020-04-11,Chiayi,median,0.2,Observe,O2,,660
+nominal,2020-04-11,Chiayi,zero,0.1,Observe,O2,,660
+nominal,2020-04-11,Chiayi,zero,0.15,Observe,O2,,660
+nominal,2020-04-11,Chiayi,zero,0.2,Observe,O2,,660
+nominal,2020-04-11,Hualien,d_pred,0.1,Observe,O1,,178
+nominal,2020-04-11,Hualien,d_pred,0.15,Observe,O1,,178
+nominal,2020-04-11,Hualien,d_pred,0.2,Observe,O1,,178
+nominal,2020-04-11,Hualien,d90,0.1,Observe,O1,,178
+nominal,2020-04-11,Hualien,d90,0.15,Observe,O1,,178
+nominal,2020-04-11,Hualien,d90,0.2,Observe,O2,,178
+nominal,2020-04-11,Hualien,median,0.1,Observe,O1,,178
+nominal,2020-04-11,Hualien,median,0.15,Observe,O2,,178
+nominal,2020-04-11,Hualien,median,0.2,Observe,O2,,178
+nominal,2020-04-11,Hualien,zero,0.1,Observe,O2,,178
+nominal,2020-04-11,Hualien,zero,0.15,Observe,O2,,178
+nominal,2020-04-11,Hualien,zero,0.2,Observe,O2,,178
+nominal,2020-04-11,Yunlin,d_pred,0.1,Observe,O1,,74
+nominal,2020-04-11,Yunlin,d_pred,0.15,Observe,O1,,74
+nominal,2020-04-11,Yunlin,d_pred,0.2,Observe,O1,,74
+nominal,2020-04-11,Yunlin,d90,0.1,Observe,O1,,74
+nominal,2020-04-11,Yunlin,d90,0.15,Observe,O1,,74
+nominal,2020-04-11,Yunlin,d90,0.2,Observe,O2,,74
+nominal,2020-04-11,Yunlin,median,0.1,Observe,O1,,74
+nominal,2020-04-11,Yunlin,median,0.15,Observe,O2,,74
+nominal,2020-04-11,Yunlin,median,0.2,Observe,O2,,74
+nominal,2020-04-11,Yunlin,zero,0.1,Observe,O2,,74
+nominal,2020-04-11,Yunlin,zero,0.15,Observe,O2,,74
+nominal,2020-04-11,Yunlin,zero,0.2,Observe,O2,,74
+nominal,2020-04-11,Changhua,d_pred,0.1,Observe,O1,,239
+nominal,2020-04-11,Changhua,d_pred,0.15,Observe,O1,,239
+nominal,2020-04-11,Changhua,d_pred,0.2,Observe,O1,,239
+nominal,2020-04-11,Changhua,d90,0.1,Observe,O1,,239
+nominal,2020-04-11,Changhua,d90,0.15,Observe,O1,,239
+nominal,2020-04-11,Changhua,d90,0.2,Observe,O2,,239
+nominal,2020-04-11,Changhua,median,0.1,Observe,O1,,239
+nominal,2020-04-11,Changhua,median,0.15,Observe,O2,,239
+nominal,2020-04-11,Changhua,median,0.2,Observe,O2,,239
+nominal,2020-04-11,Changhua,zero,0.1,Observe,O2,,239
+nominal,2020-04-11,Changhua,zero,0.15,Observe,O2,,239
+nominal,2020-04-11,Changhua,zero,0.2,Observe,O2,,239
+nominal,2020-04-11,Miaoli,d_pred,0.1,Observe,O1,,92
+nominal,2020-04-11,Miaoli,d_pred,0.15,Observe,O1,,92
+nominal,2020-04-11,Miaoli,d_pred,0.2,Observe,O1,,92
+nominal,2020-04-11,Miaoli,d90,0.1,Observe,O1,,92
+nominal,2020-04-11,Miaoli,d90,0.15,Observe,O1,,92
+nominal,2020-04-11,Miaoli,d90,0.2,Observe,O1,,92
+nominal,2020-04-11,Miaoli,median,0.1,Observe,O1,,92
+nominal,2020-04-11,Miaoli,median,0.15,Observe,O2,,92
+nominal,2020-04-11,Miaoli,median,0.2,Observe,O2,,92
+nominal,2020-04-11,Miaoli,zero,0.1,Observe,O2,,92
+nominal,2020-04-11,Miaoli,zero,0.15,Observe,O2,,92
+nominal,2020-04-11,Miaoli,zero,0.2,Observe,O2,,92
+nominal,2020-04-11,Keelung,d_pred,0.1,Observe,O1,,14
+nominal,2020-04-11,Keelung,d_pred,0.15,Observe,O1,,14
+nominal,2020-04-11,Keelung,d_pred,0.2,Observe,O1,,14
+nominal,2020-04-11,Keelung,d90,0.1,Observe,O1,,14
+nominal,2020-04-11,Keelung,d90,0.15,Observe,O1,,14
+nominal,2020-04-11,Keelung,d90,0.2,Observe,O2,,14
+nominal,2020-04-11,Keelung,median,0.1,Observe,O1,,14
+nominal,2020-04-11,Keelung,median,0.15,Observe,O2,,14
+nominal,2020-04-11,Keelung,median,0.2,Observe,O2,,14
+nominal,2020-04-11,Keelung,zero,0.1,Observe,O2,,14
+nominal,2020-04-11,Keelung,zero,0.15,Observe,O2,,14
+nominal,2020-04-11,Keelung,zero,0.2,Observe,O2,,14
+nominal,2021-04-11,Songzhu,d_pred,0.1,Observe,O1,,2227
+nominal,2021-04-11,Songzhu,d_pred,0.15,Observe,O1,,2227
+nominal,2021-04-11,Songzhu,d_pred,0.2,Observe,O1,,2227
+nominal,2021-04-11,Songzhu,d90,0.1,Observe,O1,,2227
+nominal,2021-04-11,Songzhu,d90,0.15,Observe,O1,,2227
+nominal,2021-04-11,Songzhu,d90,0.2,Observe,O1,,2227
+nominal,2021-04-11,Songzhu,median,0.1,Observe,O1,,2227
+nominal,2021-04-11,Songzhu,median,0.15,Observe,O1,,2227
+nominal,2021-04-11,Songzhu,median,0.2,Release,,-0.3415816658916423,2227
+nominal,2021-04-11,Songzhu,zero,0.1,Release,,-0.3415816658916423,2227
+nominal,2021-04-11,Songzhu,zero,0.15,Observe,O3,,2227
+nominal,2021-04-11,Songzhu,zero,0.2,Observe,O3,,2227
+nominal,2021-04-11,Taoyuan,d_pred,0.1,Observe,O1,,3393
+nominal,2021-04-11,Taoyuan,d_pred,0.15,Observe,O1,,3393
+nominal,2021-04-11,Taoyuan,d_pred,0.2,Observe,O1,,3393
+nominal,2021-04-11,Taoyuan,d90,0.1,Observe,O1,,3393
+nominal,2021-04-11,Taoyuan,d90,0.15,Observe,O1,,3393
+nominal,2021-04-11,Taoyuan,d90,0.2,Observe,O1,,3393
+nominal,2021-04-11,Taoyuan,median,0.1,Observe,O1,,3393
+nominal,2021-04-11,Taoyuan,median,0.15,Observe,O1,,3393
+nominal,2021-04-11,Taoyuan,median,0.2,Observe,O2,,3393
+nominal,2021-04-11,Taoyuan,zero,0.1,Observe,O3,,3393
+nominal,2021-04-11,Taoyuan,zero,0.15,Observe,O4,,3393
+nominal,2021-04-11,Taoyuan,zero,0.2,Observe,O4,,3393
+nominal,2021-04-11,Fu Jen University,d_pred,0.1,Observe,O1,,1221
+nominal,2021-04-11,Fu Jen University,d_pred,0.15,Observe,O1,,1221
+nominal,2021-04-11,Fu Jen University,d_pred,0.2,Observe,O1,,1221
+nominal,2021-04-11,Fu Jen University,d90,0.1,Observe,O1,,1221
+nominal,2021-04-11,Fu Jen University,d90,0.15,Observe,O1,,1221
+nominal,2021-04-11,Fu Jen University,d90,0.2,Observe,O1,,1221
+nominal,2021-04-11,Fu Jen University,median,0.1,Observe,O1,,1221
+nominal,2021-04-11,Fu Jen University,median,0.15,Observe,O1,,1221
+nominal,2021-04-11,Fu Jen University,median,0.2,Observe,O2,,1221
+nominal,2021-04-11,Fu Jen University,zero,0.1,Observe,O4,,1221
+nominal,2021-04-11,Fu Jen University,zero,0.15,Observe,O4,,1221
+nominal,2021-04-11,Fu Jen University,zero,0.2,Release,,-0.20172781608577667,1221
+nominal,2021-04-11,Hsinchu,d_pred,0.1,Observe,O1,,2109
+nominal,2021-04-11,Hsinchu,d_pred,0.15,Observe,O1,,2109
+nominal,2021-04-11,Hsinchu,d_pred,0.2,Observe,O1,,2109
+nominal,2021-04-11,Hsinchu,d90,0.1,Observe,O1,,2109
+nominal,2021-04-11,Hsinchu,d90,0.15,Observe,O1,,2109
+nominal,2021-04-11,Hsinchu,d90,0.2,Observe,O1,,2109
+nominal,2021-04-11,Hsinchu,median,0.1,Observe,O1,,2109
+nominal,2021-04-11,Hsinchu,median,0.15,Observe,O2,,2109
+nominal,2021-04-11,Hsinchu,median,0.2,Observe,O3,,2109
+nominal,2021-04-11,Hsinchu,zero,0.1,Observe,O3,,2109
+nominal,2021-04-11,Hsinchu,zero,0.15,Observe,O3,,2109
+nominal,2021-04-11,Hsinchu,zero,0.2,Observe,O3,,2109
+nominal,2021-04-11,Banqiao,d_pred,0.1,Observe,O1,,1463
+nominal,2021-04-11,Banqiao,d_pred,0.15,Observe,O1,,1463
+nominal,2021-04-11,Banqiao,d_pred,0.2,Observe,O1,,1463
+nominal,2021-04-11,Banqiao,d90,0.1,Observe,O1,,1463
+nominal,2021-04-11,Banqiao,d90,0.15,Observe,O1,,1463
+nominal,2021-04-11,Banqiao,d90,0.2,Observe,O1,,1463
+nominal,2021-04-11,Banqiao,median,0.1,Observe,O1,,1463
+nominal,2021-04-11,Banqiao,median,0.15,Observe,O2,,1463
+nominal,2021-04-11,Banqiao,median,0.2,Observe,O2,,1463
+nominal,2021-04-11,Banqiao,zero,0.1,Observe,O3,,1463
+nominal,2021-04-11,Banqiao,zero,0.15,Observe,O4,,1463
+nominal,2021-04-11,Banqiao,zero,0.2,Observe,O4,,1463
+nominal,2021-04-11,Wenxin Forest Park,d_pred,0.1,Observe,O1,,798
+nominal,2021-04-11,Wenxin Forest Park,d_pred,0.15,Observe,O1,,798
+nominal,2021-04-11,Wenxin Forest Park,d_pred,0.2,Observe,O1,,798
+nominal,2021-04-11,Wenxin Forest Park,d90,0.1,Observe,O1,,798
+nominal,2021-04-11,Wenxin Forest Park,d90,0.15,Observe,O1,,798
+nominal,2021-04-11,Wenxin Forest Park,d90,0.2,Observe,O1,,798
+nominal,2021-04-11,Wenxin Forest Park,median,0.1,Observe,O1,,798
+nominal,2021-04-11,Wenxin Forest Park,median,0.15,Observe,O1,,798
+nominal,2021-04-11,Wenxin Forest Park,median,0.2,Observe,O2,,798
+nominal,2021-04-11,Wenxin Forest Park,zero,0.1,Release,,-0.14152611847590627,798
+nominal,2021-04-11,Wenxin Forest Park,zero,0.15,Release,,-0.1310369966618978,798
+nominal,2021-04-11,Wenxin Forest Park,zero,0.2,Release,,-0.1377881102850825,798
+nominal,2021-04-11,Zuoying,d_pred,0.1,Observe,O1,,1783
+nominal,2021-04-11,Zuoying,d_pred,0.15,Observe,O1,,1783
+nominal,2021-04-11,Zuoying,d_pred,0.2,Observe,O1,,1783
+nominal,2021-04-11,Zuoying,d90,0.1,Observe,O1,,1783
+nominal,2021-04-11,Zuoying,d90,0.15,Observe,O1,,1783
+nominal,2021-04-11,Zuoying,d90,0.2,Observe,O1,,1783
+nominal,2021-04-11,Zuoying,median,0.1,Observe,O1,,1783
+nominal,2021-04-11,Zuoying,median,0.15,Observe,O2,,1783
+nominal,2021-04-11,Zuoying,median,0.2,Observe,O2,,1783
+nominal,2021-04-11,Zuoying,zero,0.1,Release,,-0.2804977594100303,1783
+nominal,2021-04-11,Zuoying,zero,0.15,Release,,-0.29234475537240107,1783
+nominal,2021-04-11,Zuoying,zero,0.2,Observe,O3,,1783
+nominal,2021-04-11,Kaohsiung,d_pred,0.1,Observe,O1,,1401
+nominal,2021-04-11,Kaohsiung,d_pred,0.15,Observe,O1,,1401
+nominal,2021-04-11,Kaohsiung,d_pred,0.2,Observe,O1,,1401
+nominal,2021-04-11,Kaohsiung,d90,0.1,Observe,O1,,1401
+nominal,2021-04-11,Kaohsiung,d90,0.15,Observe,O1,,1401
+nominal,2021-04-11,Kaohsiung,d90,0.2,Observe,O1,,1401
+nominal,2021-04-11,Kaohsiung,median,0.1,Observe,O1,,1401
+nominal,2021-04-11,Kaohsiung,median,0.15,Observe,O2,,1401
+nominal,2021-04-11,Kaohsiung,median,0.2,Release,,-0.30754469788611166,1401
+nominal,2021-04-11,Kaohsiung,zero,0.1,Release,,-0.30754469788611166,1401
+nominal,2021-04-11,Kaohsiung,zero,0.15,Release,,-0.30754469788611166,1401
+nominal,2021-04-11,Kaohsiung,zero,0.2,Observe,O3,,1401
+nominal,2021-04-11,Taichung,d_pred,0.1,Observe,O1,,270
+nominal,2021-04-11,Taichung,d_pred,0.15,Observe,O1,,270
+nominal,2021-04-11,Taichung,d_pred,0.2,Observe,O1,,270
+nominal,2021-04-11,Taichung,d90,0.1,Observe,O1,,270
+nominal,2021-04-11,Taichung,d90,0.15,Observe,O1,,270
+nominal,2021-04-11,Taichung,d90,0.2,Observe,O1,,270
+nominal,2021-04-11,Taichung,median,0.1,Observe,O1,,270
+nominal,2021-04-11,Taichung,median,0.15,Observe,O2,,270
+nominal,2021-04-11,Taichung,median,0.2,Observe,O2,,270
+nominal,2021-04-11,Taichung,zero,0.1,Release,,-0.26540732696936253,270
+nominal,2021-04-11,Taichung,zero,0.15,Release,,-0.266221612493635,270
+nominal,2021-04-11,Taichung,zero,0.2,Release,,-0.26540732696936253,270
+nominal,2021-04-11,Yingge,d_pred,0.1,Observe,O1,,669
+nominal,2021-04-11,Yingge,d_pred,0.15,Observe,O1,,669
+nominal,2021-04-11,Yingge,d_pred,0.2,Observe,O1,,669
+nominal,2021-04-11,Yingge,d90,0.1,Observe,O1,,669
+nominal,2021-04-11,Yingge,d90,0.15,Observe,O1,,669
+nominal,2021-04-11,Yingge,d90,0.2,Observe,O1,,669
+nominal,2021-04-11,Yingge,median,0.1,Observe,O1,,669
+nominal,2021-04-11,Yingge,median,0.15,Observe,O1,,669
+nominal,2021-04-11,Yingge,median,0.2,Observe,O2,,669
+nominal,2021-04-11,Yingge,zero,0.1,Observe,O2,,669
+nominal,2021-04-11,Yingge,zero,0.15,Observe,O3,,669
+nominal,2021-04-11,Yingge,zero,0.2,Observe,O3,,669
+nominal,2021-04-11,Nangang,d_pred,0.1,Observe,O1,,239
+nominal,2021-04-11,Nangang,d_pred,0.15,Observe,O1,,239
+nominal,2021-04-11,Nangang,d_pred,0.2,Observe,O1,,239
+nominal,2021-04-11,Nangang,d90,0.1,Observe,O1,,239
+nominal,2021-04-11,Nangang,d90,0.15,Observe,O1,,239
+nominal,2021-04-11,Nangang,d90,0.2,Observe,O1,,239
+nominal,2021-04-11,Nangang,median,0.1,Observe,O1,,239
+nominal,2021-04-11,Nangang,median,0.15,Observe,O2,,239
+nominal,2021-04-11,Nangang,median,0.2,Observe,O2,,239
+nominal,2021-04-11,Nangang,zero,0.1,Release,,-0.0625795097909227,239
+nominal,2021-04-11,Nangang,zero,0.15,Observe,O3,,239
+nominal,2021-04-11,Nangang,zero,0.2,Observe,O3,,239
+nominal,2021-04-11,Daan Forest Park,d_pred,0.1,Observe,O1,,304
+nominal,2021-04-11,Daan Forest Park,d_pred,0.15,Observe,O1,,304
+nominal,2021-04-11,Daan Forest Park,d_pred,0.2,Observe,O1,,304
+nominal,2021-04-11,Daan Forest Park,d90,0.1,Observe,O1,,304
+nominal,2021-04-11,Daan Forest Park,d90,0.15,Observe,O1,,304
+nominal,2021-04-11,Daan Forest Park,d90,0.2,Observe,O1,,304
+nominal,2021-04-11,Daan Forest Park,median,0.1,Observe,O1,,304
+nominal,2021-04-11,Daan Forest Park,median,0.15,Observe,O2,,304
+nominal,2021-04-11,Daan Forest Park,median,0.2,Observe,O2,,304
+nominal,2021-04-11,Daan Forest Park,zero,0.1,Observe,O2,,304
+nominal,2021-04-11,Daan Forest Park,zero,0.15,Observe,O4,,304
+nominal,2021-04-11,Daan Forest Park,zero,0.2,Release,,-0.04955396216265426,304
+nominal,2021-04-11,Pingtung,d_pred,0.1,Observe,O1,,560
+nominal,2021-04-11,Pingtung,d_pred,0.15,Observe,O1,,560
+nominal,2021-04-11,Pingtung,d_pred,0.2,Observe,O1,,560
+nominal,2021-04-11,Pingtung,d90,0.1,Observe,O1,,560
+nominal,2021-04-11,Pingtung,d90,0.15,Observe,O1,,560
+nominal,2021-04-11,Pingtung,d90,0.2,Observe,O1,,560
+nominal,2021-04-11,Pingtung,median,0.1,Observe,O1,,560
+nominal,2021-04-11,Pingtung,median,0.15,Observe,O2,,560
+nominal,2021-04-11,Pingtung,median,0.2,Observe,O2,,560
+nominal,2021-04-11,Pingtung,zero,0.1,Observe,O2,,560
+nominal,2021-04-11,Pingtung,zero,0.15,Observe,O3,,560
+nominal,2021-04-11,Pingtung,zero,0.2,Release,,-0.2011253391170803,560
+nominal,2021-04-11,Tainan,d_pred,0.1,Observe,O1,,351
+nominal,2021-04-11,Tainan,d_pred,0.15,Observe,O1,,351
+nominal,2021-04-11,Tainan,d_pred,0.2,Observe,O1,,351
+nominal,2021-04-11,Tainan,d90,0.1,Observe,O1,,351
+nominal,2021-04-11,Tainan,d90,0.15,Observe,O1,,351
+nominal,2021-04-11,Tainan,d90,0.2,Observe,O1,,351
+nominal,2021-04-11,Tainan,median,0.1,Observe,O1,,351
+nominal,2021-04-11,Tainan,median,0.15,Observe,O2,,351
+nominal,2021-04-11,Tainan,median,0.2,Observe,O2,,351
+nominal,2021-04-11,Tainan,zero,0.1,Observe,O2,,351
+nominal,2021-04-11,Tainan,zero,0.15,Observe,O2,,351
+nominal,2021-04-11,Tainan,zero,0.2,Observe,O2,,351
+nominal,2021-04-11,Taipei,d_pred,0.1,Observe,O1,,156
+nominal,2021-04-11,Taipei,d_pred,0.15,Observe,O1,,156
+nominal,2021-04-11,Taipei,d_pred,0.2,Observe,O1,,156
+nominal,2021-04-11,Taipei,d90,0.1,Observe,O1,,156
+nominal,2021-04-11,Taipei,d90,0.15,Observe,O1,,156
+nominal,2021-04-11,Taipei,d90,0.2,Observe,O1,,156
+nominal,2021-04-11,Taipei,median,0.1,Observe,O1,,156
+nominal,2021-04-11,Taipei,median,0.15,Observe,O2,,156
+nominal,2021-04-11,Taipei,median,0.2,Observe,O2,,156
+nominal,2021-04-11,Taipei,zero,0.1,Observe,O2,,156
+nominal,2021-04-11,Taipei,zero,0.15,Observe,O3,,156
+nominal,2021-04-11,Taipei,zero,0.2,Observe,O4,,156
+nominal,2021-04-11,Central Park,d_pred,0.1,Observe,O1,,172
+nominal,2021-04-11,Central Park,d_pred,0.15,Observe,O1,,172
+nominal,2021-04-11,Central Park,d_pred,0.2,Observe,O1,,172
+nominal,2021-04-11,Central Park,d90,0.1,Observe,O1,,172
+nominal,2021-04-11,Central Park,d90,0.15,Observe,O1,,172
+nominal,2021-04-11,Central Park,d90,0.2,Observe,O1,,172
+nominal,2021-04-11,Central Park,median,0.1,Observe,O1,,172
+nominal,2021-04-11,Central Park,median,0.15,Observe,O2,,172
+nominal,2021-04-11,Central Park,median,0.2,Observe,O2,,172
+nominal,2021-04-11,Central Park,zero,0.1,Observe,O2,,172
+nominal,2021-04-11,Central Park,zero,0.15,Release,,0.052646778589946465,172
+nominal,2021-04-11,Central Park,zero,0.2,Observe,O2,,172
+nominal,2021-04-11,Songshan,d_pred,0.1,Observe,O1,,197
+nominal,2021-04-11,Songshan,d_pred,0.15,Observe,O1,,197
+nominal,2021-04-11,Songshan,d_pred,0.2,Observe,O1,,197
+nominal,2021-04-11,Songshan,d90,0.1,Observe,O1,,197
+nominal,2021-04-11,Songshan,d90,0.15,Observe,O1,,197
+nominal,2021-04-11,Songshan,d90,0.2,Observe,O1,,197
+nominal,2021-04-11,Songshan,median,0.1,Observe,O1,,197
+nominal,2021-04-11,Songshan,median,0.15,Observe,O2,,197
+nominal,2021-04-11,Songshan,median,0.2,Observe,O2,,197
+nominal,2021-04-11,Songshan,zero,0.1,Observe,O2,,197
+nominal,2021-04-11,Songshan,zero,0.15,Observe,O2,,197
+nominal,2021-04-11,Songshan,zero,0.2,Observe,O4,,197
+nominal,2021-04-11,Yilan,d_pred,0.1,Observe,O1,,394
+nominal,2021-04-11,Yilan,d_pred,0.15,Observe,O1,,394
+nominal,2021-04-11,Yilan,d_pred,0.2,Observe,O1,,394
+nominal,2021-04-11,Yilan,d90,0.1,Observe,O1,,394
+nominal,2021-04-11,Yilan,d90,0.15,Observe,O1,,394
+nominal,2021-04-11,Yilan,d90,0.2,Observe,O1,,394
+nominal,2021-04-11,Yilan,median,0.1,Observe,O1,,394
+nominal,2021-04-11,Yilan,median,0.15,Observe,O1,,394
+nominal,2021-04-11,Yilan,median,0.2,Observe,O2,,394
+nominal,2021-04-11,Yilan,zero,0.1,Observe,O2,,394
+nominal,2021-04-11,Yilan,zero,0.15,Observe,O2,,394
+nominal,2021-04-11,Yilan,zero,0.2,Release,,-0.0666160422071111,394
+nominal,2021-04-11,Gangshan,d_pred,0.1,Observe,O1,,362
+nominal,2021-04-11,Gangshan,d_pred,0.15,Observe,O1,,362
+nominal,2021-04-11,Gangshan,d_pred,0.2,Observe,O1,,362
+nominal,2021-04-11,Gangshan,d90,0.1,Observe,O1,,362
+nominal,2021-04-11,Gangshan,d90,0.15,Observe,O1,,362
+nominal,2021-04-11,Gangshan,d90,0.2,Observe,O1,,362
+nominal,2021-04-11,Gangshan,median,0.1,Observe,O1,,362
+nominal,2021-04-11,Gangshan,median,0.15,Observe,O2,,362
+nominal,2021-04-11,Gangshan,median,0.2,Observe,O2,,362
+nominal,2021-04-11,Gangshan,zero,0.1,Observe,O2,,362
+nominal,2021-04-11,Gangshan,zero,0.15,Observe,O2,,362
+nominal,2021-04-11,Gangshan,zero,0.2,Observe,O2,,362
+nominal,2021-04-11,Taitung,d_pred,0.1,Observe,O1,,81
+nominal,2021-04-11,Taitung,d_pred,0.15,Observe,O1,,81
+nominal,2021-04-11,Taitung,d_pred,0.2,Observe,O1,,81
+nominal,2021-04-11,Taitung,d90,0.1,Observe,O1,,81
+nominal,2021-04-11,Taitung,d90,0.15,Observe,O1,,81
+nominal,2021-04-11,Taitung,d90,0.2,Observe,O1,,81
+nominal,2021-04-11,Taitung,median,0.1,Observe,O1,,81
+nominal,2021-04-11,Taitung,median,0.15,Observe,O1,,81
+nominal,2021-04-11,Taitung,median,0.2,Observe,O2,,81
+nominal,2021-04-11,Taitung,zero,0.1,Observe,O2,,81
+nominal,2021-04-11,Taitung,zero,0.15,Observe,O2,,81
+nominal,2021-04-11,Taitung,zero,0.2,Observe,O2,,81
+nominal,2021-04-11,Chiayi,d_pred,0.1,Observe,O1,,28
+nominal,2021-04-11,Chiayi,d_pred,0.15,Observe,O1,,28
+nominal,2021-04-11,Chiayi,d_pred,0.2,Observe,O1,,28
+nominal,2021-04-11,Chiayi,d90,0.1,Observe,O1,,28
+nominal,2021-04-11,Chiayi,d90,0.15,Observe,O1,,28
+nominal,2021-04-11,Chiayi,d90,0.2,Observe,O1,,28
+nominal,2021-04-11,Chiayi,median,0.1,Observe,O1,,28
+nominal,2021-04-11,Chiayi,median,0.15,Observe,O2,,28
+nominal,2021-04-11,Chiayi,median,0.2,Observe,O2,,28
+nominal,2021-04-11,Chiayi,zero,0.1,Observe,O2,,28
+nominal,2021-04-11,Chiayi,zero,0.15,Observe,O2,,28
+nominal,2021-04-11,Chiayi,zero,0.2,Observe,O2,,28
+nominal,2021-04-11,Hualien,d_pred,0.1,Observe,O1,,86
+nominal,2021-04-11,Hualien,d_pred,0.15,Observe,O1,,86
+nominal,2021-04-11,Hualien,d_pred,0.2,Observe,O1,,86
+nominal,2021-04-11,Hualien,d90,0.1,Observe,O1,,86
+nominal,2021-04-11,Hualien,d90,0.15,Observe,O1,,86
+nominal,2021-04-11,Hualien,d90,0.2,Observe,O1,,86
+nominal,2021-04-11,Hualien,median,0.1,Observe,O1,,86
+nominal,2021-04-11,Hualien,median,0.15,Observe,O2,,86
+nominal,2021-04-11,Hualien,median,0.2,Observe,O2,,86
+nominal,2021-04-11,Hualien,zero,0.1,Observe,O2,,86
+nominal,2021-04-11,Hualien,zero,0.15,Observe,O2,,86
+nominal,2021-04-11,Hualien,zero,0.2,Observe,O2,,86
+nominal,2021-04-11,Yunlin,d_pred,0.1,Observe,O1,,91
+nominal,2021-04-11,Yunlin,d_pred,0.15,Observe,O1,,91
+nominal,2021-04-11,Yunlin,d_pred,0.2,Observe,O1,,91
+nominal,2021-04-11,Yunlin,d90,0.1,Observe,O1,,91
+nominal,2021-04-11,Yunlin,d90,0.15,Observe,O1,,91
+nominal,2021-04-11,Yunlin,d90,0.2,Observe,O1,,91
+nominal,2021-04-11,Yunlin,median,0.1,Observe,O1,,91
+nominal,2021-04-11,Yunlin,median,0.15,Observe,O1,,91
+nominal,2021-04-11,Yunlin,median,0.2,Observe,O2,,91
+nominal,2021-04-11,Yunlin,zero,0.1,Observe,O2,,91
+nominal,2021-04-11,Yunlin,zero,0.15,Observe,O2,,91
+nominal,2021-04-11,Yunlin,zero,0.2,Observe,O2,,91
+nominal,2021-04-11,Changhua,d_pred,0.1,Observe,O1,,90
+nominal,2021-04-11,Changhua,d_pred,0.15,Observe,O1,,90
+nominal,2021-04-11,Changhua,d_pred,0.2,Observe,O1,,90
+nominal,2021-04-11,Changhua,d90,0.1,Observe,O1,,90
+nominal,2021-04-11,Changhua,d90,0.15,Observe,O1,,90
+nominal,2021-04-11,Changhua,d90,0.2,Observe,O1,,90
+nominal,2021-04-11,Changhua,median,0.1,Observe,O1,,90
+nominal,2021-04-11,Changhua,median,0.15,Observe,O2,,90
+nominal,2021-04-11,Changhua,median,0.2,Observe,O2,,90
+nominal,2021-04-11,Changhua,zero,0.1,Observe,O2,,90
+nominal,2021-04-11,Changhua,zero,0.15,Observe,O3,,90
+nominal,2021-04-11,Changhua,zero,0.2,Observe,O2,,90
+nominal,2021-04-11,Miaoli,d_pred,0.1,Observe,O1,,107
+nominal,2021-04-11,Miaoli,d_pred,0.15,Observe,O1,,107
+nominal,2021-04-11,Miaoli,d_pred,0.2,Observe,O1,,107
+nominal,2021-04-11,Miaoli,d90,0.1,Observe,O1,,107
+nominal,2021-04-11,Miaoli,d90,0.15,Observe,O1,,107
+nominal,2021-04-11,Miaoli,d90,0.2,Observe,O1,,107
+nominal,2021-04-11,Miaoli,median,0.1,Observe,O1,,107
+nominal,2021-04-11,Miaoli,median,0.15,Observe,O2,,107
+nominal,2021-04-11,Miaoli,median,0.2,Observe,O2,,107
+nominal,2021-04-11,Miaoli,zero,0.1,Observe,O2,,107
+nominal,2021-04-11,Miaoli,zero,0.15,Observe,O2,,107
+nominal,2021-04-11,Miaoli,zero,0.2,Observe,O2,,107
+nominal,2021-04-11,Keelung,d_pred,0.1,Observe,O1,,15
+nominal,2021-04-11,Keelung,d_pred,0.15,Observe,O1,,15
+nominal,2021-04-11,Keelung,d_pred,0.2,Observe,O1,,15
+nominal,2021-04-11,Keelung,d90,0.1,Observe,O1,,15
+nominal,2021-04-11,Keelung,d90,0.15,Observe,O1,,15
+nominal,2021-04-11,Keelung,d90,0.2,Observe,O1,,15
+nominal,2021-04-11,Keelung,median,0.1,Observe,O1,,15
+nominal,2021-04-11,Keelung,median,0.15,Observe,O2,,15
+nominal,2021-04-11,Keelung,median,0.2,Observe,O2,,15
+nominal,2021-04-11,Keelung,zero,0.1,Observe,O2,,15
+nominal,2021-04-11,Keelung,zero,0.15,Observe,O2,,15
+nominal,2021-04-11,Keelung,zero,0.2,Observe,O2,,15
+nominal,2022-04-11,Songzhu,d_pred,0.1,Observe,O1,,1368
+nominal,2022-04-11,Songzhu,d_pred,0.15,Observe,O1,,1368
+nominal,2022-04-11,Songzhu,d_pred,0.2,Observe,O1,,1368
+nominal,2022-04-11,Songzhu,d90,0.1,Observe,O1,,1368
+nominal,2022-04-11,Songzhu,d90,0.15,Observe,O1,,1368
+nominal,2022-04-11,Songzhu,d90,0.2,Observe,O1,,1368
+nominal,2022-04-11,Songzhu,median,0.1,Observe,O1,,1368
+nominal,2022-04-11,Songzhu,median,0.15,Observe,O1,,1368
+nominal,2022-04-11,Songzhu,median,0.2,Observe,O1,,1368
+nominal,2022-04-11,Songzhu,zero,0.1,Release,,-0.11143255937651389,1368
+nominal,2022-04-11,Songzhu,zero,0.15,Observe,O4,,1368
+nominal,2022-04-11,Songzhu,zero,0.2,Observe,O4,,1368
+nominal,2022-04-11,Taoyuan,d_pred,0.1,Observe,O1,,2233
+nominal,2022-04-11,Taoyuan,d_pred,0.15,Observe,O1,,2233
+nominal,2022-04-11,Taoyuan,d_pred,0.2,Observe,O1,,2233
+nominal,2022-04-11,Taoyuan,d90,0.1,Observe,O1,,2233
+nominal,2022-04-11,Taoyuan,d90,0.15,Observe,O1,,2233
+nominal,2022-04-11,Taoyuan,d90,0.2,Observe,O1,,2233
+nominal,2022-04-11,Taoyuan,median,0.1,Observe,O1,,2233
+nominal,2022-04-11,Taoyuan,median,0.15,Observe,O1,,2233
+nominal,2022-04-11,Taoyuan,median,0.2,Observe,O1,,2233
+nominal,2022-04-11,Taoyuan,zero,0.1,Observe,O3,,2233
+nominal,2022-04-11,Taoyuan,zero,0.15,Observe,O4,,2233
+nominal,2022-04-11,Taoyuan,zero,0.2,Observe,O4,,2233
+nominal,2022-04-11,Fu Jen University,d_pred,0.1,Observe,O1,,1249
+nominal,2022-04-11,Fu Jen University,d_pred,0.15,Observe,O1,,1249
+nominal,2022-04-11,Fu Jen University,d_pred,0.2,Observe,O1,,1249
+nominal,2022-04-11,Fu Jen University,d90,0.1,Observe,O1,,1249
+nominal,2022-04-11,Fu Jen University,d90,0.15,Observe,O1,,1249
+nominal,2022-04-11,Fu Jen University,d90,0.2,Observe,O1,,1249
+nominal,2022-04-11,Fu Jen University,median,0.1,Observe,O1,,1249
+nominal,2022-04-11,Fu Jen University,median,0.15,Observe,O1,,1249
+nominal,2022-04-11,Fu Jen University,median,0.2,Observe,O1,,1249
+nominal,2022-04-11,Fu Jen University,zero,0.1,Release,,-0.11208537033269426,1249
+nominal,2022-04-11,Fu Jen University,zero,0.15,Release,,-0.09271429497926563,1249
+nominal,2022-04-11,Fu Jen University,zero,0.2,Observe,O4,,1249
+nominal,2022-04-11,Hsinchu,d_pred,0.1,Observe,O1,,1640
+nominal,2022-04-11,Hsinchu,d_pred,0.15,Observe,O1,,1640
+nominal,2022-04-11,Hsinchu,d_pred,0.2,Observe,O1,,1640
+nominal,2022-04-11,Hsinchu,d90,0.1,Observe,O1,,1640
+nominal,2022-04-11,Hsinchu,d90,0.15,Observe,O1,,1640
+nominal,2022-04-11,Hsinchu,d90,0.2,Observe,O1,,1640
+nominal,2022-04-11,Hsinchu,median,0.1,Observe,O1,,1640
+nominal,2022-04-11,Hsinchu,median,0.15,Observe,O1,,1640
+nominal,2022-04-11,Hsinchu,median,0.2,Observe,O1,,1640
+nominal,2022-04-11,Hsinchu,zero,0.1,Observe,O3,,1640
+nominal,2022-04-11,Hsinchu,zero,0.15,Observe,O3,,1640
+nominal,2022-04-11,Hsinchu,zero,0.2,Observe,O3,,1640
+nominal,2022-04-11,Banqiao,d_pred,0.1,Observe,O1,,1043
+nominal,2022-04-11,Banqiao,d_pred,0.15,Observe,O1,,1043
+nominal,2022-04-11,Banqiao,d_pred,0.2,Observe,O1,,1043
+nominal,2022-04-11,Banqiao,d90,0.1,Observe,O1,,1043
+nominal,2022-04-11,Banqiao,d90,0.15,Observe,O1,,1043
+nominal,2022-04-11,Banqiao,d90,0.2,Observe,O1,,1043
+nominal,2022-04-11,Banqiao,median,0.1,Observe,O1,,1043
+nominal,2022-04-11,Banqiao,median,0.15,Observe,O1,,1043
+nominal,2022-04-11,Banqiao,median,0.2,Observe,O1,,1043
+nominal,2022-04-11,Banqiao,zero,0.1,Observe,O3,,1043
+nominal,2022-04-11,Banqiao,zero,0.15,Observe,O3,,1043
+nominal,2022-04-11,Banqiao,zero,0.2,Observe,O3,,1043
+nominal,2022-04-11,Wenxin Forest Park,d_pred,0.1,Observe,O1,,667
+nominal,2022-04-11,Wenxin Forest Park,d_pred,0.15,Observe,O1,,667
+nominal,2022-04-11,Wenxin Forest Park,d_pred,0.2,Observe,O1,,667
+nominal,2022-04-11,Wenxin Forest Park,d90,0.1,Observe,O1,,667
+nominal,2022-04-11,Wenxin Forest Park,d90,0.15,Observe,O1,,667
+nominal,2022-04-11,Wenxin Forest Park,d90,0.2,Observe,O1,,667
+nominal,2022-04-11,Wenxin Forest Park,median,0.1,Observe,O1,,667
+nominal,2022-04-11,Wenxin Forest Park,median,0.15,Observe,O1,,667
+nominal,2022-04-11,Wenxin Forest Park,median,0.2,Observe,O1,,667
+nominal,2022-04-11,Wenxin Forest Park,zero,0.1,Observe,O3,,667
+nominal,2022-04-11,Wenxin Forest Park,zero,0.15,Observe,O4,,667
+nominal,2022-04-11,Wenxin Forest Park,zero,0.2,Observe,O3,,667
+nominal,2022-04-11,Zuoying,d_pred,0.1,Observe,O1,,1414
+nominal,2022-04-11,Zuoying,d_pred,0.15,Observe,O1,,1414
+nominal,2022-04-11,Zuoying,d_pred,0.2,Observe,O1,,1414
+nominal,2022-04-11,Zuoying,d90,0.1,Observe,O1,,1414
+nominal,2022-04-11,Zuoying,d90,0.15,Observe,O1,,1414
+nominal,2022-04-11,Zuoying,d90,0.2,Observe,O1,,1414
+nominal,2022-04-11,Zuoying,median,0.1,Observe,O1,,1414
+nominal,2022-04-11,Zuoying,median,0.15,Observe,O1,,1414
+nominal,2022-04-11,Zuoying,median,0.2,Observe,O1,,1414
+nominal,2022-04-11,Zuoying,zero,0.1,Release,,-0.0976685916766606,1414
+nominal,2022-04-11,Zuoying,zero,0.15,Release,,-0.0976685916766606,1414
+nominal,2022-04-11,Zuoying,zero,0.2,Release,,-0.0976685916766606,1414
+nominal,2022-04-11,Kaohsiung,d_pred,0.1,Observe,O1,,1931
+nominal,2022-04-11,Kaohsiung,d_pred,0.15,Observe,O1,,1931
+nominal,2022-04-11,Kaohsiung,d_pred,0.2,Observe,O1,,1931
+nominal,2022-04-11,Kaohsiung,d90,0.1,Observe,O1,,1931
+nominal,2022-04-11,Kaohsiung,d90,0.15,Observe,O1,,1931
+nominal,2022-04-11,Kaohsiung,d90,0.2,Observe,O1,,1931
+nominal,2022-04-11,Kaohsiung,median,0.1,Observe,O1,,1931
+nominal,2022-04-11,Kaohsiung,median,0.15,Observe,O1,,1931
+nominal,2022-04-11,Kaohsiung,median,0.2,Observe,O1,,1931
+nominal,2022-04-11,Kaohsiung,zero,0.1,Release,,-0.24361437284742082,1931
+nominal,2022-04-11,Kaohsiung,zero,0.15,Observe,O4,,1931
+nominal,2022-04-11,Kaohsiung,zero,0.2,Observe,O4,,1931
+nominal,2022-04-11,Taichung,d_pred,0.1,Observe,O1,,288
+nominal,2022-04-11,Taichung,d_pred,0.15,Observe,O1,,288
+nominal,2022-04-11,Taichung,d_pred,0.2,Observe,O1,,288
+nominal,2022-04-11,Taichung,d90,0.1,Observe,O1,,288
+nominal,2022-04-11,Taichung,d90,0.15,Observe,O1,,288
+nominal,2022-04-11,Taichung,d90,0.2,Observe,O1,,288
+nominal,2022-04-11,Taichung,median,0.1,Observe,O1,,288
+nominal,2022-04-11,Taichung,median,0.15,Observe,O1,,288
+nominal,2022-04-11,Taichung,median,0.2,Observe,O1,,288
+nominal,2022-04-11,Taichung,zero,0.1,Observe,O2,,288
+nominal,2022-04-11,Taichung,zero,0.15,Observe,O2,,288
+nominal,2022-04-11,Taichung,zero,0.2,Release,,-0.1667022935990915,288
+nominal,2022-04-11,Yingge,d_pred,0.1,Observe,O1,,317
+nominal,2022-04-11,Yingge,d_pred,0.15,Observe,O1,,317
+nominal,2022-04-11,Yingge,d_pred,0.2,Observe,O1,,317
+nominal,2022-04-11,Yingge,d90,0.1,Observe,O1,,317
+nominal,2022-04-11,Yingge,d90,0.15,Observe,O1,,317
+nominal,2022-04-11,Yingge,d90,0.2,Observe,O1,,317
+nominal,2022-04-11,Yingge,median,0.1,Observe,O1,,317
+nominal,2022-04-11,Yingge,median,0.15,Observe,O1,,317
+nominal,2022-04-11,Yingge,median,0.2,Observe,O1,,317
+nominal,2022-04-11,Yingge,zero,0.1,Observe,O2,,317
+nominal,2022-04-11,Yingge,zero,0.15,Observe,O3,,317
+nominal,2022-04-11,Yingge,zero,0.2,Release,,-0.07375922078337624,317
+nominal,2022-04-11,Nangang,d_pred,0.1,Observe,O1,,237
+nominal,2022-04-11,Nangang,d_pred,0.15,Observe,O1,,237
+nominal,2022-04-11,Nangang,d_pred,0.2,Observe,O1,,237
+nominal,2022-04-11,Nangang,d90,0.1,Observe,O1,,237
+nominal,2022-04-11,Nangang,d90,0.15,Observe,O1,,237
+nominal,2022-04-11,Nangang,d90,0.2,Observe,O1,,237
+nominal,2022-04-11,Nangang,median,0.1,Observe,O1,,237
+nominal,2022-04-11,Nangang,median,0.15,Observe,O1,,237
+nominal,2022-04-11,Nangang,median,0.2,Observe,O1,,237
+nominal,2022-04-11,Nangang,zero,0.1,Observe,O2,,237
+nominal,2022-04-11,Nangang,zero,0.15,Observe,O3,,237
+nominal,2022-04-11,Nangang,zero,0.2,Observe,O3,,237
+nominal,2022-04-11,Daan Forest Park,d_pred,0.1,Observe,O1,,315
+nominal,2022-04-11,Daan Forest Park,d_pred,0.15,Observe,O1,,315
+nominal,2022-04-11,Daan Forest Park,d_pred,0.2,Observe,O1,,315
+nominal,2022-04-11,Daan Forest Park,d90,0.1,Observe,O1,,315
+nominal,2022-04-11,Daan Forest Park,d90,0.15,Observe,O1,,315
+nominal,2022-04-11,Daan Forest Park,d90,0.2,Observe,O1,,315
+nominal,2022-04-11,Daan Forest Park,median,0.1,Observe,O1,,315
+nominal,2022-04-11,Daan Forest Park,median,0.15,Observe,O1,,315
+nominal,2022-04-11,Daan Forest Park,median,0.2,Observe,O1,,315
+nominal,2022-04-11,Daan Forest Park,zero,0.1,Observe,O2,,315
+nominal,2022-04-11,Daan Forest Park,zero,0.15,Observe,O4,,315
+nominal,2022-04-11,Daan Forest Park,zero,0.2,Observe,O3,,315
+nominal,2022-04-11,Pingtung,d_pred,0.1,Observe,O1,,526
+nominal,2022-04-11,Pingtung,d_pred,0.15,Observe,O1,,526
+nominal,2022-04-11,Pingtung,d_pred,0.2,Observe,O1,,526
+nominal,2022-04-11,Pingtung,d90,0.1,Observe,O1,,526
+nominal,2022-04-11,Pingtung,d90,0.15,Observe,O1,,526
+nominal,2022-04-11,Pingtung,d90,0.2,Observe,O1,,526
+nominal,2022-04-11,Pingtung,median,0.1,Observe,O1,,526
+nominal,2022-04-11,Pingtung,median,0.15,Observe,O1,,526
+nominal,2022-04-11,Pingtung,median,0.2,Observe,O1,,526
+nominal,2022-04-11,Pingtung,zero,0.1,Observe,O2,,526
+nominal,2022-04-11,Pingtung,zero,0.15,Observe,O3,,526
+nominal,2022-04-11,Pingtung,zero,0.2,Observe,O4,,526
+nominal,2022-04-11,Tainan,d_pred,0.1,Observe,O1,,1036
+nominal,2022-04-11,Tainan,d_pred,0.15,Observe,O1,,1036
+nominal,2022-04-11,Tainan,d_pred,0.2,Observe,O1,,1036
+nominal,2022-04-11,Tainan,d90,0.1,Observe,O1,,1036
+nominal,2022-04-11,Tainan,d90,0.15,Observe,O1,,1036
+nominal,2022-04-11,Tainan,d90,0.2,Observe,O1,,1036
+nominal,2022-04-11,Tainan,median,0.1,Observe,O1,,1036
+nominal,2022-04-11,Tainan,median,0.15,Observe,O1,,1036
+nominal,2022-04-11,Tainan,median,0.2,Observe,O1,,1036
+nominal,2022-04-11,Tainan,zero,0.1,Observe,O2,,1036
+nominal,2022-04-11,Tainan,zero,0.15,Observe,O2,,1036
+nominal,2022-04-11,Tainan,zero,0.2,Release,,-0.25651222907008153,1036
+nominal,2022-04-11,Taipei,d_pred,0.1,Observe,O1,,201
+nominal,2022-04-11,Taipei,d_pred,0.15,Observe,O1,,201
+nominal,2022-04-11,Taipei,d_pred,0.2,Observe,O1,,201
+nominal,2022-04-11,Taipei,d90,0.1,Observe,O1,,201
+nominal,2022-04-11,Taipei,d90,0.15,Observe,O1,,201
+nominal,2022-04-11,Taipei,d90,0.2,Observe,O1,,201
+nominal,2022-04-11,Taipei,median,0.1,Observe,O1,,201
+nominal,2022-04-11,Taipei,median,0.15,Observe,O1,,201
+nominal,2022-04-11,Taipei,median,0.2,Observe,O1,,201
+nominal,2022-04-11,Taipei,zero,0.1,Observe,O2,,201
+nominal,2022-04-11,Taipei,zero,0.15,Observe,O4,,201
+nominal,2022-04-11,Taipei,zero,0.2,Observe,O4,,201
+nominal,2022-04-11,Central Park,d_pred,0.1,Observe,O1,,145
+nominal,2022-04-11,Central Park,d_pred,0.15,Observe,O1,,145
+nominal,2022-04-11,Central Park,d_pred,0.2,Observe,O1,,145
+nominal,2022-04-11,Central Park,d90,0.1,Observe,O1,,145
+nominal,2022-04-11,Central Park,d90,0.15,Observe,O1,,145
+nominal,2022-04-11,Central Park,d90,0.2,Observe,O1,,145
+nominal,2022-04-11,Central Park,median,0.1,Observe,O1,,145
+nominal,2022-04-11,Central Park,median,0.15,Observe,O1,,145
+nominal,2022-04-11,Central Park,median,0.2,Observe,O1,,145
+nominal,2022-04-11,Central Park,zero,0.1,Observe,O2,,145
+nominal,2022-04-11,Central Park,zero,0.15,Observe,O2,,145
+nominal,2022-04-11,Central Park,zero,0.2,Release,,-0.07412621374236375,145
+nominal,2022-04-11,Songshan,d_pred,0.1,Observe,O1,,204
+nominal,2022-04-11,Songshan,d_pred,0.15,Observe,O1,,204
+nominal,2022-04-11,Songshan,d_pred,0.2,Observe,O1,,204
+nominal,2022-04-11,Songshan,d90,0.1,Observe,O1,,204
+nominal,2022-04-11,Songshan,d90,0.15,Observe,O1,,204
+nominal,2022-04-11,Songshan,d90,0.2,Observe,O1,,204
+nominal,2022-04-11,Songshan,median,0.1,Observe,O1,,204
+nominal,2022-04-11,Songshan,median,0.15,Observe,O1,,204
+nominal,2022-04-11,Songshan,median,0.2,Observe,O1,,204
+nominal,2022-04-11,Songshan,zero,0.1,Observe,O2,,204
+nominal,2022-04-11,Songshan,zero,0.15,Observe,O3,,204
+nominal,2022-04-11,Songshan,zero,0.2,Observe,O3,,204
+nominal,2022-04-11,Yilan,d_pred,0.1,Observe,O1,,160
+nominal,2022-04-11,Yilan,d_pred,0.15,Observe,O1,,160
+nominal,2022-04-11,Yilan,d_pred,0.2,Observe,O1,,160
+nominal,2022-04-11,Yilan,d90,0.1,Observe,O1,,160
+nominal,2022-04-11,Yilan,d90,0.15,Observe,O1,,160
+nominal,2022-04-11,Yilan,d90,0.2,Observe,O1,,160
+nominal,2022-04-11,Yilan,median,0.1,Observe,O1,,160
+nominal,2022-04-11,Yilan,median,0.15,Observe,O1,,160
+nominal,2022-04-11,Yilan,median,0.2,Observe,O1,,160
+nominal,2022-04-11,Yilan,zero,0.1,Observe,O2,,160
+nominal,2022-04-11,Yilan,zero,0.15,Release,,-0.07527007883438161,160
+nominal,2022-04-11,Yilan,zero,0.2,Release,,-0.07527007883438161,160
+nominal,2022-04-11,Gangshan,d_pred,0.1,Observe,O1,,167
+nominal,2022-04-11,Gangshan,d_pred,0.15,Observe,O1,,167
+nominal,2022-04-11,Gangshan,d_pred,0.2,Observe,O1,,167
+nominal,2022-04-11,Gangshan,d90,0.1,Observe,O1,,167
+nominal,2022-04-11,Gangshan,d90,0.15,Observe,O1,,167
+nominal,2022-04-11,Gangshan,d90,0.2,Observe,O1,,167
+nominal,2022-04-11,Gangshan,median,0.1,Observe,O1,,167
+nominal,2022-04-11,Gangshan,median,0.15,Observe,O1,,167
+nominal,2022-04-11,Gangshan,median,0.2,Observe,O1,,167
+nominal,2022-04-11,Gangshan,zero,0.1,Observe,O2,,167
+nominal,2022-04-11,Gangshan,zero,0.15,Observe,O2,,167
+nominal,2022-04-11,Gangshan,zero,0.2,Observe,O2,,167
+nominal,2022-04-11,Taitung,d_pred,0.1,Observe,O1,,68
+nominal,2022-04-11,Taitung,d_pred,0.15,Observe,O1,,68
+nominal,2022-04-11,Taitung,d_pred,0.2,Observe,O1,,68
+nominal,2022-04-11,Taitung,d90,0.1,Observe,O1,,68
+nominal,2022-04-11,Taitung,d90,0.15,Observe,O1,,68
+nominal,2022-04-11,Taitung,d90,0.2,Observe,O1,,68
+nominal,2022-04-11,Taitung,median,0.1,Observe,O1,,68
+nominal,2022-04-11,Taitung,median,0.15,Observe,O1,,68
+nominal,2022-04-11,Taitung,median,0.2,Observe,O1,,68
+nominal,2022-04-11,Taitung,zero,0.1,Observe,O2,,68
+nominal,2022-04-11,Taitung,zero,0.15,Observe,O2,,68
+nominal,2022-04-11,Taitung,zero,0.2,Observe,O2,,68
+nominal,2022-04-11,Chiayi,d_pred,0.1,Observe,O1,,6
+nominal,2022-04-11,Chiayi,d_pred,0.15,Observe,O1,,6
+nominal,2022-04-11,Chiayi,d_pred,0.2,Observe,O1,,6
+nominal,2022-04-11,Chiayi,d90,0.1,Observe,O1,,6
+nominal,2022-04-11,Chiayi,d90,0.15,Observe,O1,,6
+nominal,2022-04-11,Chiayi,d90,0.2,Observe,O1,,6
+nominal,2022-04-11,Chiayi,median,0.1,Observe,O1,,6
+nominal,2022-04-11,Chiayi,median,0.15,Observe,O1,,6
+nominal,2022-04-11,Chiayi,median,0.2,Observe,O1,,6
+nominal,2022-04-11,Chiayi,zero,0.1,Observe,O2,,6
+nominal,2022-04-11,Chiayi,zero,0.15,Observe,O2,,6
+nominal,2022-04-11,Chiayi,zero,0.2,Observe,O2,,6
+nominal,2022-04-11,Hualien,d_pred,0.1,Observe,O1,,71
+nominal,2022-04-11,Hualien,d_pred,0.15,Observe,O1,,71
+nominal,2022-04-11,Hualien,d_pred,0.2,Observe,O1,,71
+nominal,2022-04-11,Hualien,d90,0.1,Observe,O1,,71
+nominal,2022-04-11,Hualien,d90,0.15,Observe,O1,,71
+nominal,2022-04-11,Hualien,d90,0.2,Observe,O1,,71
+nominal,2022-04-11,Hualien,median,0.1,Observe,O1,,71
+nominal,2022-04-11,Hualien,median,0.15,Observe,O1,,71
+nominal,2022-04-11,Hualien,median,0.2,Observe,O1,,71
+nominal,2022-04-11,Hualien,zero,0.1,Observe,O2,,71
+nominal,2022-04-11,Hualien,zero,0.15,Observe,O2,,71
+nominal,2022-04-11,Hualien,zero,0.2,Observe,O2,,71
+nominal,2022-04-11,Yunlin,d_pred,0.1,Observe,O1,,77
+nominal,2022-04-11,Yunlin,d_pred,0.15,Observe,O1,,77
+nominal,2022-04-11,Yunlin,d_pred,0.2,Observe,O1,,77
+nominal,2022-04-11,Yunlin,d90,0.1,Observe,O1,,77
+nominal,2022-04-11,Yunlin,d90,0.15,Observe,O1,,77
+nominal,2022-04-11,Yunlin,d90,0.2,Observe,O1,,77
+nominal,2022-04-11,Yunlin,median,0.1,Observe,O1,,77
+nominal,2022-04-11,Yunlin,median,0.15,Observe,O1,,77
+nominal,2022-04-11,Yunlin,median,0.2,Observe,O1,,77
+nominal,2022-04-11,Yunlin,zero,0.1,Observe,O2,,77
+nominal,2022-04-11,Yunlin,zero,0.15,Observe,O2,,77
+nominal,2022-04-11,Yunlin,zero,0.2,Observe,O2,,77
+nominal,2022-04-11,Changhua,d_pred,0.1,Observe,O1,,46
+nominal,2022-04-11,Changhua,d_pred,0.15,Observe,O1,,46
+nominal,2022-04-11,Changhua,d_pred,0.2,Observe,O1,,46
+nominal,2022-04-11,Changhua,d90,0.1,Observe,O1,,46
+nominal,2022-04-11,Changhua,d90,0.15,Observe,O1,,46
+nominal,2022-04-11,Changhua,d90,0.2,Observe,O1,,46
+nominal,2022-04-11,Changhua,median,0.1,Observe,O1,,46
+nominal,2022-04-11,Changhua,median,0.15,Observe,O1,,46
+nominal,2022-04-11,Changhua,median,0.2,Observe,O1,,46
+nominal,2022-04-11,Changhua,zero,0.1,Observe,O2,,46
+nominal,2022-04-11,Changhua,zero,0.15,Observe,O2,,46
+nominal,2022-04-11,Changhua,zero,0.2,Release,,-0.24637654479164367,46
+nominal,2022-04-11,Miaoli,d_pred,0.1,Observe,O1,,134
+nominal,2022-04-11,Miaoli,d_pred,0.15,Observe,O1,,134
+nominal,2022-04-11,Miaoli,d_pred,0.2,Observe,O1,,134
+nominal,2022-04-11,Miaoli,d90,0.1,Observe,O1,,134
+nominal,2022-04-11,Miaoli,d90,0.15,Observe,O1,,134
+nominal,2022-04-11,Miaoli,d90,0.2,Observe,O1,,134
+nominal,2022-04-11,Miaoli,median,0.1,Observe,O1,,134
+nominal,2022-04-11,Miaoli,median,0.15,Observe,O1,,134
+nominal,2022-04-11,Miaoli,median,0.2,Observe,O1,,134
+nominal,2022-04-11,Miaoli,zero,0.1,Observe,O2,,134
+nominal,2022-04-11,Miaoli,zero,0.15,Observe,O2,,134
+nominal,2022-04-11,Miaoli,zero,0.2,Observe,O2,,134
+nominal,2022-04-11,Keelung,d_pred,0.1,Observe,O1,,14
+nominal,2022-04-11,Keelung,d_pred,0.15,Observe,O1,,14
+nominal,2022-04-11,Keelung,d_pred,0.2,Observe,O1,,14
+nominal,2022-04-11,Keelung,d90,0.1,Observe,O1,,14
+nominal,2022-04-11,Keelung,d90,0.15,Observe,O1,,14
+nominal,2022-04-11,Keelung,d90,0.2,Observe,O1,,14
+nominal,2022-04-11,Keelung,median,0.1,Observe,O1,,14
+nominal,2022-04-11,Keelung,median,0.15,Observe,O1,,14
+nominal,2022-04-11,Keelung,median,0.2,Observe,O1,,14
+nominal,2022-04-11,Keelung,zero,0.1,Observe,O2,,14
+nominal,2022-04-11,Keelung,zero,0.15,Observe,O2,,14
+nominal,2022-04-11,Keelung,zero,0.2,Observe,O2,,14
+nominal,2023-04-11,Songzhu,d_pred,0.1,Observe,O1,,551
+nominal,2023-04-11,Songzhu,d_pred,0.15,Observe,O1,,551
+nominal,2023-04-11,Songzhu,d_pred,0.2,Observe,O1,,551
+nominal,2023-04-11,Songzhu,d90,0.1,Observe,O1,,551
+nominal,2023-04-11,Songzhu,d90,0.15,Observe,O1,,551
+nominal,2023-04-11,Songzhu,d90,0.2,Observe,O1,,551
+nominal,2023-04-11,Songzhu,median,0.1,Observe,O1,,551
+nominal,2023-04-11,Songzhu,median,0.15,Observe,O1,,551
+nominal,2023-04-11,Songzhu,median,0.2,Observe,O1,,551
+nominal,2023-04-11,Songzhu,zero,0.1,Release,,-0.04405680266891976,551
+nominal,2023-04-11,Songzhu,zero,0.15,Observe,O4,,551
+nominal,2023-04-11,Songzhu,zero,0.2,Release,,-0.03766237595142413,551
+nominal,2023-04-11,Taoyuan,d_pred,0.1,Observe,O1,,843
+nominal,2023-04-11,Taoyuan,d_pred,0.15,Observe,O1,,843
+nominal,2023-04-11,Taoyuan,d_pred,0.2,Observe,O1,,843
+nominal,2023-04-11,Taoyuan,d90,0.1,Observe,O1,,843
+nominal,2023-04-11,Taoyuan,d90,0.15,Observe,O1,,843
+nominal,2023-04-11,Taoyuan,d90,0.2,Observe,O1,,843
+nominal,2023-04-11,Taoyuan,median,0.1,Observe,O1,,843
+nominal,2023-04-11,Taoyuan,median,0.15,Observe,O1,,843
+nominal,2023-04-11,Taoyuan,median,0.2,Observe,O1,,843
+nominal,2023-04-11,Taoyuan,zero,0.1,Observe,O4,,843
+nominal,2023-04-11,Taoyuan,zero,0.15,Observe,O4,,843
+nominal,2023-04-11,Taoyuan,zero,0.2,Observe,O4,,843
+nominal,2023-04-11,Fu Jen University,d_pred,0.1,Observe,O1,,823
+nominal,2023-04-11,Fu Jen University,d_pred,0.15,Observe,O1,,823
+nominal,2023-04-11,Fu Jen University,d_pred,0.2,Observe,O1,,823
+nominal,2023-04-11,Fu Jen University,d90,0.1,Observe,O1,,823
+nominal,2023-04-11,Fu Jen University,d90,0.15,Observe,O1,,823
+nominal,2023-04-11,Fu Jen University,d90,0.2,Observe,O1,,823
+nominal,2023-04-11,Fu Jen University,median,0.1,Observe,O1,,823
+nominal,2023-04-11,Fu Jen University,median,0.15,Observe,O1,,823
+nominal,2023-04-11,Fu Jen University,median,0.2,Observe,O1,,823
+nominal,2023-04-11,Fu Jen University,zero,0.1,Release,,-0.06086738250162996,823
+nominal,2023-04-11,Fu Jen University,zero,0.15,Observe,O3,,823
+nominal,2023-04-11,Fu Jen University,zero,0.2,Observe,O3,,823
+nominal,2023-04-11,Hsinchu,d_pred,0.1,Observe,O1,,647
+nominal,2023-04-11,Hsinchu,d_pred,0.15,Observe,O1,,647
+nominal,2023-04-11,Hsinchu,d_pred,0.2,Observe,O1,,647
+nominal,2023-04-11,Hsinchu,d90,0.1,Observe,O1,,647
+nominal,2023-04-11,Hsinchu,d90,0.15,Observe,O1,,647
+nominal,2023-04-11,Hsinchu,d90,0.2,Observe,O1,,647
+nominal,2023-04-11,Hsinchu,median,0.1,Observe,O1,,647
+nominal,2023-04-11,Hsinchu,median,0.15,Observe,O1,,647
+nominal,2023-04-11,Hsinchu,median,0.2,Observe,O1,,647
+nominal,2023-04-11,Hsinchu,zero,0.1,Release,,-0.11481886451685969,647
+nominal,2023-04-11,Hsinchu,zero,0.15,Release,,-0.10453607200766836,647
+nominal,2023-04-11,Hsinchu,zero,0.2,Release,,-0.10453607200766836,647
+nominal,2023-04-11,Banqiao,d_pred,0.1,Observe,O1,,756
+nominal,2023-04-11,Banqiao,d_pred,0.15,Observe,O1,,756
+nominal,2023-04-11,Banqiao,d_pred,0.2,Observe,O1,,756
+nominal,2023-04-11,Banqiao,d90,0.1,Observe,O1,,756
+nominal,2023-04-11,Banqiao,d90,0.15,Observe,O1,,756
+nominal,2023-04-11,Banqiao,d90,0.2,Observe,O1,,756
+nominal,2023-04-11,Banqiao,median,0.1,Observe,O1,,756
+nominal,2023-04-11,Banqiao,median,0.15,Observe,O1,,756
+nominal,2023-04-11,Banqiao,median,0.2,Observe,O1,,756
+nominal,2023-04-11,Banqiao,zero,0.1,Observe,O3,,756
+nominal,2023-04-11,Banqiao,zero,0.15,Observe,O3,,756
+nominal,2023-04-11,Banqiao,zero,0.2,Observe,O3,,756
+nominal,2023-04-11,Wenxin Forest Park,d_pred,0.1,Observe,O1,,244
+nominal,2023-04-11,Wenxin Forest Park,d_pred,0.15,Observe,O1,,244
+nominal,2023-04-11,Wenxin Forest Park,d_pred,0.2,Observe,O1,,244
+nominal,2023-04-11,Wenxin Forest Park,d90,0.1,Observe,O1,,244
+nominal,2023-04-11,Wenxin Forest Park,d90,0.15,Observe,O1,,244
+nominal,2023-04-11,Wenxin Forest Park,d90,0.2,Observe,O1,,244
+nominal,2023-04-11,Wenxin Forest Park,median,0.1,Observe,O1,,244
+nominal,2023-04-11,Wenxin Forest Park,median,0.15,Observe,O1,,244
+nominal,2023-04-11,Wenxin Forest Park,median,0.2,Observe,O1,,244
+nominal,2023-04-11,Wenxin Forest Park,zero,0.1,Release,,-0.10655347454379155,244
+nominal,2023-04-11,Wenxin Forest Park,zero,0.15,Release,,-0.10655347454379155,244
+nominal,2023-04-11,Wenxin Forest Park,zero,0.2,Observe,O4,,244
+nominal,2023-04-11,Zuoying,d_pred,0.1,Observe,O1,,381
+nominal,2023-04-11,Zuoying,d_pred,0.15,Observe,O1,,381
+nominal,2023-04-11,Zuoying,d_pred,0.2,Observe,O1,,381
+nominal,2023-04-11,Zuoying,d90,0.1,Observe,O1,,381
+nominal,2023-04-11,Zuoying,d90,0.15,Observe,O1,,381
+nominal,2023-04-11,Zuoying,d90,0.2,Observe,O1,,381
+nominal,2023-04-11,Zuoying,median,0.1,Observe,O1,,381
+nominal,2023-04-11,Zuoying,median,0.15,Observe,O1,,381
+nominal,2023-04-11,Zuoying,median,0.2,Observe,O1,,381
+nominal,2023-04-11,Zuoying,zero,0.1,Release,,-0.15115264910403184,381
+nominal,2023-04-11,Zuoying,zero,0.15,Release,,-0.15115264910403184,381
+nominal,2023-04-11,Zuoying,zero,0.2,Observe,O4,,381
+nominal,2023-04-11,Kaohsiung,d_pred,0.1,Observe,O1,,677
+nominal,2023-04-11,Kaohsiung,d_pred,0.15,Observe,O1,,677
+nominal,2023-04-11,Kaohsiung,d_pred,0.2,Observe,O1,,677
+nominal,2023-04-11,Kaohsiung,d90,0.1,Observe,O1,,677
+nominal,2023-04-11,Kaohsiung,d90,0.15,Observe,O1,,677
+nominal,2023-04-11,Kaohsiung,d90,0.2,Observe,O1,,677
+nominal,2023-04-11,Kaohsiung,median,0.1,Observe,O1,,677
+nominal,2023-04-11,Kaohsiung,median,0.15,Observe,O1,,677
+nominal,2023-04-11,Kaohsiung,median,0.2,Observe,O1,,677
+nominal,2023-04-11,Kaohsiung,zero,0.1,Release,,-0.14268176372747995,677
+nominal,2023-04-11,Kaohsiung,zero,0.15,Observe,O3,,677
+nominal,2023-04-11,Kaohsiung,zero,0.2,Observe,O3,,677
+nominal,2023-04-11,Taichung,d_pred,0.1,Observe,O1,,53
+nominal,2023-04-11,Taichung,d_pred,0.15,Observe,O1,,53
+nominal,2023-04-11,Taichung,d_pred,0.2,Observe,O1,,53
+nominal,2023-04-11,Taichung,d90,0.1,Observe,O1,,53
+nominal,2023-04-11,Taichung,d90,0.15,Observe,O1,,53
+nominal,2023-04-11,Taichung,d90,0.2,Observe,O1,,53
+nominal,2023-04-11,Taichung,median,0.1,Observe,O1,,53
+nominal,2023-04-11,Taichung,median,0.15,Observe,O1,,53
+nominal,2023-04-11,Taichung,median,0.2,Observe,O1,,53
+nominal,2023-04-11,Taichung,zero,0.1,Release,,-0.051270910080786186,53
+nominal,2023-04-11,Taichung,zero,0.15,Release,,-0.07150761998245242,53
+nominal,2023-04-11,Taichung,zero,0.2,Release,,-0.08060622522360762,53
+nominal,2023-04-11,Yingge,d_pred,0.1,Observe,O1,,138
+nominal,2023-04-11,Yingge,d_pred,0.15,Observe,O1,,138
+nominal,2023-04-11,Yingge,d_pred,0.2,Observe,O1,,138
+nominal,2023-04-11,Yingge,d90,0.1,Observe,O1,,138
+nominal,2023-04-11,Yingge,d90,0.15,Observe,O1,,138
+nominal,2023-04-11,Yingge,d90,0.2,Observe,O1,,138
+nominal,2023-04-11,Yingge,median,0.1,Observe,O1,,138
+nominal,2023-04-11,Yingge,median,0.15,Observe,O1,,138
+nominal,2023-04-11,Yingge,median,0.2,Observe,O1,,138
+nominal,2023-04-11,Yingge,zero,0.1,Observe,O3,,138
+nominal,2023-04-11,Yingge,zero,0.15,Observe,O3,,138
+nominal,2023-04-11,Yingge,zero,0.2,Observe,O3,,138
+nominal,2023-04-11,Nangang,d_pred,0.1,Observe,O1,,168
+nominal,2023-04-11,Nangang,d_pred,0.15,Observe,O1,,168
+nominal,2023-04-11,Nangang,d_pred,0.2,Observe,O1,,168
+nominal,2023-04-11,Nangang,d90,0.1,Observe,O1,,168
+nominal,2023-04-11,Nangang,d90,0.15,Observe,O1,,168
+nominal,2023-04-11,Nangang,d90,0.2,Observe,O1,,168
+nominal,2023-04-11,Nangang,median,0.1,Observe,O1,,168
+nominal,2023-04-11,Nangang,median,0.15,Observe,O1,,168
+nominal,2023-04-11,Nangang,median,0.2,Observe,O1,,168
+nominal,2023-04-11,Nangang,zero,0.1,Observe,O3,,168
+nominal,2023-04-11,Nangang,zero,0.15,Observe,O4,,168
+nominal,2023-04-11,Nangang,zero,0.2,Observe,O4,,168
+nominal,2023-04-11,Daan Forest Park,d_pred,0.1,Observe,O1,,235
+nominal,2023-04-11,Daan Forest Park,d_pred,0.15,Observe,O1,,235
+nominal,2023-04-11,Daan Forest Park,d_pred,0.2,Observe,O1,,235
+nominal,2023-04-11,Daan Forest Park,d90,0.1,Observe,O1,,235
+nominal,2023-04-11,Daan Forest Park,d90,0.15,Observe,O1,,235
+nominal,2023-04-11,Daan Forest Park,d90,0.2,Observe,O1,,235
+nominal,2023-04-11,Daan Forest Park,median,0.1,Observe,O1,,235
+nominal,2023-04-11,Daan Forest Park,median,0.15,Observe,O1,,235
+nominal,2023-04-11,Daan Forest Park,median,0.2,Observe,O1,,235
+nominal,2023-04-11,Daan Forest Park,zero,0.1,Observe,O4,,235
+nominal,2023-04-11,Daan Forest Park,zero,0.15,Observe,O4,,235
+nominal,2023-04-11,Daan Forest Park,zero,0.2,Observe,O4,,235
+nominal,2023-04-11,Pingtung,d_pred,0.1,Observe,O1,,179
+nominal,2023-04-11,Pingtung,d_pred,0.15,Observe,O1,,179
+nominal,2023-04-11,Pingtung,d_pred,0.2,Observe,O1,,179
+nominal,2023-04-11,Pingtung,d90,0.1,Observe,O1,,179
+nominal,2023-04-11,Pingtung,d90,0.15,Observe,O1,,179
+nominal,2023-04-11,Pingtung,d90,0.2,Observe,O1,,179
+nominal,2023-04-11,Pingtung,median,0.1,Observe,O1,,179
+nominal,2023-04-11,Pingtung,median,0.15,Observe,O1,,179
+nominal,2023-04-11,Pingtung,median,0.2,Observe,O1,,179
+nominal,2023-04-11,Pingtung,zero,0.1,Release,,-0.16871936298899298,179
+nominal,2023-04-11,Pingtung,zero,0.15,Release,,-0.12070548807185168,179
+nominal,2023-04-11,Pingtung,zero,0.2,Release,,-0.1532798355842341,179
+nominal,2023-04-11,Tainan,d_pred,0.1,Observe,O1,,82
+nominal,2023-04-11,Tainan,d_pred,0.15,Observe,O1,,82
+nominal,2023-04-11,Tainan,d_pred,0.2,Observe,O1,,82
+nominal,2023-04-11,Tainan,d90,0.1,Observe,O1,,82
+nominal,2023-04-11,Tainan,d90,0.15,Observe,O1,,82
+nominal,2023-04-11,Tainan,d90,0.2,Observe,O1,,82
+nominal,2023-04-11,Tainan,median,0.1,Observe,O1,,82
+nominal,2023-04-11,Tainan,median,0.15,Observe,O1,,82
+nominal,2023-04-11,Tainan,median,0.2,Observe,O1,,82
+nominal,2023-04-11,Tainan,zero,0.1,Observe,O2,,82
+nominal,2023-04-11,Tainan,zero,0.15,Observe,O2,,82
+nominal,2023-04-11,Tainan,zero,0.2,Release,,-0.060446756617019134,82
+nominal,2023-04-11,Taipei,d_pred,0.1,Observe,O1,,150
+nominal,2023-04-11,Taipei,d_pred,0.15,Observe,O1,,150
+nominal,2023-04-11,Taipei,d_pred,0.2,Observe,O1,,150
+nominal,2023-04-11,Taipei,d90,0.1,Observe,O1,,150
+nominal,2023-04-11,Taipei,d90,0.15,Observe,O1,,150
+nominal,2023-04-11,Taipei,d90,0.2,Observe,O1,,150
+nominal,2023-04-11,Taipei,median,0.1,Observe,O1,,150
+nominal,2023-04-11,Taipei,median,0.15,Observe,O1,,150
+nominal,2023-04-11,Taipei,median,0.2,Observe,O1,,150
+nominal,2023-04-11,Taipei,zero,0.1,Observe,O2,,150
+nominal,2023-04-11,Taipei,zero,0.15,Observe,O3,,150
+nominal,2023-04-11,Taipei,zero,0.2,Observe,O3,,150
+nominal,2023-04-11,Central Park,d_pred,0.1,Observe,O1,,38
+nominal,2023-04-11,Central Park,d_pred,0.15,Observe,O1,,38
+nominal,2023-04-11,Central Park,d_pred,0.2,Observe,O1,,38
+nominal,2023-04-11,Central Park,d90,0.1,Observe,O1,,38
+nominal,2023-04-11,Central Park,d90,0.15,Observe,O1,,38
+nominal,2023-04-11,Central Park,d90,0.2,Observe,O1,,38
+nominal,2023-04-11,Central Park,median,0.1,Observe,O1,,38
+nominal,2023-04-11,Central Park,median,0.15,Observe,O1,,38
+nominal,2023-04-11,Central Park,median,0.2,Observe,O1,,38
+nominal,2023-04-11,Central Park,zero,0.1,Observe,O2,,38
+nominal,2023-04-11,Central Park,zero,0.15,Observe,O3,,38
+nominal,2023-04-11,Central Park,zero,0.2,Observe,O3,,38
+nominal,2023-04-11,Songshan,d_pred,0.1,Observe,O1,,135
+nominal,2023-04-11,Songshan,d_pred,0.15,Observe,O1,,135
+nominal,2023-04-11,Songshan,d_pred,0.2,Observe,O1,,135
+nominal,2023-04-11,Songshan,d90,0.1,Observe,O1,,135
+nominal,2023-04-11,Songshan,d90,0.15,Observe,O1,,135
+nominal,2023-04-11,Songshan,d90,0.2,Observe,O1,,135
+nominal,2023-04-11,Songshan,median,0.1,Observe,O1,,135
+nominal,2023-04-11,Songshan,median,0.15,Observe,O1,,135
+nominal,2023-04-11,Songshan,median,0.2,Observe,O1,,135
+nominal,2023-04-11,Songshan,zero,0.1,Observe,O2,,135
+nominal,2023-04-11,Songshan,zero,0.15,Observe,O3,,135
+nominal,2023-04-11,Songshan,zero,0.2,Observe,O3,,135
+nominal,2023-04-11,Yilan,d_pred,0.1,Observe,O1,,108
+nominal,2023-04-11,Yilan,d_pred,0.15,Observe,O1,,108
+nominal,2023-04-11,Yilan,d_pred,0.2,Observe,O1,,108
+nominal,2023-04-11,Yilan,d90,0.1,Observe,O1,,108
+nominal,2023-04-11,Yilan,d90,0.15,Observe,O1,,108
+nominal,2023-04-11,Yilan,d90,0.2,Observe,O1,,108
+nominal,2023-04-11,Yilan,median,0.1,Observe,O1,,108
+nominal,2023-04-11,Yilan,median,0.15,Observe,O1,,108
+nominal,2023-04-11,Yilan,median,0.2,Observe,O1,,108
+nominal,2023-04-11,Yilan,zero,0.1,Observe,O2,,108
+nominal,2023-04-11,Yilan,zero,0.15,Observe,O3,,108
+nominal,2023-04-11,Yilan,zero,0.2,Release,,-0.07621967126153507,108
+nominal,2023-04-11,Gangshan,d_pred,0.1,Observe,O1,,59
+nominal,2023-04-11,Gangshan,d_pred,0.15,Observe,O1,,59
+nominal,2023-04-11,Gangshan,d_pred,0.2,Observe,O1,,59
+nominal,2023-04-11,Gangshan,d90,0.1,Observe,O1,,59
+nominal,2023-04-11,Gangshan,d90,0.15,Observe,O1,,59
+nominal,2023-04-11,Gangshan,d90,0.2,Observe,O1,,59
+nominal,2023-04-11,Gangshan,median,0.1,Observe,O1,,59
+nominal,2023-04-11,Gangshan,median,0.15,Observe,O1,,59
+nominal,2023-04-11,Gangshan,median,0.2,Observe,O1,,59
+nominal,2023-04-11,Gangshan,zero,0.1,Observe,O2,,59
+nominal,2023-04-11,Gangshan,zero,0.15,Observe,O2,,59
+nominal,2023-04-11,Gangshan,zero,0.2,Release,,-0.13334322399348872,59
+nominal,2023-04-11,Taitung,d_pred,0.1,Observe,O1,,28
+nominal,2023-04-11,Taitung,d_pred,0.15,Observe,O1,,28
+nominal,2023-04-11,Taitung,d_pred,0.2,Observe,O1,,28
+nominal,2023-04-11,Taitung,d90,0.1,Observe,O1,,28
+nominal,2023-04-11,Taitung,d90,0.15,Observe,O1,,28
+nominal,2023-04-11,Taitung,d90,0.2,Observe,O1,,28
+nominal,2023-04-11,Taitung,median,0.1,Observe,O1,,28
+nominal,2023-04-11,Taitung,median,0.15,Observe,O1,,28
+nominal,2023-04-11,Taitung,median,0.2,Observe,O1,,28
+nominal,2023-04-11,Taitung,zero,0.1,Observe,O2,,28
+nominal,2023-04-11,Taitung,zero,0.15,Observe,O2,,28
+nominal,2023-04-11,Taitung,zero,0.2,Observe,O2,,28
+nominal,2023-04-11,Chiayi,d_pred,0.1,Observe,O1,,37
+nominal,2023-04-11,Chiayi,d_pred,0.15,Observe,O1,,37
+nominal,2023-04-11,Chiayi,d_pred,0.2,Observe,O1,,37
+nominal,2023-04-11,Chiayi,d90,0.1,Observe,O1,,37
+nominal,2023-04-11,Chiayi,d90,0.15,Observe,O1,,37
+nominal,2023-04-11,Chiayi,d90,0.2,Observe,O1,,37
+nominal,2023-04-11,Chiayi,median,0.1,Observe,O1,,37
+nominal,2023-04-11,Chiayi,median,0.15,Observe,O1,,37
+nominal,2023-04-11,Chiayi,median,0.2,Observe,O1,,37
+nominal,2023-04-11,Chiayi,zero,0.1,Observe,O2,,37
+nominal,2023-04-11,Chiayi,zero,0.15,Observe,O2,,37
+nominal,2023-04-11,Chiayi,zero,0.2,Observe,O2,,37
+nominal,2023-04-11,Hualien,d_pred,0.1,Observe,O1,,24
+nominal,2023-04-11,Hualien,d_pred,0.15,Observe,O1,,24
+nominal,2023-04-11,Hualien,d_pred,0.2,Observe,O1,,24
+nominal,2023-04-11,Hualien,d90,0.1,Observe,O1,,24
+nominal,2023-04-11,Hualien,d90,0.15,Observe,O1,,24
+nominal,2023-04-11,Hualien,d90,0.2,Observe,O1,,24
+nominal,2023-04-11,Hualien,median,0.1,Observe,O1,,24
+nominal,2023-04-11,Hualien,median,0.15,Observe,O1,,24
+nominal,2023-04-11,Hualien,median,0.2,Observe,O1,,24
+nominal,2023-04-11,Hualien,zero,0.1,Observe,O2,,24
+nominal,2023-04-11,Hualien,zero,0.15,Observe,O2,,24
+nominal,2023-04-11,Hualien,zero,0.2,Release,,-0.07534457813232515,24
+nominal,2023-04-11,Yunlin,d_pred,0.1,Observe,O1,,28
+nominal,2023-04-11,Yunlin,d_pred,0.15,Observe,O1,,28
+nominal,2023-04-11,Yunlin,d_pred,0.2,Observe,O1,,28
+nominal,2023-04-11,Yunlin,d90,0.1,Observe,O1,,28
+nominal,2023-04-11,Yunlin,d90,0.15,Observe,O1,,28
+nominal,2023-04-11,Yunlin,d90,0.2,Observe,O1,,28
+nominal,2023-04-11,Yunlin,median,0.1,Observe,O1,,28
+nominal,2023-04-11,Yunlin,median,0.15,Observe,O1,,28
+nominal,2023-04-11,Yunlin,median,0.2,Observe,O1,,28
+nominal,2023-04-11,Yunlin,zero,0.1,Observe,O2,,28
+nominal,2023-04-11,Yunlin,zero,0.15,Observe,O2,,28
+nominal,2023-04-11,Yunlin,zero,0.2,Observe,O2,,28
+nominal,2023-04-11,Changhua,d_pred,0.1,Observe,O1,,22
+nominal,2023-04-11,Changhua,d_pred,0.15,Observe,O1,,22
+nominal,2023-04-11,Changhua,d_pred,0.2,Observe,O1,,22
+nominal,2023-04-11,Changhua,d90,0.1,Observe,O1,,22
+nominal,2023-04-11,Changhua,d90,0.15,Observe,O1,,22
+nominal,2023-04-11,Changhua,d90,0.2,Observe,O1,,22
+nominal,2023-04-11,Changhua,median,0.1,Observe,O1,,22
+nominal,2023-04-11,Changhua,median,0.15,Observe,O1,,22
+nominal,2023-04-11,Changhua,median,0.2,Observe,O1,,22
+nominal,2023-04-11,Changhua,zero,0.1,Observe,O2,,22
+nominal,2023-04-11,Changhua,zero,0.15,Observe,O2,,22
+nominal,2023-04-11,Changhua,zero,0.2,Observe,O2,,22
+nominal,2023-04-11,Miaoli,d_pred,0.1,Observe,O1,,4
+nominal,2023-04-11,Miaoli,d_pred,0.15,Observe,O1,,4
+nominal,2023-04-11,Miaoli,d_pred,0.2,Observe,O1,,4
+nominal,2023-04-11,Miaoli,d90,0.1,Observe,O1,,4
+nominal,2023-04-11,Miaoli,d90,0.15,Observe,O1,,4
+nominal,2023-04-11,Miaoli,d90,0.2,Observe,O1,,4
+nominal,2023-04-11,Miaoli,median,0.1,Observe,O1,,4
+nominal,2023-04-11,Miaoli,median,0.15,Observe,O1,,4
+nominal,2023-04-11,Miaoli,median,0.2,Observe,O1,,4
+nominal,2023-04-11,Miaoli,zero,0.1,Observe,O2,,4
+nominal,2023-04-11,Miaoli,zero,0.15,Observe,O2,,4
+nominal,2023-04-11,Miaoli,zero,0.2,Observe,O2,,4
+nominal,2023-04-11,Keelung,d_pred,0.1,Observe,O1,,10
+nominal,2023-04-11,Keelung,d_pred,0.15,Observe,O1,,10
+nominal,2023-04-11,Keelung,d_pred,0.2,Observe,O1,,10
+nominal,2023-04-11,Keelung,d90,0.1,Observe,O1,,10
+nominal,2023-04-11,Keelung,d90,0.15,Observe,O1,,10
+nominal,2023-04-11,Keelung,d90,0.2,Observe,O1,,10
+nominal,2023-04-11,Keelung,median,0.1,Observe,O1,,10
+nominal,2023-04-11,Keelung,median,0.15,Observe,O1,,10
+nominal,2023-04-11,Keelung,median,0.2,Observe,O1,,10
+nominal,2023-04-11,Keelung,zero,0.1,Observe,O2,,10
+nominal,2023-04-11,Keelung,zero,0.15,Observe,O2,,10
+nominal,2023-04-11,Keelung,zero,0.2,Observe,O2,,10
+deflated,2019-04-11,Songzhu,d_pred,0.1,Observe,O1,,7039
+deflated,2019-04-11,Songzhu,d_pred,0.15,Observe,O1,,7039
+deflated,2019-04-11,Songzhu,d_pred,0.2,Observe,O1,,7039
+deflated,2019-04-11,Songzhu,d90,0.1,Observe,O1,,7039
+deflated,2019-04-11,Songzhu,d90,0.15,Observe,O1,,7039
+deflated,2019-04-11,Songzhu,d90,0.2,Observe,O1,,7039
+deflated,2019-04-11,Songzhu,median,0.1,Observe,O1,,7039
+deflated,2019-04-11,Songzhu,median,0.15,Observe,O1,,7039
+deflated,2019-04-11,Songzhu,median,0.2,Observe,O2,,7039
+deflated,2019-04-11,Songzhu,zero,0.1,Release,,-0.2417059741181786,7039
+deflated,2019-04-11,Songzhu,zero,0.15,Release,,-0.2417059741181786,7039
+deflated,2019-04-11,Songzhu,zero,0.2,Observe,O3,,7039
+deflated,2019-04-11,Taoyuan,d_pred,0.1,Observe,O1,,5913
+deflated,2019-04-11,Taoyuan,d_pred,0.15,Observe,O1,,5913
+deflated,2019-04-11,Taoyuan,d_pred,0.2,Observe,O1,,5913
+deflated,2019-04-11,Taoyuan,d90,0.1,Observe,O1,,5913
+deflated,2019-04-11,Taoyuan,d90,0.15,Observe,O1,,5913
+deflated,2019-04-11,Taoyuan,d90,0.2,Observe,O1,,5913
+deflated,2019-04-11,Taoyuan,median,0.1,Observe,O1,,5913
+deflated,2019-04-11,Taoyuan,median,0.15,Observe,O1,,5913
+deflated,2019-04-11,Taoyuan,median,0.2,Observe,O2,,5913
+deflated,2019-04-11,Taoyuan,zero,0.1,Release,,-0.18158437095815996,5913
+deflated,2019-04-11,Taoyuan,zero,0.15,Release,,-0.20620174283903905,5913
+deflated,2019-04-11,Taoyuan,zero,0.2,Release,,-0.20620174283903905,5913
+deflated,2019-04-11,Fu Jen University,d_pred,0.1,Observe,O1,,2454
+deflated,2019-04-11,Fu Jen University,d_pred,0.15,Observe,O1,,2454
+deflated,2019-04-11,Fu Jen University,d_pred,0.2,Observe,O1,,2454
+deflated,2019-04-11,Fu Jen University,d90,0.1,Observe,O1,,2454
+deflated,2019-04-11,Fu Jen University,d90,0.15,Observe,O1,,2454
+deflated,2019-04-11,Fu Jen University,d90,0.2,Observe,O1,,2454
+deflated,2019-04-11,Fu Jen University,median,0.1,Observe,O1,,2454
+deflated,2019-04-11,Fu Jen University,median,0.15,Observe,O2,,2454
+deflated,2019-04-11,Fu Jen University,median,0.2,Observe,O2,,2454
+deflated,2019-04-11,Fu Jen University,zero,0.1,Release,,-0.20529672829589432,2454
+deflated,2019-04-11,Fu Jen University,zero,0.15,Release,,-0.19797817720180333,2454
+deflated,2019-04-11,Fu Jen University,zero,0.2,Release,,-0.19865784579137022,2454
+deflated,2019-04-11,Hsinchu,d_pred,0.1,Observe,O1,,4700
+deflated,2019-04-11,Hsinchu,d_pred,0.15,Observe,O1,,4700
+deflated,2019-04-11,Hsinchu,d_pred,0.2,Observe,O1,,4700
+deflated,2019-04-11,Hsinchu,d90,0.1,Observe,O1,,4700
+deflated,2019-04-11,Hsinchu,d90,0.15,Observe,O1,,4700
+deflated,2019-04-11,Hsinchu,d90,0.2,Observe,O1,,4700
+deflated,2019-04-11,Hsinchu,median,0.1,Observe,O1,,4700
+deflated,2019-04-11,Hsinchu,median,0.15,Observe,O1,,4700
+deflated,2019-04-11,Hsinchu,median,0.2,Observe,O2,,4700
+deflated,2019-04-11,Hsinchu,zero,0.1,Release,,-0.31381717328684444,4700
+deflated,2019-04-11,Hsinchu,zero,0.15,Release,,-0.31381717328684444,4700
+deflated,2019-04-11,Hsinchu,zero,0.2,Observe,O4,,4700
+deflated,2019-04-11,Banqiao,d_pred,0.1,Observe,O1,,2335
+deflated,2019-04-11,Banqiao,d_pred,0.15,Observe,O1,,2335
+deflated,2019-04-11,Banqiao,d_pred,0.2,Observe,O1,,2335
+deflated,2019-04-11,Banqiao,d90,0.1,Observe,O1,,2335
+deflated,2019-04-11,Banqiao,d90,0.15,Observe,O1,,2335
+deflated,2019-04-11,Banqiao,d90,0.2,Observe,O1,,2335
+deflated,2019-04-11,Banqiao,median,0.1,Observe,O1,,2335
+deflated,2019-04-11,Banqiao,median,0.15,Observe,O1,,2335
+deflated,2019-04-11,Banqiao,median,0.2,Observe,O2,,2335
+deflated,2019-04-11,Banqiao,zero,0.1,Observe,O3,,2335
+deflated,2019-04-11,Banqiao,zero,0.15,Observe,O3,,2335
+deflated,2019-04-11,Banqiao,zero,0.2,Observe,O3,,2335
+deflated,2019-04-11,Wenxin Forest Park,d_pred,0.1,Observe,O1,,1382
+deflated,2019-04-11,Wenxin Forest Park,d_pred,0.15,Observe,O1,,1382
+deflated,2019-04-11,Wenxin Forest Park,d_pred,0.2,Observe,O1,,1382
+deflated,2019-04-11,Wenxin Forest Park,d90,0.1,Observe,O1,,1382
+deflated,2019-04-11,Wenxin Forest Park,d90,0.15,Observe,O1,,1382
+deflated,2019-04-11,Wenxin Forest Park,d90,0.2,Observe,O1,,1382
+deflated,2019-04-11,Wenxin Forest Park,median,0.1,Observe,O1,,1382
+deflated,2019-04-11,Wenxin Forest Park,median,0.15,Observe,O1,,1382
+deflated,2019-04-11,Wenxin Forest Park,median,0.2,Observe,O2,,1382
+deflated,2019-04-11,Wenxin Forest Park,zero,0.1,Release,,-0.19470729718837432,1382
+deflated,2019-04-11,Wenxin Forest Park,zero,0.15,Release,,-0.19470729718837432,1382
+deflated,2019-04-11,Wenxin Forest Park,zero,0.2,Release,,-0.19470729718837432,1382
+deflated,2019-04-11,Zuoying,d_pred,0.1,Observe,O1,,1805
+deflated,2019-04-11,Zuoying,d_pred,0.15,Observe,O1,,1805
+deflated,2019-04-11,Zuoying,d_pred,0.2,Observe,O1,,1805
+deflated,2019-04-11,Zuoying,d90,0.1,Observe,O1,,1805
+deflated,2019-04-11,Zuoying,d90,0.15,Observe,O1,,1805
+deflated,2019-04-11,Zuoying,d90,0.2,Observe,O1,,1805
+deflated,2019-04-11,Zuoying,median,0.1,Observe,O1,,1805
+deflated,2019-04-11,Zuoying,median,0.15,Observe,O1,,1805
+deflated,2019-04-11,Zuoying,median,0.2,Observe,O2,,1805
+deflated,2019-04-11,Zuoying,zero,0.1,Release,,-0.2424427504768538,1805
+deflated,2019-04-11,Zuoying,zero,0.15,Release,,-0.2424427504768538,1805
+deflated,2019-04-11,Zuoying,zero,0.2,Release,,-0.2424427504768538,1805
+deflated,2019-04-11,Kaohsiung,d_pred,0.1,Observe,O1,,1605
+deflated,2019-04-11,Kaohsiung,d_pred,0.15,Observe,O1,,1605
+deflated,2019-04-11,Kaohsiung,d_pred,0.2,Observe,O1,,1605
+deflated,2019-04-11,Kaohsiung,d90,0.1,Observe,O1,,1605
+deflated,2019-04-11,Kaohsiung,d90,0.15,Observe,O1,,1605
+deflated,2019-04-11,Kaohsiung,d90,0.2,Observe,O1,,1605
+deflated,2019-04-11,Kaohsiung,median,0.1,Observe,O1,,1605
+deflated,2019-04-11,Kaohsiung,median,0.15,Observe,O2,,1605
+deflated,2019-04-11,Kaohsiung,median,0.2,Observe,O2,,1605
+deflated,2019-04-11,Kaohsiung,zero,0.1,Release,,-0.10529122941089604,1605
+deflated,2019-04-11,Kaohsiung,zero,0.15,Release,,-0.10529122941089604,1605
+deflated,2019-04-11,Kaohsiung,zero,0.2,Release,,-0.10529122941089604,1605
+deflated,2019-04-11,Taichung,d_pred,0.1,Observe,O1,,1056
+deflated,2019-04-11,Taichung,d_pred,0.15,Observe,O1,,1056
+deflated,2019-04-11,Taichung,d_pred,0.2,Observe,O1,,1056
+deflated,2019-04-11,Taichung,d90,0.1,Observe,O1,,1056
+deflated,2019-04-11,Taichung,d90,0.15,Observe,O1,,1056
+deflated,2019-04-11,Taichung,d90,0.2,Observe,O1,,1056
+deflated,2019-04-11,Taichung,median,0.1,Observe,O1,,1056
+deflated,2019-04-11,Taichung,median,0.15,Observe,O2,,1056
+deflated,2019-04-11,Taichung,median,0.2,Observe,O2,,1056
+deflated,2019-04-11,Taichung,zero,0.1,Observe,O2,,1056
+deflated,2019-04-11,Taichung,zero,0.15,Observe,O2,,1056
+deflated,2019-04-11,Taichung,zero,0.2,Release,,-0.2917704317636375,1056
+deflated,2019-04-11,Yingge,d_pred,0.1,Observe,O1,,1396
+deflated,2019-04-11,Yingge,d_pred,0.15,Observe,O1,,1396
+deflated,2019-04-11,Yingge,d_pred,0.2,Observe,O1,,1396
+deflated,2019-04-11,Yingge,d90,0.1,Observe,O1,,1396
+deflated,2019-04-11,Yingge,d90,0.15,Observe,O1,,1396
+deflated,2019-04-11,Yingge,d90,0.2,Observe,O1,,1396
+deflated,2019-04-11,Yingge,median,0.1,Observe,O1,,1396
+deflated,2019-04-11,Yingge,median,0.15,Observe,O1,,1396
+deflated,2019-04-11,Yingge,median,0.2,Observe,O2,,1396
+deflated,2019-04-11,Yingge,zero,0.1,Observe,O2,,1396
+deflated,2019-04-11,Yingge,zero,0.15,Observe,O2,,1396
+deflated,2019-04-11,Yingge,zero,0.2,Observe,O2,,1396
+deflated,2019-04-11,Nangang,d_pred,0.1,Observe,O1,,843
+deflated,2019-04-11,Nangang,d_pred,0.15,Observe,O1,,843
+deflated,2019-04-11,Nangang,d_pred,0.2,Observe,O1,,843
+deflated,2019-04-11,Nangang,d90,0.1,Observe,O1,,843
+deflated,2019-04-11,Nangang,d90,0.15,Observe,O1,,843
+deflated,2019-04-11,Nangang,d90,0.2,Observe,O1,,843
+deflated,2019-04-11,Nangang,median,0.1,Observe,O1,,843
+deflated,2019-04-11,Nangang,median,0.15,Observe,O2,,843
+deflated,2019-04-11,Nangang,median,0.2,Observe,O2,,843
+deflated,2019-04-11,Nangang,zero,0.1,Observe,O2,,843
+deflated,2019-04-11,Nangang,zero,0.15,Observe,O3,,843
+deflated,2019-04-11,Nangang,zero,0.2,Observe,O4,,843
+deflated,2019-04-11,Daan Forest Park,d_pred,0.1,Observe,O1,,623
+deflated,2019-04-11,Daan Forest Park,d_pred,0.15,Observe,O1,,623
+deflated,2019-04-11,Daan Forest Park,d_pred,0.2,Observe,O1,,623
+deflated,2019-04-11,Daan Forest Park,d90,0.1,Observe,O1,,623
+deflated,2019-04-11,Daan Forest Park,d90,0.15,Observe,O1,,623
+deflated,2019-04-11,Daan Forest Park,d90,0.2,Observe,O1,,623
+deflated,2019-04-11,Daan Forest Park,median,0.1,Observe,O1,,623
+deflated,2019-04-11,Daan Forest Park,median,0.15,Observe,O2,,623
+deflated,2019-04-11,Daan Forest Park,median,0.2,Observe,O2,,623
+deflated,2019-04-11,Daan Forest Park,zero,0.1,Observe,O2,,623
+deflated,2019-04-11,Daan Forest Park,zero,0.15,Observe,O4,,623
+deflated,2019-04-11,Daan Forest Park,zero,0.2,Observe,O4,,623
+deflated,2019-04-11,Pingtung,d_pred,0.1,Observe,O1,,809
+deflated,2019-04-11,Pingtung,d_pred,0.15,Observe,O1,,809
+deflated,2019-04-11,Pingtung,d_pred,0.2,Observe,O1,,809
+deflated,2019-04-11,Pingtung,d90,0.1,Observe,O1,,809
+deflated,2019-04-11,Pingtung,d90,0.15,Observe,O1,,809
+deflated,2019-04-11,Pingtung,d90,0.2,Observe,O1,,809
+deflated,2019-04-11,Pingtung,median,0.1,Observe,O1,,809
+deflated,2019-04-11,Pingtung,median,0.15,Observe,O2,,809
+deflated,2019-04-11,Pingtung,median,0.2,Observe,O2,,809
+deflated,2019-04-11,Pingtung,zero,0.1,Observe,O2,,809
+deflated,2019-04-11,Pingtung,zero,0.15,Observe,O2,,809
+deflated,2019-04-11,Pingtung,zero,0.2,Observe,O2,,809
+deflated,2019-04-11,Tainan,d_pred,0.1,Observe,O1,,1393
+deflated,2019-04-11,Tainan,d_pred,0.15,Observe,O1,,1393
+deflated,2019-04-11,Tainan,d_pred,0.2,Observe,O1,,1393
+deflated,2019-04-11,Tainan,d90,0.1,Observe,O1,,1393
+deflated,2019-04-11,Tainan,d90,0.15,Observe,O1,,1393
+deflated,2019-04-11,Tainan,d90,0.2,Observe,O1,,1393
+deflated,2019-04-11,Tainan,median,0.1,Observe,O1,,1393
+deflated,2019-04-11,Tainan,median,0.15,Observe,O2,,1393
+deflated,2019-04-11,Tainan,median,0.2,Observe,O2,,1393
+deflated,2019-04-11,Tainan,zero,0.1,Observe,O2,,1393
+deflated,2019-04-11,Tainan,zero,0.15,Observe,O2,,1393
+deflated,2019-04-11,Tainan,zero,0.2,Observe,O2,,1393
+deflated,2019-04-11,Taipei,d_pred,0.1,Observe,O1,,385
+deflated,2019-04-11,Taipei,d_pred,0.15,Observe,O1,,385
+deflated,2019-04-11,Taipei,d_pred,0.2,Observe,O1,,385
+deflated,2019-04-11,Taipei,d90,0.1,Observe,O1,,385
+deflated,2019-04-11,Taipei,d90,0.15,Observe,O1,,385
+deflated,2019-04-11,Taipei,d90,0.2,Observe,O1,,385
+deflated,2019-04-11,Taipei,median,0.1,Observe,O1,,385
+deflated,2019-04-11,Taipei,median,0.15,Observe,O1,,385
+deflated,2019-04-11,Taipei,median,0.2,Observe,O2,,385
+deflated,2019-04-11,Taipei,zero,0.1,Observe,O2,,385
+deflated,2019-04-11,Taipei,zero,0.15,Observe,O2,,385
+deflated,2019-04-11,Taipei,zero,0.2,Observe,O2,,385
+deflated,2019-04-11,Central Park,d_pred,0.1,Observe,O1,,386
+deflated,2019-04-11,Central Park,d_pred,0.15,Observe,O1,,386
+deflated,2019-04-11,Central Park,d_pred,0.2,Observe,O1,,386
+deflated,2019-04-11,Central Park,d90,0.1,Observe,O1,,386
+deflated,2019-04-11,Central Park,d90,0.15,Observe,O1,,386
+deflated,2019-04-11,Central Park,d90,0.2,Observe,O1,,386
+deflated,2019-04-11,Central Park,median,0.1,Observe,O1,,386
+deflated,2019-04-11,Central Park,median,0.15,Observe,O1,,386
+deflated,2019-04-11,Central Park,median,0.2,Observe,O2,,386
+deflated,2019-04-11,Central Park,zero,0.1,Observe,O2,,386
+deflated,2019-04-11,Central Park,zero,0.15,Observe,O2,,386
+deflated,2019-04-11,Central Park,zero,0.2,Observe,O2,,386
+deflated,2019-04-11,Songshan,d_pred,0.1,Observe,O1,,325
+deflated,2019-04-11,Songshan,d_pred,0.15,Observe,O1,,325
+deflated,2019-04-11,Songshan,d_pred,0.2,Observe,O1,,325
+deflated,2019-04-11,Songshan,d90,0.1,Observe,O1,,325
+deflated,2019-04-11,Songshan,d90,0.15,Observe,O1,,325
+deflated,2019-04-11,Songshan,d90,0.2,Observe,O1,,325
+deflated,2019-04-11,Songshan,median,0.1,Observe,O1,,325
+deflated,2019-04-11,Songshan,median,0.15,Observe,O1,,325
+deflated,2019-04-11,Songshan,median,0.2,Observe,O2,,325
+deflated,2019-04-11,Songshan,zero,0.1,Observe,O2,,325
+deflated,2019-04-11,Songshan,zero,0.15,Observe,O2,,325
+deflated,2019-04-11,Songshan,zero,0.2,Observe,O3,,325
+deflated,2019-04-11,Yilan,d_pred,0.1,Observe,O1,,354
+deflated,2019-04-11,Yilan,d_pred,0.15,Observe,O1,,354
+deflated,2019-04-11,Yilan,d_pred,0.2,Observe,O1,,354
+deflated,2019-04-11,Yilan,d90,0.1,Observe,O1,,354
+deflated,2019-04-11,Yilan,d90,0.15,Observe,O1,,354
+deflated,2019-04-11,Yilan,d90,0.2,Observe,O1,,354
+deflated,2019-04-11,Yilan,median,0.1,Observe,O1,,354
+deflated,2019-04-11,Yilan,median,0.15,Observe,O2,,354
+deflated,2019-04-11,Yilan,median,0.2,Observe,O2,,354
+deflated,2019-04-11,Yilan,zero,0.1,Observe,O2,,354
+deflated,2019-04-11,Yilan,zero,0.15,Observe,O2,,354
+deflated,2019-04-11,Yilan,zero,0.2,Observe,O2,,354
+deflated,2019-04-11,Gangshan,d_pred,0.1,Observe,O1,,341
+deflated,2019-04-11,Gangshan,d_pred,0.15,Observe,O1,,341
+deflated,2019-04-11,Gangshan,d_pred,0.2,Observe,O1,,341
+deflated,2019-04-11,Gangshan,d90,0.1,Observe,O1,,341
+deflated,2019-04-11,Gangshan,d90,0.15,Observe,O1,,341
+deflated,2019-04-11,Gangshan,d90,0.2,Observe,O1,,341
+deflated,2019-04-11,Gangshan,median,0.1,Observe,O1,,341
+deflated,2019-04-11,Gangshan,median,0.15,Observe,O2,,341
+deflated,2019-04-11,Gangshan,median,0.2,Observe,O2,,341
+deflated,2019-04-11,Gangshan,zero,0.1,Observe,O2,,341
+deflated,2019-04-11,Gangshan,zero,0.15,Observe,O2,,341
+deflated,2019-04-11,Gangshan,zero,0.2,Observe,O2,,341
+deflated,2019-04-11,Taitung,d_pred,0.1,Observe,O1,,251
+deflated,2019-04-11,Taitung,d_pred,0.15,Observe,O1,,251
+deflated,2019-04-11,Taitung,d_pred,0.2,Observe,O1,,251
+deflated,2019-04-11,Taitung,d90,0.1,Observe,O1,,251
+deflated,2019-04-11,Taitung,d90,0.15,Observe,O1,,251
+deflated,2019-04-11,Taitung,d90,0.2,Observe,O1,,251
+deflated,2019-04-11,Taitung,median,0.1,Observe,O1,,251
+deflated,2019-04-11,Taitung,median,0.15,Observe,O2,,251
+deflated,2019-04-11,Taitung,median,0.2,Observe,O2,,251
+deflated,2019-04-11,Taitung,zero,0.1,Observe,O2,,251
+deflated,2019-04-11,Taitung,zero,0.15,Observe,O2,,251
+deflated,2019-04-11,Taitung,zero,0.2,Observe,O2,,251
+deflated,2019-04-11,Chiayi,d_pred,0.1,Observe,O1,,564
+deflated,2019-04-11,Chiayi,d_pred,0.15,Observe,O1,,564
+deflated,2019-04-11,Chiayi,d_pred,0.2,Observe,O1,,564
+deflated,2019-04-11,Chiayi,d90,0.1,Observe,O1,,564
+deflated,2019-04-11,Chiayi,d90,0.15,Observe,O1,,564
+deflated,2019-04-11,Chiayi,d90,0.2,Observe,O1,,564
+deflated,2019-04-11,Chiayi,median,0.1,Observe,O1,,564
+deflated,2019-04-11,Chiayi,median,0.15,Observe,O2,,564
+deflated,2019-04-11,Chiayi,median,0.2,Observe,O2,,564
+deflated,2019-04-11,Chiayi,zero,0.1,Observe,O2,,564
+deflated,2019-04-11,Chiayi,zero,0.15,Observe,O2,,564
+deflated,2019-04-11,Chiayi,zero,0.2,Observe,O2,,564
+deflated,2019-04-11,Hualien,d_pred,0.1,Observe,O1,,225
+deflated,2019-04-11,Hualien,d_pred,0.15,Observe,O1,,225
+deflated,2019-04-11,Hualien,d_pred,0.2,Observe,O1,,225
+deflated,2019-04-11,Hualien,d90,0.1,Observe,O1,,225
+deflated,2019-04-11,Hualien,d90,0.15,Observe,O1,,225
+deflated,2019-04-11,Hualien,d90,0.2,Observe,O1,,225
+deflated,2019-04-11,Hualien,median,0.1,Observe,O1,,225
+deflated,2019-04-11,Hualien,median,0.15,Observe,O2,,225
+deflated,2019-04-11,Hualien,median,0.2,Observe,O2,,225
+deflated,2019-04-11,Hualien,zero,0.1,Observe,O2,,225
+deflated,2019-04-11,Hualien,zero,0.15,Observe,O2,,225
+deflated,2019-04-11,Hualien,zero,0.2,Observe,O2,,225
+deflated,2019-04-11,Yunlin,d_pred,0.1,Observe,O1,,148
+deflated,2019-04-11,Yunlin,d_pred,0.15,Observe,O1,,148
+deflated,2019-04-11,Yunlin,d_pred,0.2,Observe,O1,,148
+deflated,2019-04-11,Yunlin,d90,0.1,Observe,O1,,148
+deflated,2019-04-11,Yunlin,d90,0.15,Observe,O1,,148
+deflated,2019-04-11,Yunlin,d90,0.2,Observe,O1,,148
+deflated,2019-04-11,Yunlin,median,0.1,Observe,O1,,148
+deflated,2019-04-11,Yunlin,median,0.15,Observe,O2,,148
+deflated,2019-04-11,Yunlin,median,0.2,Observe,O2,,148
+deflated,2019-04-11,Yunlin,zero,0.1,Observe,O2,,148
+deflated,2019-04-11,Yunlin,zero,0.15,Observe,O2,,148
+deflated,2019-04-11,Yunlin,zero,0.2,Observe,O2,,148
+deflated,2019-04-11,Changhua,d_pred,0.1,Observe,O1,,275
+deflated,2019-04-11,Changhua,d_pred,0.15,Observe,O1,,275
+deflated,2019-04-11,Changhua,d_pred,0.2,Observe,O1,,275
+deflated,2019-04-11,Changhua,d90,0.1,Observe,O1,,275
+deflated,2019-04-11,Changhua,d90,0.15,Observe,O1,,275
+deflated,2019-04-11,Changhua,d90,0.2,Observe,O1,,275
+deflated,2019-04-11,Changhua,median,0.1,Observe,O1,,275
+deflated,2019-04-11,Changhua,median,0.15,Observe,O1,,275
+deflated,2019-04-11,Changhua,median,0.2,Observe,O2,,275
+deflated,2019-04-11,Changhua,zero,0.1,Observe,O2,,275
+deflated,2019-04-11,Changhua,zero,0.15,Observe,O2,,275
+deflated,2019-04-11,Changhua,zero,0.2,Observe,O2,,275
+deflated,2019-04-11,Miaoli,d_pred,0.1,Observe,O1,,72
+deflated,2019-04-11,Miaoli,d_pred,0.15,Observe,O1,,72
+deflated,2019-04-11,Miaoli,d_pred,0.2,Observe,O1,,72
+deflated,2019-04-11,Miaoli,d90,0.1,Observe,O1,,72
+deflated,2019-04-11,Miaoli,d90,0.15,Observe,O1,,72
+deflated,2019-04-11,Miaoli,d90,0.2,Observe,O1,,72
+deflated,2019-04-11,Miaoli,median,0.1,Observe,O1,,72
+deflated,2019-04-11,Miaoli,median,0.15,Observe,O2,,72
+deflated,2019-04-11,Miaoli,median,0.2,Observe,O2,,72
+deflated,2019-04-11,Miaoli,zero,0.1,Observe,O2,,72
+deflated,2019-04-11,Miaoli,zero,0.15,Observe,O2,,72
+deflated,2019-04-11,Miaoli,zero,0.2,Observe,O2,,72
+deflated,2019-04-11,Keelung,d_pred,0.1,Observe,O1,,57
+deflated,2019-04-11,Keelung,d_pred,0.15,Observe,O1,,57
+deflated,2019-04-11,Keelung,d_pred,0.2,Observe,O1,,57
+deflated,2019-04-11,Keelung,d90,0.1,Observe,O1,,57
+deflated,2019-04-11,Keelung,d90,0.15,Observe,O1,,57
+deflated,2019-04-11,Keelung,d90,0.2,Observe,O1,,57
+deflated,2019-04-11,Keelung,median,0.1,Observe,O1,,57
+deflated,2019-04-11,Keelung,median,0.15,Observe,O2,,57
+deflated,2019-04-11,Keelung,median,0.2,Observe,O2,,57
+deflated,2019-04-11,Keelung,zero,0.1,Observe,O2,,57
+deflated,2019-04-11,Keelung,zero,0.15,Observe,O2,,57
+deflated,2019-04-11,Keelung,zero,0.2,Observe,O2,,57
+deflated,2020-04-11,Songzhu,d_pred,0.1,Observe,O1,,2641
+deflated,2020-04-11,Songzhu,d_pred,0.15,Observe,O1,,2641
+deflated,2020-04-11,Songzhu,d_pred,0.2,Observe,O1,,2641
+deflated,2020-04-11,Songzhu,d90,0.1,Observe,O1,,2641
+deflated,2020-04-11,Songzhu,d90,0.15,Observe,O1,,2641
+deflated,2020-04-11,Songzhu,d90,0.2,Observe,O2,,2641
+deflated,2020-04-11,Songzhu,median,0.1,Observe,O1,,2641
+deflated,2020-04-11,Songzhu,median,0.15,Observe,O2,,2641
+deflated,2020-04-11,Songzhu,median,0.2,Observe,O3,,2641
+deflated,2020-04-11,Songzhu,zero,0.1,Observe,O3,,2641
+deflated,2020-04-11,Songzhu,zero,0.15,Observe,O3,,2641
+deflated,2020-04-11,Songzhu,zero,0.2,Release,,-0.34076911976948754,2641
+deflated,2020-04-11,Taoyuan,d_pred,0.1,Observe,O1,,4711
+deflated,2020-04-11,Taoyuan,d_pred,0.15,Observe,O1,,4711
+deflated,2020-04-11,Taoyuan,d_pred,0.2,Observe,O1,,4711
+deflated,2020-04-11,Taoyuan,d90,0.1,Observe,O1,,4711
+deflated,2020-04-11,Taoyuan,d90,0.15,Observe,O1,,4711
+deflated,2020-04-11,Taoyuan,d90,0.2,Observe,O1,,4711
+deflated,2020-04-11,Taoyuan,median,0.1,Observe,O1,,4711
+deflated,2020-04-11,Taoyuan,median,0.15,Observe,O2,,4711
+deflated,2020-04-11,Taoyuan,median,0.2,Release,,-0.23826715764774517,4711
+deflated,2020-04-11,Taoyuan,zero,0.1,Release,,-0.23826715764774517,4711
+deflated,2020-04-11,Taoyuan,zero,0.15,Release,,-0.23826715764774517,4711
+deflated,2020-04-11,Taoyuan,zero,0.2,Release,,-0.2668862722383345,4711
+deflated,2020-04-11,Fu Jen University,d_pred,0.1,Observe,O1,,1534
+deflated,2020-04-11,Fu Jen University,d_pred,0.15,Observe,O1,,1534
+deflated,2020-04-11,Fu Jen University,d_pred,0.2,Observe,O1,,1534
+deflated,2020-04-11,Fu Jen University,d90,0.1,Observe,O1,,1534
+deflated,2020-04-11,Fu Jen University,d90,0.15,Observe,O1,,1534
+deflated,2020-04-11,Fu Jen University,d90,0.2,Observe,O1,,1534
+deflated,2020-04-11,Fu Jen University,median,0.1,Observe,O1,,1534
+deflated,2020-04-11,Fu Jen University,median,0.15,Observe,O2,,1534
+deflated,2020-04-11,Fu Jen University,median,0.2,Observe,O2,,1534
+deflated,2020-04-11,Fu Jen University,zero,0.1,Release,,-0.18564189176742532,1534
+deflated,2020-04-11,Fu Jen University,zero,0.15,Release,,-0.19278831536184962,1534
+deflated,2020-04-11,Fu Jen University,zero,0.2,Observe,O3,,1534
+deflated,2020-04-11,Hsinchu,d_pred,0.1,Observe,O1,,2303
+deflated,2020-04-11,Hsinchu,d_pred,0.15,Observe,O1,,2303
+deflated,2020-04-11,Hsinchu,d_pred,0.2,Observe,O1,,2303
+deflated,2020-04-11,Hsinchu,d90,0.1,Observe,O1,,2303
+deflated,2020-04-11,Hsinchu,d90,0.15,Observe,O1,,2303
+deflated,2020-04-11,Hsinchu,d90,0.2,Observe,O2,,2303
+deflated,2020-04-11,Hsinchu,median,0.1,Observe,O1,,2303
+deflated,2020-04-11,Hsinchu,median,0.15,Observe,O2,,2303
+deflated,2020-04-11,Hsinchu,median,0.2,Release,,-0.3861726985354797,2303
+deflated,2020-04-11,Hsinchu,zero,0.1,Release,,-0.3684614342065524,2303
+deflated,2020-04-11,Hsinchu,zero,0.15,Release,,-0.36251149975236147,2303
+deflated,2020-04-11,Hsinchu,zero,0.2,Release,,-0.3861726985354797,2303
+deflated,2020-04-11,Banqiao,d_pred,0.1,Observe,O1,,1102
+deflated,2020-04-11,Banqiao,d_pred,0.15,Observe,O1,,1102
+deflated,2020-04-11,Banqiao,d_pred,0.2,Observe,O1,,1102
+deflated,2020-04-11,Banqiao,d90,0.1,Observe,O1,,1102
+deflated,2020-04-11,Banqiao,d90,0.15,Observe,O1,,1102
+deflated,2020-04-11,Banqiao,d90,0.2,Observe,O2,,1102
+deflated,2020-04-11,Banqiao,median,0.1,Observe,O1,,1102
+deflated,2020-04-11,Banqiao,median,0.15,Observe,O2,,1102
+deflated,2020-04-11,Banqiao,median,0.2,Observe,O3,,1102
+deflated,2020-04-11,Banqiao,zero,0.1,Observe,O3,,1102
+deflated,2020-04-11,Banqiao,zero,0.15,Observe,O3,,1102
+deflated,2020-04-11,Banqiao,zero,0.2,Observe,O4,,1102
+deflated,2020-04-11,Wenxin Forest Park,d_pred,0.1,Observe,O1,,673
+deflated,2020-04-11,Wenxin Forest Park,d_pred,0.15,Observe,O1,,673
+deflated,2020-04-11,Wenxin Forest Park,d_pred,0.2,Observe,O1,,673
+deflated,2020-04-11,Wenxin Forest Park,d90,0.1,Observe,O1,,673
+deflated,2020-04-11,Wenxin Forest Park,d90,0.15,Observe,O1,,673
+deflated,2020-04-11,Wenxin Forest Park,d90,0.2,Observe,O1,,673
+deflated,2020-04-11,Wenxin Forest Park,median,0.1,Observe,O1,,673
+deflated,2020-04-11,Wenxin Forest Park,median,0.15,Observe,O2,,673
+deflated,2020-04-11,Wenxin Forest Park,median,0.2,Observe,O3,,673
+deflated,2020-04-11,Wenxin Forest Park,zero,0.1,Release,,-0.22055767084841307,673
+deflated,2020-04-11,Wenxin Forest Park,zero,0.15,Observe,O3,,673
+deflated,2020-04-11,Wenxin Forest Park,zero,0.2,Observe,O3,,673
+deflated,2020-04-11,Zuoying,d_pred,0.1,Observe,O1,,1399
+deflated,2020-04-11,Zuoying,d_pred,0.15,Observe,O1,,1399
+deflated,2020-04-11,Zuoying,d_pred,0.2,Observe,O1,,1399
+deflated,2020-04-11,Zuoying,d90,0.1,Observe,O1,,1399
+deflated,2020-04-11,Zuoying,d90,0.15,Observe,O1,,1399
+deflated,2020-04-11,Zuoying,d90,0.2,Observe,O1,,1399
+deflated,2020-04-11,Zuoying,median,0.1,Observe,O1,,1399
+deflated,2020-04-11,Zuoying,median,0.15,Observe,O2,,1399
+deflated,2020-04-11,Zuoying,median,0.2,Release,,-0.17459280828377147,1399
+deflated,2020-04-11,Zuoying,zero,0.1,Release,,-0.17459280828377147,1399
+deflated,2020-04-11,Zuoying,zero,0.15,Release,,-0.15723327731800674,1399
+deflated,2020-04-11,Zuoying,zero,0.2,Release,,-0.16520189757822348,1399
+deflated,2020-04-11,Kaohsiung,d_pred,0.1,Observe,O1,,722
+deflated,2020-04-11,Kaohsiung,d_pred,0.15,Observe,O1,,722
+deflated,2020-04-11,Kaohsiung,d_pred,0.2,Observe,O1,,722
+deflated,2020-04-11,Kaohsiung,d90,0.1,Observe,O1,,722
+deflated,2020-04-11,Kaohsiung,d90,0.15,Observe,O1,,722
+deflated,2020-04-11,Kaohsiung,d90,0.2,Observe,O2,,722
+deflated,2020-04-11,Kaohsiung,median,0.1,Observe,O1,,722
+deflated,2020-04-11,Kaohsiung,median,0.15,Observe,O2,,722
+deflated,2020-04-11,Kaohsiung,median,0.2,Observe,O4,,722
+deflated,2020-04-11,Kaohsiung,zero,0.1,Release,,-0.22663034038930027,722
+deflated,2020-04-11,Kaohsiung,zero,0.15,Release,,-0.19820371899372444,722
+deflated,2020-04-11,Kaohsiung,zero,0.2,Release,,-0.12699442629142912,722
+deflated,2020-04-11,Taichung,d_pred,0.1,Observe,O1,,751
+deflated,2020-04-11,Taichung,d_pred,0.15,Observe,O1,,751
+deflated,2020-04-11,Taichung,d_pred,0.2,Observe,O1,,751
+deflated,2020-04-11,Taichung,d90,0.1,Observe,O1,,751
+deflated,2020-04-11,Taichung,d90,0.15,Observe,O1,,751
+deflated,2020-04-11,Taichung,d90,0.2,Observe,O2,,751
+deflated,2020-04-11,Taichung,median,0.1,Observe,O2,,751
+deflated,2020-04-11,Taichung,median,0.15,Observe,O2,,751
+deflated,2020-04-11,Taichung,median,0.2,Observe,O2,,751
+deflated,2020-04-11,Taichung,zero,0.1,Observe,O2,,751
+deflated,2020-04-11,Taichung,zero,0.15,Release,,-0.25902200308700163,751
+deflated,2020-04-11,Taichung,zero,0.2,Release,,-0.25902200308700163,751
+deflated,2020-04-11,Yingge,d_pred,0.1,Observe,O1,,627
+deflated,2020-04-11,Yingge,d_pred,0.15,Observe,O1,,627
+deflated,2020-04-11,Yingge,d_pred,0.2,Observe,O1,,627
+deflated,2020-04-11,Yingge,d90,0.1,Observe,O1,,627
+deflated,2020-04-11,Yingge,d90,0.15,Observe,O1,,627
+deflated,2020-04-11,Yingge,d90,0.2,Observe,O1,,627
+deflated,2020-04-11,Yingge,median,0.1,Observe,O1,,627
+deflated,2020-04-11,Yingge,median,0.15,Observe,O2,,627
+deflated,2020-04-11,Yingge,median,0.2,Observe,O2,,627
+deflated,2020-04-11,Yingge,zero,0.1,Observe,O2,,627
+deflated,2020-04-11,Yingge,zero,0.15,Observe,O3,,627
+deflated,2020-04-11,Yingge,zero,0.2,Observe,O3,,627
+deflated,2020-04-11,Nangang,d_pred,0.1,Observe,O1,,307
+deflated,2020-04-11,Nangang,d_pred,0.15,Observe,O1,,307
+deflated,2020-04-11,Nangang,d_pred,0.2,Observe,O1,,307
+deflated,2020-04-11,Nangang,d90,0.1,Observe,O1,,307
+deflated,2020-04-11,Nangang,d90,0.15,Observe,O1,,307
+deflated,2020-04-11,Nangang,d90,0.2,Observe,O1,,307
+deflated,2020-04-11,Nangang,median,0.1,Observe,O1,,307
+deflated,2020-04-11,Nangang,median,0.15,Observe,O2,,307
+deflated,2020-04-11,Nangang,median,0.2,Observe,O2,,307
+deflated,2020-04-11,Nangang,zero,0.1,Observe,O2,,307
+deflated,2020-04-11,Nangang,zero,0.15,Observe,O3,,307
+deflated,2020-04-11,Nangang,zero,0.2,Observe,O3,,307
+deflated,2020-04-11,Daan Forest Park,d_pred,0.1,Observe,O1,,418
+deflated,2020-04-11,Daan Forest Park,d_pred,0.15,Observe,O1,,418
+deflated,2020-04-11,Daan Forest Park,d_pred,0.2,Observe,O1,,418
+deflated,2020-04-11,Daan Forest Park,d90,0.1,Observe,O1,,418
+deflated,2020-04-11,Daan Forest Park,d90,0.15,Observe,O1,,418
+deflated,2020-04-11,Daan Forest Park,d90,0.2,Observe,O2,,418
+deflated,2020-04-11,Daan Forest Park,median,0.1,Observe,O1,,418
+deflated,2020-04-11,Daan Forest Park,median,0.15,Observe,O2,,418
+deflated,2020-04-11,Daan Forest Park,median,0.2,Observe,O2,,418
+deflated,2020-04-11,Daan Forest Park,zero,0.1,Release,,-0.16000876340403383,418
+deflated,2020-04-11,Daan Forest Park,zero,0.15,Release,,-0.16000876340403383,418
+deflated,2020-04-11,Daan Forest Park,zero,0.2,Observe,O3,,418
+deflated,2020-04-11,Pingtung,d_pred,0.1,Observe,O1,,683
+deflated,2020-04-11,Pingtung,d_pred,0.15,Observe,O1,,683
+deflated,2020-04-11,Pingtung,d_pred,0.2,Observe,O1,,683
+deflated,2020-04-11,Pingtung,d90,0.1,Observe,O1,,683
+deflated,2020-04-11,Pingtung,d90,0.15,Observe,O1,,683
+deflated,2020-04-11,Pingtung,d90,0.2,Observe,O1,,683
+deflated,2020-04-11,Pingtung,median,0.1,Observe,O1,,683
+deflated,2020-04-11,Pingtung,median,0.15,Observe,O2,,683
+deflated,2020-04-11,Pingtung,median,0.2,Observe,O2,,683
+deflated,2020-04-11,Pingtung,zero,0.1,Observe,O2,,683
+deflated,2020-04-11,Pingtung,zero,0.15,Observe,O3,,683
+deflated,2020-04-11,Pingtung,zero,0.2,Observe,O3,,683
+deflated,2020-04-11,Tainan,d_pred,0.1,Observe,O1,,537
+deflated,2020-04-11,Tainan,d_pred,0.15,Observe,O1,,537
+deflated,2020-04-11,Tainan,d_pred,0.2,Observe,O1,,537
+deflated,2020-04-11,Tainan,d90,0.1,Observe,O1,,537
+deflated,2020-04-11,Tainan,d90,0.15,Observe,O1,,537
+deflated,2020-04-11,Tainan,d90,0.2,Observe,O1,,537
+deflated,2020-04-11,Tainan,median,0.1,Observe,O1,,537
+deflated,2020-04-11,Tainan,median,0.15,Observe,O2,,537
+deflated,2020-04-11,Tainan,median,0.2,Observe,O2,,537
+deflated,2020-04-11,Tainan,zero,0.1,Observe,O2,,537
+deflated,2020-04-11,Tainan,zero,0.15,Observe,O2,,537
+deflated,2020-04-11,Tainan,zero,0.2,Observe,O2,,537
+deflated,2020-04-11,Taipei,d_pred,0.1,Observe,O1,,215
+deflated,2020-04-11,Taipei,d_pred,0.15,Observe,O1,,215
+deflated,2020-04-11,Taipei,d_pred,0.2,Observe,O1,,215
+deflated,2020-04-11,Taipei,d90,0.1,Observe,O1,,215
+deflated,2020-04-11,Taipei,d90,0.15,Observe,O1,,215
+deflated,2020-04-11,Taipei,d90,0.2,Observe,O1,,215
+deflated,2020-04-11,Taipei,median,0.1,Observe,O1,,215
+deflated,2020-04-11,Taipei,median,0.15,Observe,O2,,215
+deflated,2020-04-11,Taipei,median,0.2,Observe,O2,,215
+deflated,2020-04-11,Taipei,zero,0.1,Observe,O2,,215
+deflated,2020-04-11,Taipei,zero,0.15,Observe,O2,,215
+deflated,2020-04-11,Taipei,zero,0.2,Observe,O4,,215
+deflated,2020-04-11,Central Park,d_pred,0.1,Observe,O1,,84
+deflated,2020-04-11,Central Park,d_pred,0.15,Observe,O1,,84
+deflated,2020-04-11,Central Park,d_pred,0.2,Observe,O1,,84
+deflated,2020-04-11,Central Park,d90,0.1,Observe,O1,,84
+deflated,2020-04-11,Central Park,d90,0.15,Observe,O1,,84
+deflated,2020-04-11,Central Park,d90,0.2,Observe,O1,,84
+deflated,2020-04-11,Central Park,median,0.1,Observe,O1,,84
+deflated,2020-04-11,Central Park,median,0.15,Observe,O2,,84
+deflated,2020-04-11,Central Park,median,0.2,Observe,O2,,84
+deflated,2020-04-11,Central Park,zero,0.1,Observe,O2,,84
+deflated,2020-04-11,Central Park,zero,0.15,Observe,O2,,84
+deflated,2020-04-11,Central Park,zero,0.2,Release,,-0.18312234329939875,84
+deflated,2020-04-11,Songshan,d_pred,0.1,Observe,O1,,226
+deflated,2020-04-11,Songshan,d_pred,0.15,Observe,O1,,226
+deflated,2020-04-11,Songshan,d_pred,0.2,Observe,O1,,226
+deflated,2020-04-11,Songshan,d90,0.1,Observe,O1,,226
+deflated,2020-04-11,Songshan,d90,0.15,Observe,O1,,226
+deflated,2020-04-11,Songshan,d90,0.2,Observe,O1,,226
+deflated,2020-04-11,Songshan,median,0.1,Observe,O1,,226
+deflated,2020-04-11,Songshan,median,0.15,Observe,O2,,226
+deflated,2020-04-11,Songshan,median,0.2,Observe,O2,,226
+deflated,2020-04-11,Songshan,zero,0.1,Observe,O2,,226
+deflated,2020-04-11,Songshan,zero,0.15,Observe,O3,,226
+deflated,2020-04-11,Songshan,zero,0.2,Observe,O4,,226
+deflated,2020-04-11,Yilan,d_pred,0.1,Observe,O1,,496
+deflated,2020-04-11,Yilan,d_pred,0.15,Observe,O1,,496
+deflated,2020-04-11,Yilan,d_pred,0.2,Observe,O1,,496
+deflated,2020-04-11,Yilan,d90,0.1,Observe,O1,,496
+deflated,2020-04-11,Yilan,d90,0.15,Observe,O1,,496
+deflated,2020-04-11,Yilan,d90,0.2,Observe,O2,,496
+deflated,2020-04-11,Yilan,median,0.1,Observe,O1,,496
+deflated,2020-04-11,Yilan,median,0.15,Observe,O2,,496
+deflated,2020-04-11,Yilan,median,0.2,Observe,O2,,496
+deflated,2020-04-11,Yilan,zero,0.1,Observe,O2,,496
+deflated,2020-04-11,Yilan,zero,0.15,Observe,O2,,496
+deflated,2020-04-11,Yilan,zero,0.2,Observe,O2,,496
+deflated,2020-04-11,Gangshan,d_pred,0.1,Observe,O1,,114
+deflated,2020-04-11,Gangshan,d_pred,0.15,Observe,O1,,114
+deflated,2020-04-11,Gangshan,d_pred,0.2,Observe,O1,,114
+deflated,2020-04-11,Gangshan,d90,0.1,Observe,O1,,114
+deflated,2020-04-11,Gangshan,d90,0.15,Observe,O1,,114
+deflated,2020-04-11,Gangshan,d90,0.2,Observe,O1,,114
+deflated,2020-04-11,Gangshan,median,0.1,Observe,O1,,114
+deflated,2020-04-11,Gangshan,median,0.15,Observe,O2,,114
+deflated,2020-04-11,Gangshan,median,0.2,Observe,O2,,114
+deflated,2020-04-11,Gangshan,zero,0.1,Observe,O2,,114
+deflated,2020-04-11,Gangshan,zero,0.15,Observe,O2,,114
+deflated,2020-04-11,Gangshan,zero,0.2,Observe,O2,,114
+deflated,2020-04-11,Taitung,d_pred,0.1,Observe,O1,,145
+deflated,2020-04-11,Taitung,d_pred,0.15,Observe,O1,,145
+deflated,2020-04-11,Taitung,d_pred,0.2,Observe,O1,,145
+deflated,2020-04-11,Taitung,d90,0.1,Observe,O1,,145
+deflated,2020-04-11,Taitung,d90,0.15,Observe,O1,,145
+deflated,2020-04-11,Taitung,d90,0.2,Observe,O1,,145
+deflated,2020-04-11,Taitung,median,0.1,Observe,O1,,145
+deflated,2020-04-11,Taitung,median,0.15,Observe,O2,,145
+deflated,2020-04-11,Taitung,median,0.2,Observe,O2,,145
+deflated,2020-04-11,Taitung,zero,0.1,Observe,O2,,145
+deflated,2020-04-11,Taitung,zero,0.15,Observe,O2,,145
+deflated,2020-04-11,Taitung,zero,0.2,Observe,O2,,145
+deflated,2020-04-11,Chiayi,d_pred,0.1,Observe,O1,,660
+deflated,2020-04-11,Chiayi,d_pred,0.15,Observe,O1,,660
+deflated,2020-04-11,Chiayi,d_pred,0.2,Observe,O1,,660
+deflated,2020-04-11,Chiayi,d90,0.1,Observe,O1,,660
+deflated,2020-04-11,Chiayi,d90,0.15,Observe,O1,,660
+deflated,2020-04-11,Chiayi,d90,0.2,Observe,O1,,660
+deflated,2020-04-11,Chiayi,median,0.1,Observe,O1,,660
+deflated,2020-04-11,Chiayi,median,0.15,Observe,O2,,660
+deflated,2020-04-11,Chiayi,median,0.2,Observe,O2,,660
+deflated,2020-04-11,Chiayi,zero,0.1,Observe,O2,,660
+deflated,2020-04-11,Chiayi,zero,0.15,Observe,O2,,660
+deflated,2020-04-11,Chiayi,zero,0.2,Observe,O2,,660
+deflated,2020-04-11,Hualien,d_pred,0.1,Observe,O1,,178
+deflated,2020-04-11,Hualien,d_pred,0.15,Observe,O1,,178
+deflated,2020-04-11,Hualien,d_pred,0.2,Observe,O1,,178
+deflated,2020-04-11,Hualien,d90,0.1,Observe,O1,,178
+deflated,2020-04-11,Hualien,d90,0.15,Observe,O1,,178
+deflated,2020-04-11,Hualien,d90,0.2,Observe,O1,,178
+deflated,2020-04-11,Hualien,median,0.1,Observe,O1,,178
+deflated,2020-04-11,Hualien,median,0.15,Observe,O2,,178
+deflated,2020-04-11,Hualien,median,0.2,Observe,O2,,178
+deflated,2020-04-11,Hualien,zero,0.1,Observe,O2,,178
+deflated,2020-04-11,Hualien,zero,0.15,Observe,O2,,178
+deflated,2020-04-11,Hualien,zero,0.2,Observe,O2,,178
+deflated,2020-04-11,Yunlin,d_pred,0.1,Observe,O1,,74
+deflated,2020-04-11,Yunlin,d_pred,0.15,Observe,O1,,74
+deflated,2020-04-11,Yunlin,d_pred,0.2,Observe,O1,,74
+deflated,2020-04-11,Yunlin,d90,0.1,Observe,O1,,74
+deflated,2020-04-11,Yunlin,d90,0.15,Observe,O1,,74
+deflated,2020-04-11,Yunlin,d90,0.2,Observe,O1,,74
+deflated,2020-04-11,Yunlin,median,0.1,Observe,O1,,74
+deflated,2020-04-11,Yunlin,median,0.15,Observe,O2,,74
+deflated,2020-04-11,Yunlin,median,0.2,Observe,O2,,74
+deflated,2020-04-11,Yunlin,zero,0.1,Observe,O2,,74
+deflated,2020-04-11,Yunlin,zero,0.15,Observe,O2,,74
+deflated,2020-04-11,Yunlin,zero,0.2,Observe,O2,,74
+deflated,2020-04-11,Changhua,d_pred,0.1,Observe,O1,,239
+deflated,2020-04-11,Changhua,d_pred,0.15,Observe,O1,,239
+deflated,2020-04-11,Changhua,d_pred,0.2,Observe,O1,,239
+deflated,2020-04-11,Changhua,d90,0.1,Observe,O1,,239
+deflated,2020-04-11,Changhua,d90,0.15,Observe,O1,,239
+deflated,2020-04-11,Changhua,d90,0.2,Observe,O2,,239
+deflated,2020-04-11,Changhua,median,0.1,Observe,O1,,239
+deflated,2020-04-11,Changhua,median,0.15,Observe,O2,,239
+deflated,2020-04-11,Changhua,median,0.2,Observe,O2,,239
+deflated,2020-04-11,Changhua,zero,0.1,Observe,O2,,239
+deflated,2020-04-11,Changhua,zero,0.15,Observe,O2,,239
+deflated,2020-04-11,Changhua,zero,0.2,Observe,O2,,239
+deflated,2020-04-11,Miaoli,d_pred,0.1,Observe,O1,,92
+deflated,2020-04-11,Miaoli,d_pred,0.15,Observe,O1,,92
+deflated,2020-04-11,Miaoli,d_pred,0.2,Observe,O1,,92
+deflated,2020-04-11,Miaoli,d90,0.1,Observe,O1,,92
+deflated,2020-04-11,Miaoli,d90,0.15,Observe,O1,,92
+deflated,2020-04-11,Miaoli,d90,0.2,Observe,O1,,92
+deflated,2020-04-11,Miaoli,median,0.1,Observe,O1,,92
+deflated,2020-04-11,Miaoli,median,0.15,Observe,O2,,92
+deflated,2020-04-11,Miaoli,median,0.2,Observe,O2,,92
+deflated,2020-04-11,Miaoli,zero,0.1,Observe,O2,,92
+deflated,2020-04-11,Miaoli,zero,0.15,Observe,O2,,92
+deflated,2020-04-11,Miaoli,zero,0.2,Observe,O2,,92
+deflated,2020-04-11,Keelung,d_pred,0.1,Observe,O1,,14
+deflated,2020-04-11,Keelung,d_pred,0.15,Observe,O1,,14
+deflated,2020-04-11,Keelung,d_pred,0.2,Observe,O1,,14
+deflated,2020-04-11,Keelung,d90,0.1,Observe,O1,,14
+deflated,2020-04-11,Keelung,d90,0.15,Observe,O1,,14
+deflated,2020-04-11,Keelung,d90,0.2,Observe,O1,,14
+deflated,2020-04-11,Keelung,median,0.1,Observe,O1,,14
+deflated,2020-04-11,Keelung,median,0.15,Observe,O2,,14
+deflated,2020-04-11,Keelung,median,0.2,Observe,O2,,14
+deflated,2020-04-11,Keelung,zero,0.1,Observe,O2,,14
+deflated,2020-04-11,Keelung,zero,0.15,Observe,O2,,14
+deflated,2020-04-11,Keelung,zero,0.2,Observe,O2,,14
+deflated,2021-04-11,Songzhu,d_pred,0.1,Observe,O1,,2227
+deflated,2021-04-11,Songzhu,d_pred,0.15,Observe,O1,,2227
+deflated,2021-04-11,Songzhu,d_pred,0.2,Observe,O1,,2227
+deflated,2021-04-11,Songzhu,d90,0.1,Observe,O1,,2227
+deflated,2021-04-11,Songzhu,d90,0.15,Observe,O1,,2227
+deflated,2021-04-11,Songzhu,d90,0.2,Observe,O1,,2227
+deflated,2021-04-11,Songzhu,median,0.1,Observe,O1,,2227
+deflated,2021-04-11,Songzhu,median,0.15,Observe,O2,,2227
+deflated,2021-04-11,Songzhu,median,0.2,Release,,-0.21616642903006167,2227
+deflated,2021-04-11,Songzhu,zero,0.1,Release,,-0.21616642903006167,2227
+deflated,2021-04-11,Songzhu,zero,0.15,Release,,-0.22387251226861654,2227
+deflated,2021-04-11,Songzhu,zero,0.2,Release,,-0.2284102711160959,2227
+deflated,2021-04-11,Taoyuan,d_pred,0.1,Observe,O1,,3393
+deflated,2021-04-11,Taoyuan,d_pred,0.15,Observe,O1,,3393
+deflated,2021-04-11,Taoyuan,d_pred,0.2,Observe,O1,,3393
+deflated,2021-04-11,Taoyuan,d90,0.1,Observe,O1,,3393
+deflated,2021-04-11,Taoyuan,d90,0.15,Observe,O1,,3393
+deflated,2021-04-11,Taoyuan,d90,0.2,Observe,O1,,3393
+deflated,2021-04-11,Taoyuan,median,0.1,Observe,O1,,3393
+deflated,2021-04-11,Taoyuan,median,0.15,Observe,O2,,3393
+deflated,2021-04-11,Taoyuan,median,0.2,Observe,O3,,3393
+deflated,2021-04-11,Taoyuan,zero,0.1,Observe,O3,,3393
+deflated,2021-04-11,Taoyuan,zero,0.15,Observe,O4,,3393
+deflated,2021-04-11,Taoyuan,zero,0.2,Observe,O4,,3393
+deflated,2021-04-11,Fu Jen University,d_pred,0.1,Observe,O1,,1221
+deflated,2021-04-11,Fu Jen University,d_pred,0.15,Observe,O1,,1221
+deflated,2021-04-11,Fu Jen University,d_pred,0.2,Observe,O1,,1221
+deflated,2021-04-11,Fu Jen University,d90,0.1,Observe,O1,,1221
+deflated,2021-04-11,Fu Jen University,d90,0.15,Observe,O1,,1221
+deflated,2021-04-11,Fu Jen University,d90,0.2,Observe,O1,,1221
+deflated,2021-04-11,Fu Jen University,median,0.1,Observe,O1,,1221
+deflated,2021-04-11,Fu Jen University,median,0.15,Observe,O2,,1221
+deflated,2021-04-11,Fu Jen University,median,0.2,Release,,-0.03046578827978586,1221
+deflated,2021-04-11,Fu Jen University,zero,0.1,Observe,O4,,1221
+deflated,2021-04-11,Fu Jen University,zero,0.15,Observe,O4,,1221
+deflated,2021-04-11,Fu Jen University,zero,0.2,Release,,-0.047591543072232685,1221
+deflated,2021-04-11,Hsinchu,d_pred,0.1,Observe,O1,,2109
+deflated,2021-04-11,Hsinchu,d_pred,0.15,Observe,O1,,2109
+deflated,2021-04-11,Hsinchu,d_pred,0.2,Observe,O1,,2109
+deflated,2021-04-11,Hsinchu,d90,0.1,Observe,O1,,2109
+deflated,2021-04-11,Hsinchu,d90,0.15,Observe,O1,,2109
+deflated,2021-04-11,Hsinchu,d90,0.2,Observe,O1,,2109
+deflated,2021-04-11,Hsinchu,median,0.1,Observe,O1,,2109
+deflated,2021-04-11,Hsinchu,median,0.15,Observe,O2,,2109
+deflated,2021-04-11,Hsinchu,median,0.2,Observe,O3,,2109
+deflated,2021-04-11,Hsinchu,zero,0.1,Observe,O3,,2109
+deflated,2021-04-11,Hsinchu,zero,0.15,Observe,O3,,2109
+deflated,2021-04-11,Hsinchu,zero,0.2,Release,,-0.25666512688726295,2109
+deflated,2021-04-11,Banqiao,d_pred,0.1,Observe,O1,,1463
+deflated,2021-04-11,Banqiao,d_pred,0.15,Observe,O1,,1463
+deflated,2021-04-11,Banqiao,d_pred,0.2,Observe,O1,,1463
+deflated,2021-04-11,Banqiao,d90,0.1,Observe,O1,,1463
+deflated,2021-04-11,Banqiao,d90,0.15,Observe,O1,,1463
+deflated,2021-04-11,Banqiao,d90,0.2,Observe,O1,,1463
+deflated,2021-04-11,Banqiao,median,0.1,Observe,O1,,1463
+deflated,2021-04-11,Banqiao,median,0.15,Observe,O2,,1463
+deflated,2021-04-11,Banqiao,median,0.2,Observe,O2,,1463
+deflated,2021-04-11,Banqiao,zero,0.1,Observe,O3,,1463
+deflated,2021-04-11,Banqiao,zero,0.15,Observe,O4,,1463
+deflated,2021-04-11,Banqiao,zero,0.2,Observe,O4,,1463
+deflated,2021-04-11,Wenxin Forest Park,d_pred,0.1,Observe,O1,,798
+deflated,2021-04-11,Wenxin Forest Park,d_pred,0.15,Observe,O1,,798
+deflated,2021-04-11,Wenxin Forest Park,d_pred,0.2,Observe,O1,,798
+deflated,2021-04-11,Wenxin Forest Park,d90,0.1,Observe,O1,,798
+deflated,2021-04-11,Wenxin Forest Park,d90,0.15,Observe,O1,,798
+deflated,2021-04-11,Wenxin Forest Park,d90,0.2,Observe,O1,,798
+deflated,2021-04-11,Wenxin Forest Park,median,0.1,Observe,O1,,798
+deflated,2021-04-11,Wenxin Forest Park,median,0.15,Observe,O2,,798
+deflated,2021-04-11,Wenxin Forest Park,median,0.2,Observe,O2,,798
+deflated,2021-04-11,Wenxin Forest Park,zero,0.1,Release,,0.02432722656391713,798
+deflated,2021-04-11,Wenxin Forest Park,zero,0.15,Release,,0.05082546719226474,798
+deflated,2021-04-11,Wenxin Forest Park,zero,0.2,Release,,0.035499994480733606,798
+deflated,2021-04-11,Zuoying,d_pred,0.1,Observe,O1,,1783
+deflated,2021-04-11,Zuoying,d_pred,0.15,Observe,O1,,1783
+deflated,2021-04-11,Zuoying,d_pred,0.2,Observe,O1,,1783
+deflated,2021-04-11,Zuoying,d90,0.1,Observe,O1,,1783
+deflated,2021-04-11,Zuoying,d90,0.15,Observe,O1,,1783
+deflated,2021-04-11,Zuoying,d90,0.2,Observe,O1,,1783
+deflated,2021-04-11,Zuoying,median,0.1,Observe,O1,,1783
+deflated,2021-04-11,Zuoying,median,0.15,Observe,O2,,1783
+deflated,2021-04-11,Zuoying,median,0.2,Observe,O3,,1783
+deflated,2021-04-11,Zuoying,zero,0.1,Release,,-0.19601832725774807,1783
+deflated,2021-04-11,Zuoying,zero,0.15,Release,,-0.1567072438756644,1783
+deflated,2021-04-11,Zuoying,zero,0.2,Observe,O3,,1783
+deflated,2021-04-11,Kaohsiung,d_pred,0.1,Observe,O1,,1401
+deflated,2021-04-11,Kaohsiung,d_pred,0.15,Observe,O1,,1401
+deflated,2021-04-11,Kaohsiung,d_pred,0.2,Observe,O1,,1401
+deflated,2021-04-11,Kaohsiung,d90,0.1,Observe,O1,,1401
+deflated,2021-04-11,Kaohsiung,d90,0.15,Observe,O1,,1401
+deflated,2021-04-11,Kaohsiung,d90,0.2,Observe,O1,,1401
+deflated,2021-04-11,Kaohsiung,median,0.1,Observe,O1,,1401
+deflated,2021-04-11,Kaohsiung,median,0.15,Observe,O2,,1401
+deflated,2021-04-11,Kaohsiung,median,0.2,Observe,O2,,1401
+deflated,2021-04-11,Kaohsiung,zero,0.1,Release,,-0.1454993639777348,1401
+deflated,2021-04-11,Kaohsiung,zero,0.15,Release,,-0.1454993639777348,1401
+deflated,2021-04-11,Kaohsiung,zero,0.2,Release,,-0.1454993639777348,1401
+deflated,2021-04-11,Taichung,d_pred,0.1,Observe,O1,,270
+deflated,2021-04-11,Taichung,d_pred,0.15,Observe,O1,,270
+deflated,2021-04-11,Taichung,d_pred,0.2,Observe,O1,,270
+deflated,2021-04-11,Taichung,d90,0.1,Observe,O1,,270
+deflated,2021-04-11,Taichung,d90,0.15,Observe,O1,,270
+deflated,2021-04-11,Taichung,d90,0.2,Observe,O2,,270
+deflated,2021-04-11,Taichung,median,0.1,Observe,O1,,270
+deflated,2021-04-11,Taichung,median,0.15,Observe,O2,,270
+deflated,2021-04-11,Taichung,median,0.2,Observe,O2,,270
+deflated,2021-04-11,Taichung,zero,0.1,Release,,-0.11586417371341669,270
+deflated,2021-04-11,Taichung,zero,0.15,Release,,-0.12620260678631234,270
+deflated,2021-04-11,Taichung,zero,0.2,Release,,-0.11586417371341669,270
+deflated,2021-04-11,Yingge,d_pred,0.1,Observe,O1,,669
+deflated,2021-04-11,Yingge,d_pred,0.15,Observe,O1,,669
+deflated,2021-04-11,Yingge,d_pred,0.2,Observe,O1,,669
+deflated,2021-04-11,Yingge,d90,0.1,Observe,O1,,669
+deflated,2021-04-11,Yingge,d90,0.15,Observe,O1,,669
+deflated,2021-04-11,Yingge,d90,0.2,Observe,O1,,669
+deflated,2021-04-11,Yingge,median,0.1,Observe,O1,,669
+deflated,2021-04-11,Yingge,median,0.15,Observe,O2,,669
+deflated,2021-04-11,Yingge,median,0.2,Observe,O2,,669
+deflated,2021-04-11,Yingge,zero,0.1,Observe,O2,,669
+deflated,2021-04-11,Yingge,zero,0.15,Release,,-0.18382198379353595,669
+deflated,2021-04-11,Yingge,zero,0.2,Release,,-0.199044978079356,669
+deflated,2021-04-11,Nangang,d_pred,0.1,Observe,O1,,239
+deflated,2021-04-11,Nangang,d_pred,0.15,Observe,O1,,239
+deflated,2021-04-11,Nangang,d_pred,0.2,Observe,O1,,239
+deflated,2021-04-11,Nangang,d90,0.1,Observe,O1,,239
+deflated,2021-04-11,Nangang,d90,0.15,Observe,O1,,239
+deflated,2021-04-11,Nangang,d90,0.2,Observe,O1,,239
+deflated,2021-04-11,Nangang,median,0.1,Observe,O1,,239
+deflated,2021-04-11,Nangang,median,0.15,Observe,O2,,239
+deflated,2021-04-11,Nangang,median,0.2,Observe,O2,,239
+deflated,2021-04-11,Nangang,zero,0.1,Release,,0.13891404127497342,239
+deflated,2021-04-11,Nangang,zero,0.15,Observe,O3,,239
+deflated,2021-04-11,Nangang,zero,0.2,Observe,O3,,239
+deflated,2021-04-11,Daan Forest Park,d_pred,0.1,Observe,O1,,304
+deflated,2021-04-11,Daan Forest Park,d_pred,0.15,Observe,O1,,304
+deflated,2021-04-11,Daan Forest Park,d_pred,0.2,Observe,O1,,304
+deflated,2021-04-11,Daan Forest Park,d90,0.1,Observe,O1,,304
+deflated,2021-04-11,Daan Forest Park,d90,0.15,Observe,O1,,304
+deflated,2021-04-11,Daan Forest Park,d90,0.2,Observe,O2,,304
+deflated,2021-04-11,Daan Forest Park,median,0.1,Observe,O1,,304
+deflated,2021-04-11,Daan Forest Park,median,0.15,Observe,O2,,304
+deflated,2021-04-11,Daan Forest Park,median,0.2,Observe,O2,,304
+deflated,2021-04-11,Daan Forest Park,zero,0.1,Observe,O2,,304
+deflated,2021-04-11,Daan Forest Park,zero,0.15,Observe,O4,,304
+deflated,2021-04-11,Daan Forest Park,zero,0.2,Release,,0.2643790172601445,304
+deflated,2021-04-11,Pingtung,d_pred,0.1,Observe,O1,,560
+deflated,2021-04-11,Pingtung,d_pred,0.15,Observe,O1,,560
+deflated,2021-04-11,Pingtung,d_pred,0.2,Observe,O1,,560
+deflated,2021-04-11,Pingtung,d90,0.1,Observe,O1,,560
+deflated,2021-04-11,Pingtung,d90,0.15,Observe,O1,,560
+deflated,2021-04-11,Pingtung,d90,0.2,Observe,O1,,560
+deflated,2021-04-11,Pingtung,median,0.1,Observe,O1,,560
+deflated,2021-04-11,Pingtung,median,0.15,Observe,O2,,560
+deflated,2021-04-11,Pingtung,median,0.2,Observe,O2,,560
+deflated,2021-04-11,Pingtung,zero,0.1,Observe,O2,,560
+deflated,2021-04-11,Pingtung,zero,0.15,Observe,O3,,560
+deflated,2021-04-11,Pingtung,zero,0.2,Release,,-0.07635590958901263,560
+deflated,2021-04-11,Tainan,d_pred,0.1,Observe,O1,,351
+deflated,2021-04-11,Tainan,d_pred,0.15,Observe,O1,,351
+deflated,2021-04-11,Tainan,d_pred,0.2,Observe,O1,,351
+deflated,2021-04-11,Tainan,d90,0.1,Observe,O1,,351
+deflated,2021-04-11,Tainan,d90,0.15,Observe,O1,,351
+deflated,2021-04-11,Tainan,d90,0.2,Observe,O1,,351
+deflated,2021-04-11,Tainan,median,0.1,Observe,O1,,351
+deflated,2021-04-11,Tainan,median,0.15,Observe,O2,,351
+deflated,2021-04-11,Tainan,median,0.2,Observe,O2,,351
+deflated,2021-04-11,Tainan,zero,0.1,Observe,O2,,351
+deflated,2021-04-11,Tainan,zero,0.15,Observe,O2,,351
+deflated,2021-04-11,Tainan,zero,0.2,Observe,O2,,351
+deflated,2021-04-11,Taipei,d_pred,0.1,Observe,O1,,156
+deflated,2021-04-11,Taipei,d_pred,0.15,Observe,O1,,156
+deflated,2021-04-11,Taipei,d_pred,0.2,Observe,O1,,156
+deflated,2021-04-11,Taipei,d90,0.1,Observe,O1,,156
+deflated,2021-04-11,Taipei,d90,0.15,Observe,O1,,156
+deflated,2021-04-11,Taipei,d90,0.2,Observe,O1,,156
+deflated,2021-04-11,Taipei,median,0.1,Observe,O1,,156
+deflated,2021-04-11,Taipei,median,0.15,Observe,O2,,156
+deflated,2021-04-11,Taipei,median,0.2,Observe,O2,,156
+deflated,2021-04-11,Taipei,zero,0.1,Observe,O2,,156
+deflated,2021-04-11,Taipei,zero,0.15,Observe,O3,,156
+deflated,2021-04-11,Taipei,zero,0.2,Observe,O4,,156
+deflated,2021-04-11,Central Park,d_pred,0.1,Observe,O1,,172
+deflated,2021-04-11,Central Park,d_pred,0.15,Observe,O1,,172
+deflated,2021-04-11,Central Park,d_pred,0.2,Observe,O1,,172
+deflated,2021-04-11,Central Park,d90,0.1,Observe,O1,,172
+deflated,2021-04-11,Central Park,d90,0.15,Observe,O1,,172
+deflated,2021-04-11,Central Park,d90,0.2,Observe,O1,,172
+deflated,2021-04-11,Central Park,median,0.1,Observe,O1,,172
+deflated,2021-04-11,Central Park,median,0.15,Observe,O2,,172
+deflated,2021-04-11,Central Park,median,0.2,Observe,O2,,172
+deflated,2021-04-11,Central Park,zero,0.1,Observe,O2,,172
+deflated,2021-04-11,Central Park,zero,0.15,Observe,O2,,172
+deflated,2021-04-11,Central Park,zero,0.2,Observe,O2,,172
+deflated,2021-04-11,Songshan,d_pred,0.1,Observe,O1,,197
+deflated,2021-04-11,Songshan,d_pred,0.15,Observe,O1,,197
+deflated,2021-04-11,Songshan,d_pred,0.2,Observe,O1,,197
+deflated,2021-04-11,Songshan,d90,0.1,Observe,O1,,197
+deflated,2021-04-11,Songshan,d90,0.15,Observe,O1,,197
+deflated,2021-04-11,Songshan,d90,0.2,Observe,O2,,197
+deflated,2021-04-11,Songshan,median,0.1,Observe,O1,,197
+deflated,2021-04-11,Songshan,median,0.15,Observe,O2,,197
+deflated,2021-04-11,Songshan,median,0.2,Observe,O2,,197
+deflated,2021-04-11,Songshan,zero,0.1,Observe,O2,,197
+deflated,2021-04-11,Songshan,zero,0.15,Observe,O2,,197
+deflated,2021-04-11,Songshan,zero,0.2,Observe,O4,,197
+deflated,2021-04-11,Yilan,d_pred,0.1,Observe,O1,,394
+deflated,2021-04-11,Yilan,d_pred,0.15,Observe,O1,,394
+deflated,2021-04-11,Yilan,d_pred,0.2,Observe,O1,,394
+deflated,2021-04-11,Yilan,d90,0.1,Observe,O1,,394
+deflated,2021-04-11,Yilan,d90,0.15,Observe,O1,,394
+deflated,2021-04-11,Yilan,d90,0.2,Observe,O1,,394
+deflated,2021-04-11,Yilan,median,0.1,Observe,O1,,394
+deflated,2021-04-11,Yilan,median,0.15,Observe,O2,,394
+deflated,2021-04-11,Yilan,median,0.2,Observe,O2,,394
+deflated,2021-04-11,Yilan,zero,0.1,Observe,O2,,394
+deflated,2021-04-11,Yilan,zero,0.15,Observe,O2,,394
+deflated,2021-04-11,Yilan,zero,0.2,Observe,O3,,394
+deflated,2021-04-11,Gangshan,d_pred,0.1,Observe,O1,,362
+deflated,2021-04-11,Gangshan,d_pred,0.15,Observe,O1,,362
+deflated,2021-04-11,Gangshan,d_pred,0.2,Observe,O1,,362
+deflated,2021-04-11,Gangshan,d90,0.1,Observe,O1,,362
+deflated,2021-04-11,Gangshan,d90,0.15,Observe,O1,,362
+deflated,2021-04-11,Gangshan,d90,0.2,Observe,O1,,362
+deflated,2021-04-11,Gangshan,median,0.1,Observe,O1,,362
+deflated,2021-04-11,Gangshan,median,0.15,Observe,O2,,362
+deflated,2021-04-11,Gangshan,median,0.2,Observe,O2,,362
+deflated,2021-04-11,Gangshan,zero,0.1,Observe,O2,,362
+deflated,2021-04-11,Gangshan,zero,0.15,Observe,O2,,362
+deflated,2021-04-11,Gangshan,zero,0.2,Observe,O2,,362
+deflated,2021-04-11,Taitung,d_pred,0.1,Observe,O1,,81
+deflated,2021-04-11,Taitung,d_pred,0.15,Observe,O1,,81
+deflated,2021-04-11,Taitung,d_pred,0.2,Observe,O1,,81
+deflated,2021-04-11,Taitung,d90,0.1,Observe,O1,,81
+deflated,2021-04-11,Taitung,d90,0.15,Observe,O1,,81
+deflated,2021-04-11,Taitung,d90,0.2,Observe,O1,,81
+deflated,2021-04-11,Taitung,median,0.1,Observe,O1,,81
+deflated,2021-04-11,Taitung,median,0.15,Observe,O2,,81
+deflated,2021-04-11,Taitung,median,0.2,Observe,O2,,81
+deflated,2021-04-11,Taitung,zero,0.1,Observe,O2,,81
+deflated,2021-04-11,Taitung,zero,0.15,Observe,O2,,81
+deflated,2021-04-11,Taitung,zero,0.2,Observe,O2,,81
+deflated,2021-04-11,Chiayi,d_pred,0.1,Observe,O1,,28
+deflated,2021-04-11,Chiayi,d_pred,0.15,Observe,O1,,28
+deflated,2021-04-11,Chiayi,d_pred,0.2,Observe,O1,,28
+deflated,2021-04-11,Chiayi,d90,0.1,Observe,O1,,28
+deflated,2021-04-11,Chiayi,d90,0.15,Observe,O1,,28
+deflated,2021-04-11,Chiayi,d90,0.2,Observe,O1,,28
+deflated,2021-04-11,Chiayi,median,0.1,Observe,O1,,28
+deflated,2021-04-11,Chiayi,median,0.15,Observe,O2,,28
+deflated,2021-04-11,Chiayi,median,0.2,Observe,O2,,28
+deflated,2021-04-11,Chiayi,zero,0.1,Observe,O2,,28
+deflated,2021-04-11,Chiayi,zero,0.15,Observe,O2,,28
+deflated,2021-04-11,Chiayi,zero,0.2,Observe,O2,,28
+deflated,2021-04-11,Hualien,d_pred,0.1,Observe,O1,,86
+deflated,2021-04-11,Hualien,d_pred,0.15,Observe,O1,,86
+deflated,2021-04-11,Hualien,d_pred,0.2,Observe,O1,,86
+deflated,2021-04-11,Hualien,d90,0.1,Observe,O1,,86
+deflated,2021-04-11,Hualien,d90,0.15,Observe,O1,,86
+deflated,2021-04-11,Hualien,d90,0.2,Observe,O1,,86
+deflated,2021-04-11,Hualien,median,0.1,Observe,O1,,86
+deflated,2021-04-11,Hualien,median,0.15,Observe,O2,,86
+deflated,2021-04-11,Hualien,median,0.2,Observe,O2,,86
+deflated,2021-04-11,Hualien,zero,0.1,Observe,O2,,86
+deflated,2021-04-11,Hualien,zero,0.15,Observe,O2,,86
+deflated,2021-04-11,Hualien,zero,0.2,Observe,O2,,86
+deflated,2021-04-11,Yunlin,d_pred,0.1,Observe,O1,,91
+deflated,2021-04-11,Yunlin,d_pred,0.15,Observe,O1,,91
+deflated,2021-04-11,Yunlin,d_pred,0.2,Observe,O1,,91
+deflated,2021-04-11,Yunlin,d90,0.1,Observe,O1,,91
+deflated,2021-04-11,Yunlin,d90,0.15,Observe,O1,,91
+deflated,2021-04-11,Yunlin,d90,0.2,Observe,O1,,91
+deflated,2021-04-11,Yunlin,median,0.1,Observe,O1,,91
+deflated,2021-04-11,Yunlin,median,0.15,Observe,O2,,91
+deflated,2021-04-11,Yunlin,median,0.2,Observe,O2,,91
+deflated,2021-04-11,Yunlin,zero,0.1,Observe,O2,,91
+deflated,2021-04-11,Yunlin,zero,0.15,Observe,O2,,91
+deflated,2021-04-11,Yunlin,zero,0.2,Observe,O2,,91
+deflated,2021-04-11,Changhua,d_pred,0.1,Observe,O1,,90
+deflated,2021-04-11,Changhua,d_pred,0.15,Observe,O1,,90
+deflated,2021-04-11,Changhua,d_pred,0.2,Observe,O1,,90
+deflated,2021-04-11,Changhua,d90,0.1,Observe,O1,,90
+deflated,2021-04-11,Changhua,d90,0.15,Observe,O1,,90
+deflated,2021-04-11,Changhua,d90,0.2,Observe,O1,,90
+deflated,2021-04-11,Changhua,median,0.1,Observe,O1,,90
+deflated,2021-04-11,Changhua,median,0.15,Observe,O2,,90
+deflated,2021-04-11,Changhua,median,0.2,Observe,O2,,90
+deflated,2021-04-11,Changhua,zero,0.1,Observe,O2,,90
+deflated,2021-04-11,Changhua,zero,0.15,Observe,O3,,90
+deflated,2021-04-11,Changhua,zero,0.2,Observe,O2,,90
+deflated,2021-04-11,Miaoli,d_pred,0.1,Observe,O1,,107
+deflated,2021-04-11,Miaoli,d_pred,0.15,Observe,O1,,107
+deflated,2021-04-11,Miaoli,d_pred,0.2,Observe,O1,,107
+deflated,2021-04-11,Miaoli,d90,0.1,Observe,O1,,107
+deflated,2021-04-11,Miaoli,d90,0.15,Observe,O1,,107
+deflated,2021-04-11,Miaoli,d90,0.2,Observe,O1,,107
+deflated,2021-04-11,Miaoli,median,0.1,Observe,O1,,107
+deflated,2021-04-11,Miaoli,median,0.15,Observe,O2,,107
+deflated,2021-04-11,Miaoli,median,0.2,Observe,O2,,107
+deflated,2021-04-11,Miaoli,zero,0.1,Observe,O2,,107
+deflated,2021-04-11,Miaoli,zero,0.15,Observe,O2,,107
+deflated,2021-04-11,Miaoli,zero,0.2,Observe,O2,,107
+deflated,2021-04-11,Keelung,d_pred,0.1,Observe,O1,,15
+deflated,2021-04-11,Keelung,d_pred,0.15,Observe,O1,,15
+deflated,2021-04-11,Keelung,d_pred,0.2,Observe,O1,,15
+deflated,2021-04-11,Keelung,d90,0.1,Observe,O1,,15
+deflated,2021-04-11,Keelung,d90,0.15,Observe,O1,,15
+deflated,2021-04-11,Keelung,d90,0.2,Observe,O1,,15
+deflated,2021-04-11,Keelung,median,0.1,Observe,O1,,15
+deflated,2021-04-11,Keelung,median,0.15,Observe,O2,,15
+deflated,2021-04-11,Keelung,median,0.2,Observe,O2,,15
+deflated,2021-04-11,Keelung,zero,0.1,Observe,O2,,15
+deflated,2021-04-11,Keelung,zero,0.15,Observe,O2,,15
+deflated,2021-04-11,Keelung,zero,0.2,Observe,O2,,15
+deflated,2022-04-11,Songzhu,d_pred,0.1,Observe,O1,,1368
+deflated,2022-04-11,Songzhu,d_pred,0.15,Observe,O1,,1368
+deflated,2022-04-11,Songzhu,d_pred,0.2,Observe,O1,,1368
+deflated,2022-04-11,Songzhu,d90,0.1,Observe,O1,,1368
+deflated,2022-04-11,Songzhu,d90,0.15,Observe,O1,,1368
+deflated,2022-04-11,Songzhu,d90,0.2,Observe,O1,,1368
+deflated,2022-04-11,Songzhu,median,0.1,Observe,O1,,1368
+deflated,2022-04-11,Songzhu,median,0.15,Observe,O1,,1368
+deflated,2022-04-11,Songzhu,median,0.2,Observe,O2,,1368
+deflated,2022-04-11,Songzhu,zero,0.1,Release,,0.041569168518224404,1368
+deflated,2022-04-11,Songzhu,zero,0.15,Observe,O3,,1368
+deflated,2022-04-11,Songzhu,zero,0.2,Release,,0.041569168518224404,1368
+deflated,2022-04-11,Taoyuan,d_pred,0.1,Observe,O1,,2233
+deflated,2022-04-11,Taoyuan,d_pred,0.15,Observe,O1,,2233
+deflated,2022-04-11,Taoyuan,d_pred,0.2,Observe,O1,,2233
+deflated,2022-04-11,Taoyuan,d90,0.1,Observe,O1,,2233
+deflated,2022-04-11,Taoyuan,d90,0.15,Observe,O1,,2233
+deflated,2022-04-11,Taoyuan,d90,0.2,Observe,O1,,2233
+deflated,2022-04-11,Taoyuan,median,0.1,Observe,O1,,2233
+deflated,2022-04-11,Taoyuan,median,0.15,Observe,O1,,2233
+deflated,2022-04-11,Taoyuan,median,0.2,Observe,O2,,2233
+deflated,2022-04-11,Taoyuan,zero,0.1,Observe,O3,,2233
+deflated,2022-04-11,Taoyuan,zero,0.15,Observe,O3,,2233
+deflated,2022-04-11,Taoyuan,zero,0.2,Release,,-0.011979603837364966,2233
+deflated,2022-04-11,Fu Jen University,d_pred,0.1,Observe,O1,,1249
+deflated,2022-04-11,Fu Jen University,d_pred,0.15,Observe,O1,,1249
+deflated,2022-04-11,Fu Jen University,d_pred,0.2,Observe,O1,,1249
+deflated,2022-04-11,Fu Jen University,d90,0.1,Observe,O1,,1249
+deflated,2022-04-11,Fu Jen University,d90,0.15,Observe,O1,,1249
+deflated,2022-04-11,Fu Jen University,d90,0.2,Observe,O1,,1249
+deflated,2022-04-11,Fu Jen University,median,0.1,Observe,O1,,1249
+deflated,2022-04-11,Fu Jen University,median,0.15,Observe,O1,,1249
+deflated,2022-04-11,Fu Jen University,median,0.2,Observe,O2,,1249
+deflated,2022-04-11,Fu Jen University,zero,0.1,Release,,0.04152284255343072,1249
+deflated,2022-04-11,Fu Jen University,zero,0.15,Release,,0.0687714856298113,1249
+deflated,2022-04-11,Fu Jen University,zero,0.2,Observe,O4,,1249
+deflated,2022-04-11,Hsinchu,d_pred,0.1,Observe,O1,,1640
+deflated,2022-04-11,Hsinchu,d_pred,0.15,Observe,O1,,1640
+deflated,2022-04-11,Hsinchu,d_pred,0.2,Observe,O1,,1640
+deflated,2022-04-11,Hsinchu,d90,0.1,Observe,O1,,1640
+deflated,2022-04-11,Hsinchu,d90,0.15,Observe,O1,,1640
+deflated,2022-04-11,Hsinchu,d90,0.2,Observe,O1,,1640
+deflated,2022-04-11,Hsinchu,median,0.1,Observe,O1,,1640
+deflated,2022-04-11,Hsinchu,median,0.15,Observe,O1,,1640
+deflated,2022-04-11,Hsinchu,median,0.2,Observe,O2,,1640
+deflated,2022-04-11,Hsinchu,zero,0.1,Release,,-0.012479584735368589,1640
+deflated,2022-04-11,Hsinchu,zero,0.15,Observe,O3,,1640
+deflated,2022-04-11,Hsinchu,zero,0.2,Observe,O3,,1640
+deflated,2022-04-11,Banqiao,d_pred,0.1,Observe,O1,,1043
+deflated,2022-04-11,Banqiao,d_pred,0.15,Observe,O1,,1043
+deflated,2022-04-11,Banqiao,d_pred,0.2,Observe,O1,,1043
+deflated,2022-04-11,Banqiao,d90,0.1,Observe,O1,,1043
+deflated,2022-04-11,Banqiao,d90,0.15,Observe,O1,,1043
+deflated,2022-04-11,Banqiao,d90,0.2,Observe,O1,,1043
+deflated,2022-04-11,Banqiao,median,0.1,Observe,O1,,1043
+deflated,2022-04-11,Banqiao,median,0.15,Observe,O1,,1043
+deflated,2022-04-11,Banqiao,median,0.2,Observe,O2,,1043
+deflated,2022-04-11,Banqiao,zero,0.1,Observe,O3,,1043
+deflated,2022-04-11,Banqiao,zero,0.15,Observe,O3,,1043
+deflated,2022-04-11,Banqiao,zero,0.2,Observe,O3,,1043
+deflated,2022-04-11,Wenxin Forest Park,d_pred,0.1,Observe,O1,,667
+deflated,2022-04-11,Wenxin Forest Park,d_pred,0.15,Observe,O1,,667
+deflated,2022-04-11,Wenxin Forest Park,d_pred,0.2,Observe,O1,,667
+deflated,2022-04-11,Wenxin Forest Park,d90,0.1,Observe,O1,,667
+deflated,2022-04-11,Wenxin Forest Park,d90,0.15,Observe,O1,,667
+deflated,2022-04-11,Wenxin Forest Park,d90,0.2,Observe,O1,,667
+deflated,2022-04-11,Wenxin Forest Park,median,0.1,Observe,O1,,667
+deflated,2022-04-11,Wenxin Forest Park,median,0.15,Observe,O1,,667
+deflated,2022-04-11,Wenxin Forest Park,median,0.2,Observe,O2,,667
+deflated,2022-04-11,Wenxin Forest Park,zero,0.1,Release,,0.07162057691811448,667
+deflated,2022-04-11,Wenxin Forest Park,zero,0.15,Observe,O4,,667
+deflated,2022-04-11,Wenxin Forest Park,zero,0.2,Observe,O3,,667
+deflated,2022-04-11,Zuoying,d_pred,0.1,Observe,O1,,1414
+deflated,2022-04-11,Zuoying,d_pred,0.15,Observe,O1,,1414
+deflated,2022-04-11,Zuoying,d_pred,0.2,Observe,O1,,1414
+deflated,2022-04-11,Zuoying,d90,0.1,Observe,O1,,1414
+deflated,2022-04-11,Zuoying,d90,0.15,Observe,O1,,1414
+deflated,2022-04-11,Zuoying,d90,0.2,Observe,O1,,1414
+deflated,2022-04-11,Zuoying,median,0.1,Observe,O1,,1414
+deflated,2022-04-11,Zuoying,median,0.15,Observe,O1,,1414
+deflated,2022-04-11,Zuoying,median,0.2,Observe,O2,,1414
+deflated,2022-04-11,Zuoying,zero,0.1,Release,,0.043756334382446874,1414
+deflated,2022-04-11,Zuoying,zero,0.15,Release,,0.043756334382446874,1414
+deflated,2022-04-11,Zuoying,zero,0.2,Release,,0.043756334382446874,1414
+deflated,2022-04-11,Kaohsiung,d_pred,0.1,Observe,O1,,1931
+deflated,2022-04-11,Kaohsiung,d_pred,0.15,Observe,O1,,1931
+deflated,2022-04-11,Kaohsiung,d_pred,0.2,Observe,O1,,1931
+deflated,2022-04-11,Kaohsiung,d90,0.1,Observe,O1,,1931
+deflated,2022-04-11,Kaohsiung,d90,0.15,Observe,O1,,1931
+deflated,2022-04-11,Kaohsiung,d90,0.2,Observe,O1,,1931
+deflated,2022-04-11,Kaohsiung,median,0.1,Observe,O1,,1931
+deflated,2022-04-11,Kaohsiung,median,0.15,Observe,O1,,1931
+deflated,2022-04-11,Kaohsiung,median,0.2,Observe,O2,,1931
+deflated,2022-04-11,Kaohsiung,zero,0.1,Release,,-0.10436015528092754,1931
+deflated,2022-04-11,Kaohsiung,zero,0.15,Release,,-0.13955657173957373,1931
+deflated,2022-04-11,Kaohsiung,zero,0.2,Release,,-0.1382184020353689,1931
+deflated,2022-04-11,Taichung,d_pred,0.1,Observe,O1,,288
+deflated,2022-04-11,Taichung,d_pred,0.15,Observe,O1,,288
+deflated,2022-04-11,Taichung,d_pred,0.2,Observe,O1,,288
+deflated,2022-04-11,Taichung,d90,0.1,Observe,O1,,288
+deflated,2022-04-11,Taichung,d90,0.15,Observe,O1,,288
+deflated,2022-04-11,Taichung,d90,0.2,Observe,O1,,288
+deflated,2022-04-11,Taichung,median,0.1,Observe,O1,,288
+deflated,2022-04-11,Taichung,median,0.15,Observe,O1,,288
+deflated,2022-04-11,Taichung,median,0.2,Observe,O2,,288
+deflated,2022-04-11,Taichung,zero,0.1,Observe,O2,,288
+deflated,2022-04-11,Taichung,zero,0.15,Observe,O2,,288
+deflated,2022-04-11,Taichung,zero,0.2,Release,,-0.012498080422825143,288
+deflated,2022-04-11,Yingge,d_pred,0.1,Observe,O1,,317
+deflated,2022-04-11,Yingge,d_pred,0.15,Observe,O1,,317
+deflated,2022-04-11,Yingge,d_pred,0.2,Observe,O1,,317
+deflated,2022-04-11,Yingge,d90,0.1,Observe,O1,,317
+deflated,2022-04-11,Yingge,d90,0.15,Observe,O1,,317
+deflated,2022-04-11,Yingge,d90,0.2,Observe,O1,,317
+deflated,2022-04-11,Yingge,median,0.1,Observe,O1,,317
+deflated,2022-04-11,Yingge,median,0.15,Observe,O1,,317
+deflated,2022-04-11,Yingge,median,0.2,Observe,O2,,317
+deflated,2022-04-11,Yingge,zero,0.1,Observe,O2,,317
+deflated,2022-04-11,Yingge,zero,0.15,Release,,0.06550578769146286,317
+deflated,2022-04-11,Yingge,zero,0.2,Release,,0.06550578769146286,317
+deflated,2022-04-11,Nangang,d_pred,0.1,Observe,O1,,237
+deflated,2022-04-11,Nangang,d_pred,0.15,Observe,O1,,237
+deflated,2022-04-11,Nangang,d_pred,0.2,Observe,O1,,237
+deflated,2022-04-11,Nangang,d90,0.1,Observe,O1,,237
+deflated,2022-04-11,Nangang,d90,0.15,Observe,O1,,237
+deflated,2022-04-11,Nangang,d90,0.2,Observe,O1,,237
+deflated,2022-04-11,Nangang,median,0.1,Observe,O1,,237
+deflated,2022-04-11,Nangang,median,0.15,Observe,O1,,237
+deflated,2022-04-11,Nangang,median,0.2,Observe,O2,,237
+deflated,2022-04-11,Nangang,zero,0.1,Observe,O2,,237
+deflated,2022-04-11,Nangang,zero,0.15,Observe,O3,,237
+deflated,2022-04-11,Nangang,zero,0.2,Observe,O3,,237
+deflated,2022-04-11,Daan Forest Park,d_pred,0.1,Observe,O1,,315
+deflated,2022-04-11,Daan Forest Park,d_pred,0.15,Observe,O1,,315
+deflated,2022-04-11,Daan Forest Park,d_pred,0.2,Observe,O1,,315
+deflated,2022-04-11,Daan Forest Park,d90,0.1,Observe,O1,,315
+deflated,2022-04-11,Daan Forest Park,d90,0.15,Observe,O1,,315
+deflated,2022-04-11,Daan Forest Park,d90,0.2,Observe,O1,,315
+deflated,2022-04-11,Daan Forest Park,median,0.1,Observe,O1,,315
+deflated,2022-04-11,Daan Forest Park,median,0.15,Observe,O1,,315
+deflated,2022-04-11,Daan Forest Park,median,0.2,Observe,O2,,315
+deflated,2022-04-11,Daan Forest Park,zero,0.1,Observe,O2,,315
+deflated,2022-04-11,Daan Forest Park,zero,0.15,Observe,O4,,315
+deflated,2022-04-11,Daan Forest Park,zero,0.2,Observe,O3,,315
+deflated,2022-04-11,Pingtung,d_pred,0.1,Observe,O1,,526
+deflated,2022-04-11,Pingtung,d_pred,0.15,Observe,O1,,526
+deflated,2022-04-11,Pingtung,d_pred,0.2,Observe,O1,,526
+deflated,2022-04-11,Pingtung,d90,0.1,Observe,O1,,526
+deflated,2022-04-11,Pingtung,d90,0.15,Observe,O1,,526
+deflated,2022-04-11,Pingtung,d90,0.2,Observe,O1,,526
+deflated,2022-04-11,Pingtung,median,0.1,Observe,O1,,526
+deflated,2022-04-11,Pingtung,median,0.15,Observe,O1,,526
+deflated,2022-04-11,Pingtung,median,0.2,Observe,O2,,526
+deflated,2022-04-11,Pingtung,zero,0.1,Observe,O2,,526
+deflated,2022-04-11,Pingtung,zero,0.15,Observe,O3,,526
+deflated,2022-04-11,Pingtung,zero,0.2,Observe,O4,,526
+deflated,2022-04-11,Tainan,d_pred,0.1,Observe,O1,,1036
+deflated,2022-04-11,Tainan,d_pred,0.15,Observe,O1,,1036
+deflated,2022-04-11,Tainan,d_pred,0.2,Observe,O1,,1036
+deflated,2022-04-11,Tainan,d90,0.1,Observe,O1,,1036
+deflated,2022-04-11,Tainan,d90,0.15,Observe,O1,,1036
+deflated,2022-04-11,Tainan,d90,0.2,Observe,O1,,1036
+deflated,2022-04-11,Tainan,median,0.1,Observe,O1,,1036
+deflated,2022-04-11,Tainan,median,0.15,Observe,O1,,1036
+deflated,2022-04-11,Tainan,median,0.2,Observe,O2,,1036
+deflated,2022-04-11,Tainan,zero,0.1,Observe,O2,,1036
+deflated,2022-04-11,Tainan,zero,0.15,Observe,O2,,1036
+deflated,2022-04-11,Tainan,zero,0.2,Observe,O2,,1036
+deflated,2022-04-11,Taipei,d_pred,0.1,Observe,O1,,201
+deflated,2022-04-11,Taipei,d_pred,0.15,Observe,O1,,201
+deflated,2022-04-11,Taipei,d_pred,0.2,Observe,O1,,201
+deflated,2022-04-11,Taipei,d90,0.1,Observe,O1,,201
+deflated,2022-04-11,Taipei,d90,0.15,Observe,O1,,201
+deflated,2022-04-11,Taipei,d90,0.2,Observe,O1,,201
+deflated,2022-04-11,Taipei,median,0.1,Observe,O1,,201
+deflated,2022-04-11,Taipei,median,0.15,Observe,O1,,201
+deflated,2022-04-11,Taipei,median,0.2,Observe,O2,,201
+deflated,2022-04-11,Taipei,zero,0.1,Observe,O2,,201
+deflated,2022-04-11,Taipei,zero,0.15,Observe,O3,,201
+deflated,2022-04-11,Taipei,zero,0.2,Observe,O4,,201
+deflated,2022-04-11,Central Park,d_pred,0.1,Observe,O1,,145
+deflated,2022-04-11,Central Park,d_pred,0.15,Observe,O1,,145
+deflated,2022-04-11,Central Park,d_pred,0.2,Observe,O1,,145
+deflated,2022-04-11,Central Park,d90,0.1,Observe,O1,,145
+deflated,2022-04-11,Central Park,d90,0.15,Observe,O1,,145
+deflated,2022-04-11,Central Park,d90,0.2,Observe,O1,,145
+deflated,2022-04-11,Central Park,median,0.1,Observe,O1,,145
+deflated,2022-04-11,Central Park,median,0.15,Observe,O1,,145
+deflated,2022-04-11,Central Park,median,0.2,Observe,O2,,145
+deflated,2022-04-11,Central Park,zero,0.1,Observe,O2,,145
+deflated,2022-04-11,Central Park,zero,0.15,Observe,O2,,145
+deflated,2022-04-11,Central Park,zero,0.2,Observe,O2,,145
+deflated,2022-04-11,Songshan,d_pred,0.1,Observe,O1,,204
+deflated,2022-04-11,Songshan,d_pred,0.15,Observe,O1,,204
+deflated,2022-04-11,Songshan,d_pred,0.2,Observe,O1,,204
+deflated,2022-04-11,Songshan,d90,0.1,Observe,O1,,204
+deflated,2022-04-11,Songshan,d90,0.15,Observe,O1,,204
+deflated,2022-04-11,Songshan,d90,0.2,Observe,O1,,204
+deflated,2022-04-11,Songshan,median,0.1,Observe,O1,,204
+deflated,2022-04-11,Songshan,median,0.15,Observe,O1,,204
+deflated,2022-04-11,Songshan,median,0.2,Observe,O2,,204
+deflated,2022-04-11,Songshan,zero,0.1,Observe,O2,,204
+deflated,2022-04-11,Songshan,zero,0.15,Observe,O3,,204
+deflated,2022-04-11,Songshan,zero,0.2,Observe,O3,,204
+deflated,2022-04-11,Yilan,d_pred,0.1,Observe,O1,,160
+deflated,2022-04-11,Yilan,d_pred,0.15,Observe,O1,,160
+deflated,2022-04-11,Yilan,d_pred,0.2,Observe,O1,,160
+deflated,2022-04-11,Yilan,d90,0.1,Observe,O1,,160
+deflated,2022-04-11,Yilan,d90,0.15,Observe,O1,,160
+deflated,2022-04-11,Yilan,d90,0.2,Observe,O1,,160
+deflated,2022-04-11,Yilan,median,0.1,Observe,O1,,160
+deflated,2022-04-11,Yilan,median,0.15,Observe,O1,,160
+deflated,2022-04-11,Yilan,median,0.2,Observe,O2,,160
+deflated,2022-04-11,Yilan,zero,0.1,Observe,O2,,160
+deflated,2022-04-11,Yilan,zero,0.15,Release,,0.15473717306433973,160
+deflated,2022-04-11,Yilan,zero,0.2,Release,,0.08114225864276678,160
+deflated,2022-04-11,Gangshan,d_pred,0.1,Observe,O1,,167
+deflated,2022-04-11,Gangshan,d_pred,0.15,Observe,O1,,167
+deflated,2022-04-11,Gangshan,d_pred,0.2,Observe,O1,,167
+deflated,2022-04-11,Gangshan,d90,0.1,Observe,O1,,167
+deflated,2022-04-11,Gangshan,d90,0.15,Observe,O1,,167
+deflated,2022-04-11,Gangshan,d90,0.2,Observe,O1,,167
+deflated,2022-04-11,Gangshan,median,0.1,Observe,O1,,167
+deflated,2022-04-11,Gangshan,median,0.15,Observe,O1,,167
+deflated,2022-04-11,Gangshan,median,0.2,Observe,O2,,167
+deflated,2022-04-11,Gangshan,zero,0.1,Observe,O2,,167
+deflated,2022-04-11,Gangshan,zero,0.15,Observe,O2,,167
+deflated,2022-04-11,Gangshan,zero,0.2,Observe,O2,,167
+deflated,2022-04-11,Taitung,d_pred,0.1,Observe,O1,,68
+deflated,2022-04-11,Taitung,d_pred,0.15,Observe,O1,,68
+deflated,2022-04-11,Taitung,d_pred,0.2,Observe,O1,,68
+deflated,2022-04-11,Taitung,d90,0.1,Observe,O1,,68
+deflated,2022-04-11,Taitung,d90,0.15,Observe,O1,,68
+deflated,2022-04-11,Taitung,d90,0.2,Observe,O1,,68
+deflated,2022-04-11,Taitung,median,0.1,Observe,O1,,68
+deflated,2022-04-11,Taitung,median,0.15,Observe,O1,,68
+deflated,2022-04-11,Taitung,median,0.2,Observe,O2,,68
+deflated,2022-04-11,Taitung,zero,0.1,Observe,O2,,68
+deflated,2022-04-11,Taitung,zero,0.15,Observe,O2,,68
+deflated,2022-04-11,Taitung,zero,0.2,Observe,O2,,68
+deflated,2022-04-11,Chiayi,d_pred,0.1,Observe,O1,,6
+deflated,2022-04-11,Chiayi,d_pred,0.15,Observe,O1,,6
+deflated,2022-04-11,Chiayi,d_pred,0.2,Observe,O1,,6
+deflated,2022-04-11,Chiayi,d90,0.1,Observe,O1,,6
+deflated,2022-04-11,Chiayi,d90,0.15,Observe,O1,,6
+deflated,2022-04-11,Chiayi,d90,0.2,Observe,O1,,6
+deflated,2022-04-11,Chiayi,median,0.1,Observe,O1,,6
+deflated,2022-04-11,Chiayi,median,0.15,Observe,O1,,6
+deflated,2022-04-11,Chiayi,median,0.2,Observe,O2,,6
+deflated,2022-04-11,Chiayi,zero,0.1,Observe,O2,,6
+deflated,2022-04-11,Chiayi,zero,0.15,Observe,O2,,6
+deflated,2022-04-11,Chiayi,zero,0.2,Observe,O2,,6
+deflated,2022-04-11,Hualien,d_pred,0.1,Observe,O1,,71
+deflated,2022-04-11,Hualien,d_pred,0.15,Observe,O1,,71
+deflated,2022-04-11,Hualien,d_pred,0.2,Observe,O1,,71
+deflated,2022-04-11,Hualien,d90,0.1,Observe,O1,,71
+deflated,2022-04-11,Hualien,d90,0.15,Observe,O1,,71
+deflated,2022-04-11,Hualien,d90,0.2,Observe,O1,,71
+deflated,2022-04-11,Hualien,median,0.1,Observe,O1,,71
+deflated,2022-04-11,Hualien,median,0.15,Observe,O1,,71
+deflated,2022-04-11,Hualien,median,0.2,Observe,O2,,71
+deflated,2022-04-11,Hualien,zero,0.1,Observe,O2,,71
+deflated,2022-04-11,Hualien,zero,0.15,Observe,O2,,71
+deflated,2022-04-11,Hualien,zero,0.2,Observe,O2,,71
+deflated,2022-04-11,Yunlin,d_pred,0.1,Observe,O1,,77
+deflated,2022-04-11,Yunlin,d_pred,0.15,Observe,O1,,77
+deflated,2022-04-11,Yunlin,d_pred,0.2,Observe,O1,,77
+deflated,2022-04-11,Yunlin,d90,0.1,Observe,O1,,77
+deflated,2022-04-11,Yunlin,d90,0.15,Observe,O1,,77
+deflated,2022-04-11,Yunlin,d90,0.2,Observe,O1,,77
+deflated,2022-04-11,Yunlin,median,0.1,Observe,O1,,77
+deflated,2022-04-11,Yunlin,median,0.15,Observe,O1,,77
+deflated,2022-04-11,Yunlin,median,0.2,Observe,O2,,77
+deflated,2022-04-11,Yunlin,zero,0.1,Observe,O2,,77
+deflated,2022-04-11,Yunlin,zero,0.15,Observe,O2,,77
+deflated,2022-04-11,Yunlin,zero,0.2,Observe,O2,,77
+deflated,2022-04-11,Changhua,d_pred,0.1,Observe,O1,,46
+deflated,2022-04-11,Changhua,d_pred,0.15,Observe,O1,,46
+deflated,2022-04-11,Changhua,d_pred,0.2,Observe,O1,,46
+deflated,2022-04-11,Changhua,d90,0.1,Observe,O1,,46
+deflated,2022-04-11,Changhua,d90,0.15,Observe,O1,,46
+deflated,2022-04-11,Changhua,d90,0.2,Observe,O1,,46
+deflated,2022-04-11,Changhua,median,0.1,Observe,O1,,46
+deflated,2022-04-11,Changhua,median,0.15,Observe,O1,,46
+deflated,2022-04-11,Changhua,median,0.2,Observe,O2,,46
+deflated,2022-04-11,Changhua,zero,0.1,Observe,O2,,46
+deflated,2022-04-11,Changhua,zero,0.15,Observe,O2,,46
+deflated,2022-04-11,Changhua,zero,0.2,Observe,O2,,46
+deflated,2022-04-11,Miaoli,d_pred,0.1,Observe,O1,,134
+deflated,2022-04-11,Miaoli,d_pred,0.15,Observe,O1,,134
+deflated,2022-04-11,Miaoli,d_pred,0.2,Observe,O1,,134
+deflated,2022-04-11,Miaoli,d90,0.1,Observe,O1,,134
+deflated,2022-04-11,Miaoli,d90,0.15,Observe,O1,,134
+deflated,2022-04-11,Miaoli,d90,0.2,Observe,O1,,134
+deflated,2022-04-11,Miaoli,median,0.1,Observe,O1,,134
+deflated,2022-04-11,Miaoli,median,0.15,Observe,O1,,134
+deflated,2022-04-11,Miaoli,median,0.2,Observe,O2,,134
+deflated,2022-04-11,Miaoli,zero,0.1,Observe,O2,,134
+deflated,2022-04-11,Miaoli,zero,0.15,Observe,O2,,134
+deflated,2022-04-11,Miaoli,zero,0.2,Observe,O2,,134
+deflated,2022-04-11,Keelung,d_pred,0.1,Observe,O1,,14
+deflated,2022-04-11,Keelung,d_pred,0.15,Observe,O1,,14
+deflated,2022-04-11,Keelung,d_pred,0.2,Observe,O1,,14
+deflated,2022-04-11,Keelung,d90,0.1,Observe,O1,,14
+deflated,2022-04-11,Keelung,d90,0.15,Observe,O1,,14
+deflated,2022-04-11,Keelung,d90,0.2,Observe,O1,,14
+deflated,2022-04-11,Keelung,median,0.1,Observe,O1,,14
+deflated,2022-04-11,Keelung,median,0.15,Observe,O1,,14
+deflated,2022-04-11,Keelung,median,0.2,Observe,O2,,14
+deflated,2022-04-11,Keelung,zero,0.1,Observe,O2,,14
+deflated,2022-04-11,Keelung,zero,0.15,Observe,O2,,14
+deflated,2022-04-11,Keelung,zero,0.2,Observe,O2,,14
+deflated,2023-04-11,Songzhu,d_pred,0.1,Observe,O1,,551
+deflated,2023-04-11,Songzhu,d_pred,0.15,Observe,O1,,551
+deflated,2023-04-11,Songzhu,d_pred,0.2,Observe,O1,,551
+deflated,2023-04-11,Songzhu,d90,0.1,Observe,O1,,551
+deflated,2023-04-11,Songzhu,d90,0.15,Observe,O1,,551
+deflated,2023-04-11,Songzhu,d90,0.2,Observe,O1,,551
+deflated,2023-04-11,Songzhu,median,0.1,Observe,O1,,551
+deflated,2023-04-11,Songzhu,median,0.15,Observe,O1,,551
+deflated,2023-04-11,Songzhu,median,0.2,Release,,0.12160638818985021,551
+deflated,2023-04-11,Songzhu,zero,0.1,Release,,0.12460439703560577,551
+deflated,2023-04-11,Songzhu,zero,0.15,Observe,O3,,551
+deflated,2023-04-11,Songzhu,zero,0.2,Observe,O4,,551
+deflated,2023-04-11,Taoyuan,d_pred,0.1,Observe,O1,,843
+deflated,2023-04-11,Taoyuan,d_pred,0.15,Observe,O1,,843
+deflated,2023-04-11,Taoyuan,d_pred,0.2,Observe,O1,,843
+deflated,2023-04-11,Taoyuan,d90,0.1,Observe,O1,,843
+deflated,2023-04-11,Taoyuan,d90,0.15,Observe,O1,,843
+deflated,2023-04-11,Taoyuan,d90,0.2,Observe,O1,,843
+deflated,2023-04-11,Taoyuan,median,0.1,Observe,O1,,843
+deflated,2023-04-11,Taoyuan,median,0.15,Observe,O1,,843
+deflated,2023-04-11,Taoyuan,median,0.2,Observe,O4,,843
+deflated,2023-04-11,Taoyuan,zero,0.1,Observe,O4,,843
+deflated,2023-04-11,Taoyuan,zero,0.15,Observe,O4,,843
+deflated,2023-04-11,Taoyuan,zero,0.2,Observe,O4,,843
+deflated,2023-04-11,Fu Jen University,d_pred,0.1,Observe,O1,,823
+deflated,2023-04-11,Fu Jen University,d_pred,0.15,Observe,O1,,823
+deflated,2023-04-11,Fu Jen University,d_pred,0.2,Observe,O1,,823
+deflated,2023-04-11,Fu Jen University,d90,0.1,Observe,O1,,823
+deflated,2023-04-11,Fu Jen University,d90,0.15,Observe,O1,,823
+deflated,2023-04-11,Fu Jen University,d90,0.2,Observe,O1,,823
+deflated,2023-04-11,Fu Jen University,median,0.1,Observe,O1,,823
+deflated,2023-04-11,Fu Jen University,median,0.15,Observe,O1,,823
+deflated,2023-04-11,Fu Jen University,median,0.2,Observe,O2,,823
+deflated,2023-04-11,Fu Jen University,zero,0.1,Release,,0.08691952003941993,823
+deflated,2023-04-11,Fu Jen University,zero,0.15,Observe,O3,,823
+deflated,2023-04-11,Fu Jen University,zero,0.2,Release,,0.04845828031663291,823
+deflated,2023-04-11,Hsinchu,d_pred,0.1,Observe,O1,,647
+deflated,2023-04-11,Hsinchu,d_pred,0.15,Observe,O1,,647
+deflated,2023-04-11,Hsinchu,d_pred,0.2,Observe,O1,,647
+deflated,2023-04-11,Hsinchu,d90,0.1,Observe,O1,,647
+deflated,2023-04-11,Hsinchu,d90,0.15,Observe,O1,,647
+deflated,2023-04-11,Hsinchu,d90,0.2,Observe,O1,,647
+deflated,2023-04-11,Hsinchu,median,0.1,Observe,O1,,647
+deflated,2023-04-11,Hsinchu,median,0.15,Observe,O2,,647
+deflated,2023-04-11,Hsinchu,median,0.2,Release,,0.06446491181682534,647
+deflated,2023-04-11,Hsinchu,zero,0.1,Release,,0.04529651464567908,647
+deflated,2023-04-11,Hsinchu,zero,0.15,Release,,0.06446491181682534,647
+deflated,2023-04-11,Hsinchu,zero,0.2,Release,,0.06446491181682534,647
+deflated,2023-04-11,Banqiao,d_pred,0.1,Observe,O1,,756
+deflated,2023-04-11,Banqiao,d_pred,0.15,Observe,O1,,756
+deflated,2023-04-11,Banqiao,d_pred,0.2,Observe,O1,,756
+deflated,2023-04-11,Banqiao,d90,0.1,Observe,O1,,756
+deflated,2023-04-11,Banqiao,d90,0.15,Observe,O1,,756
+deflated,2023-04-11,Banqiao,d90,0.2,Observe,O1,,756
+deflated,2023-04-11,Banqiao,median,0.1,Observe,O1,,756
+deflated,2023-04-11,Banqiao,median,0.15,Observe,O1,,756
+deflated,2023-04-11,Banqiao,median,0.2,Observe,O2,,756
+deflated,2023-04-11,Banqiao,zero,0.1,Observe,O3,,756
+deflated,2023-04-11,Banqiao,zero,0.15,Observe,O3,,756
+deflated,2023-04-11,Banqiao,zero,0.2,Observe,O3,,756
+deflated,2023-04-11,Wenxin Forest Park,d_pred,0.1,Observe,O1,,244
+deflated,2023-04-11,Wenxin Forest Park,d_pred,0.15,Observe,O1,,244
+deflated,2023-04-11,Wenxin Forest Park,d_pred,0.2,Observe,O1,,244
+deflated,2023-04-11,Wenxin Forest Park,d90,0.1,Observe,O1,,244
+deflated,2023-04-11,Wenxin Forest Park,d90,0.15,Observe,O1,,244
+deflated,2023-04-11,Wenxin Forest Park,d90,0.2,Observe,O1,,244
+deflated,2023-04-11,Wenxin Forest Park,median,0.1,Observe,O1,,244
+deflated,2023-04-11,Wenxin Forest Park,median,0.15,Observe,O1,,244
+deflated,2023-04-11,Wenxin Forest Park,median,0.2,Observe,O2,,244
+deflated,2023-04-11,Wenxin Forest Park,zero,0.1,Release,,0.04844478135868381,244
+deflated,2023-04-11,Wenxin Forest Park,zero,0.15,Release,,0.04844478135868381,244
+deflated,2023-04-11,Wenxin Forest Park,zero,0.2,Observe,O3,,244
+deflated,2023-04-11,Zuoying,d_pred,0.1,Observe,O1,,381
+deflated,2023-04-11,Zuoying,d_pred,0.15,Observe,O1,,381
+deflated,2023-04-11,Zuoying,d_pred,0.2,Observe,O1,,381
+deflated,2023-04-11,Zuoying,d90,0.1,Observe,O1,,381
+deflated,2023-04-11,Zuoying,d90,0.15,Observe,O1,,381
+deflated,2023-04-11,Zuoying,d90,0.2,Observe,O1,,381
+deflated,2023-04-11,Zuoying,median,0.1,Observe,O1,,381
+deflated,2023-04-11,Zuoying,median,0.15,Observe,O1,,381
+deflated,2023-04-11,Zuoying,median,0.2,Observe,O2,,381
+deflated,2023-04-11,Zuoying,zero,0.1,Release,,0.009069289644729656,381
+deflated,2023-04-11,Zuoying,zero,0.15,Release,,0.009069289644729656,381
+deflated,2023-04-11,Zuoying,zero,0.2,Observe,O4,,381
+deflated,2023-04-11,Kaohsiung,d_pred,0.1,Observe,O1,,677
+deflated,2023-04-11,Kaohsiung,d_pred,0.15,Observe,O1,,677
+deflated,2023-04-11,Kaohsiung,d_pred,0.2,Observe,O1,,677
+deflated,2023-04-11,Kaohsiung,d90,0.1,Observe,O1,,677
+deflated,2023-04-11,Kaohsiung,d90,0.15,Observe,O1,,677
+deflated,2023-04-11,Kaohsiung,d90,0.2,Observe,O1,,677
+deflated,2023-04-11,Kaohsiung,median,0.1,Observe,O1,,677
+deflated,2023-04-11,Kaohsiung,median,0.15,Observe,O2,,677
+deflated,2023-04-11,Kaohsiung,median,0.2,Observe,O2,,677
+deflated,2023-04-11,Kaohsiung,zero,0.1,Observe,O3,,677
+deflated,2023-04-11,Kaohsiung,zero,0.15,Observe,O3,,677
+deflated,2023-04-11,Kaohsiung,zero,0.2,Observe,O3,,677
+deflated,2023-04-11,Taichung,d_pred,0.1,Observe,O1,,53
+deflated,2023-04-11,Taichung,d_pred,0.15,Observe,O1,,53
+deflated,2023-04-11,Taichung,d_pred,0.2,Observe,O1,,53
+deflated,2023-04-11,Taichung,d90,0.1,Observe,O1,,53
+deflated,2023-04-11,Taichung,d90,0.15,Observe,O1,,53
+deflated,2023-04-11,Taichung,d90,0.2,Observe,O1,,53
+deflated,2023-04-11,Taichung,median,0.1,Observe,O1,,53
+deflated,2023-04-11,Taichung,median,0.15,Observe,O2,,53
+deflated,2023-04-11,Taichung,median,0.2,Observe,O2,,53
+deflated,2023-04-11,Taichung,zero,0.1,Observe,O2,,53
+deflated,2023-04-11,Taichung,zero,0.15,Release,,0.0907632113053924,53
+deflated,2023-04-11,Taichung,zero,0.2,Observe,O4,,53
+deflated,2023-04-11,Yingge,d_pred,0.1,Observe,O1,,138
+deflated,2023-04-11,Yingge,d_pred,0.15,Observe,O1,,138
+deflated,2023-04-11,Yingge,d_pred,0.2,Observe,O1,,138
+deflated,2023-04-11,Yingge,d90,0.1,Observe,O1,,138
+deflated,2023-04-11,Yingge,d90,0.15,Observe,O1,,138
+deflated,2023-04-11,Yingge,d90,0.2,Observe,O1,,138
+deflated,2023-04-11,Yingge,median,0.1,Observe,O1,,138
+deflated,2023-04-11,Yingge,median,0.15,Observe,O2,,138
+deflated,2023-04-11,Yingge,median,0.2,Observe,O2,,138
+deflated,2023-04-11,Yingge,zero,0.1,Release,,0.03948282159715107,138
+deflated,2023-04-11,Yingge,zero,0.15,Release,,0.03948282159715107,138
+deflated,2023-04-11,Yingge,zero,0.2,Release,,0.03948282159715107,138
+deflated,2023-04-11,Nangang,d_pred,0.1,Observe,O1,,168
+deflated,2023-04-11,Nangang,d_pred,0.15,Observe,O1,,168
+deflated,2023-04-11,Nangang,d_pred,0.2,Observe,O1,,168
+deflated,2023-04-11,Nangang,d90,0.1,Observe,O1,,168
+deflated,2023-04-11,Nangang,d90,0.15,Observe,O1,,168
+deflated,2023-04-11,Nangang,d90,0.2,Observe,O1,,168
+deflated,2023-04-11,Nangang,median,0.1,Observe,O1,,168
+deflated,2023-04-11,Nangang,median,0.15,Observe,O1,,168
+deflated,2023-04-11,Nangang,median,0.2,Observe,O2,,168
+deflated,2023-04-11,Nangang,zero,0.1,Observe,O3,,168
+deflated,2023-04-11,Nangang,zero,0.15,Observe,O4,,168
+deflated,2023-04-11,Nangang,zero,0.2,Observe,O4,,168
+deflated,2023-04-11,Daan Forest Park,d_pred,0.1,Observe,O1,,235
+deflated,2023-04-11,Daan Forest Park,d_pred,0.15,Observe,O1,,235
+deflated,2023-04-11,Daan Forest Park,d_pred,0.2,Observe,O1,,235
+deflated,2023-04-11,Daan Forest Park,d90,0.1,Observe,O1,,235
+deflated,2023-04-11,Daan Forest Park,d90,0.15,Observe,O1,,235
+deflated,2023-04-11,Daan Forest Park,d90,0.2,Observe,O1,,235
+deflated,2023-04-11,Daan Forest Park,median,0.1,Observe,O1,,235
+deflated,2023-04-11,Daan Forest Park,median,0.15,Observe,O1,,235
+deflated,2023-04-11,Daan Forest Park,median,0.2,Observe,O2,,235
+deflated,2023-04-11,Daan Forest Park,zero,0.1,Observe,O4,,235
+deflated,2023-04-11,Daan Forest Park,zero,0.15,Observe,O4,,235
+deflated,2023-04-11,Daan Forest Park,zero,0.2,Release,,0.1281339335063114,235
+deflated,2023-04-11,Pingtung,d_pred,0.1,Observe,O1,,179
+deflated,2023-04-11,Pingtung,d_pred,0.15,Observe,O1,,179
+deflated,2023-04-11,Pingtung,d_pred,0.2,Observe,O1,,179
+deflated,2023-04-11,Pingtung,d90,0.1,Observe,O1,,179
+deflated,2023-04-11,Pingtung,d90,0.15,Observe,O1,,179
+deflated,2023-04-11,Pingtung,d90,0.2,Observe,O1,,179
+deflated,2023-04-11,Pingtung,median,0.1,Observe,O1,,179
+deflated,2023-04-11,Pingtung,median,0.15,Observe,O1,,179
+deflated,2023-04-11,Pingtung,median,0.2,Observe,O2,,179
+deflated,2023-04-11,Pingtung,zero,0.1,Release,,-0.03965702027832393,179
+deflated,2023-04-11,Pingtung,zero,0.15,Release,,-0.013240780526901655,179
+deflated,2023-04-11,Pingtung,zero,0.2,Release,,-0.02801894857046298,179
+deflated,2023-04-11,Tainan,d_pred,0.1,Observe,O1,,82
+deflated,2023-04-11,Tainan,d_pred,0.15,Observe,O1,,82
+deflated,2023-04-11,Tainan,d_pred,0.2,Observe,O1,,82
+deflated,2023-04-11,Tainan,d90,0.1,Observe,O1,,82
+deflated,2023-04-11,Tainan,d90,0.15,Observe,O1,,82
+deflated,2023-04-11,Tainan,d90,0.2,Observe,O1,,82
+deflated,2023-04-11,Tainan,median,0.1,Observe,O1,,82
+deflated,2023-04-11,Tainan,median,0.15,Observe,O1,,82
+deflated,2023-04-11,Tainan,median,0.2,Observe,O2,,82
+deflated,2023-04-11,Tainan,zero,0.1,Observe,O2,,82
+deflated,2023-04-11,Tainan,zero,0.15,Observe,O2,,82
+deflated,2023-04-11,Tainan,zero,0.2,Release,,0.11950229844481634,82
+deflated,2023-04-11,Taipei,d_pred,0.1,Observe,O1,,150
+deflated,2023-04-11,Taipei,d_pred,0.15,Observe,O1,,150
+deflated,2023-04-11,Taipei,d_pred,0.2,Observe,O1,,150
+deflated,2023-04-11,Taipei,d90,0.1,Observe,O1,,150
+deflated,2023-04-11,Taipei,d90,0.15,Observe,O1,,150
+deflated,2023-04-11,Taipei,d90,0.2,Observe,O1,,150
+deflated,2023-04-11,Taipei,median,0.1,Observe,O1,,150
+deflated,2023-04-11,Taipei,median,0.15,Observe,O1,,150
+deflated,2023-04-11,Taipei,median,0.2,Observe,O2,,150
+deflated,2023-04-11,Taipei,zero,0.1,Observe,O2,,150
+deflated,2023-04-11,Taipei,zero,0.15,Observe,O3,,150
+deflated,2023-04-11,Taipei,zero,0.2,Observe,O3,,150
+deflated,2023-04-11,Central Park,d_pred,0.1,Observe,O1,,38
+deflated,2023-04-11,Central Park,d_pred,0.15,Observe,O1,,38
+deflated,2023-04-11,Central Park,d_pred,0.2,Observe,O1,,38
+deflated,2023-04-11,Central Park,d90,0.1,Observe,O1,,38
+deflated,2023-04-11,Central Park,d90,0.15,Observe,O1,,38
+deflated,2023-04-11,Central Park,d90,0.2,Observe,O1,,38
+deflated,2023-04-11,Central Park,median,0.1,Observe,O1,,38
+deflated,2023-04-11,Central Park,median,0.15,Observe,O1,,38
+deflated,2023-04-11,Central Park,median,0.2,Observe,O2,,38
+deflated,2023-04-11,Central Park,zero,0.1,Observe,O2,,38
+deflated,2023-04-11,Central Park,zero,0.15,Observe,O3,,38
+deflated,2023-04-11,Central Park,zero,0.2,Observe,O3,,38
+deflated,2023-04-11,Songshan,d_pred,0.1,Observe,O1,,135
+deflated,2023-04-11,Songshan,d_pred,0.15,Observe,O1,,135
+deflated,2023-04-11,Songshan,d_pred,0.2,Observe,O1,,135
+deflated,2023-04-11,Songshan,d90,0.1,Observe,O1,,135
+deflated,2023-04-11,Songshan,d90,0.15,Observe,O1,,135
+deflated,2023-04-11,Songshan,d90,0.2,Observe,O1,,135
+deflated,2023-04-11,Songshan,median,0.1,Observe,O1,,135
+deflated,2023-04-11,Songshan,median,0.15,Observe,O1,,135
+deflated,2023-04-11,Songshan,median,0.2,Observe,O2,,135
+deflated,2023-04-11,Songshan,zero,0.1,Observe,O2,,135
+deflated,2023-04-11,Songshan,zero,0.15,Observe,O3,,135
+deflated,2023-04-11,Songshan,zero,0.2,Observe,O3,,135
+deflated,2023-04-11,Yilan,d_pred,0.1,Observe,O1,,108
+deflated,2023-04-11,Yilan,d_pred,0.15,Observe,O1,,108
+deflated,2023-04-11,Yilan,d_pred,0.2,Observe,O1,,108
+deflated,2023-04-11,Yilan,d90,0.1,Observe,O1,,108
+deflated,2023-04-11,Yilan,d90,0.15,Observe,O1,,108
+deflated,2023-04-11,Yilan,d90,0.2,Observe,O1,,108
+deflated,2023-04-11,Yilan,median,0.1,Observe,O1,,108
+deflated,2023-04-11,Yilan,median,0.15,Observe,O1,,108
+deflated,2023-04-11,Yilan,median,0.2,Observe,O2,,108
+deflated,2023-04-11,Yilan,zero,0.1,Observe,O2,,108
+deflated,2023-04-11,Yilan,zero,0.15,Observe,O3,,108
+deflated,2023-04-11,Yilan,zero,0.2,Observe,O3,,108
+deflated,2023-04-11,Gangshan,d_pred,0.1,Observe,O1,,59
+deflated,2023-04-11,Gangshan,d_pred,0.15,Observe,O1,,59
+deflated,2023-04-11,Gangshan,d_pred,0.2,Observe,O1,,59
+deflated,2023-04-11,Gangshan,d90,0.1,Observe,O1,,59
+deflated,2023-04-11,Gangshan,d90,0.15,Observe,O1,,59
+deflated,2023-04-11,Gangshan,d90,0.2,Observe,O1,,59
+deflated,2023-04-11,Gangshan,median,0.1,Observe,O1,,59
+deflated,2023-04-11,Gangshan,median,0.15,Observe,O1,,59
+deflated,2023-04-11,Gangshan,median,0.2,Observe,O2,,59
+deflated,2023-04-11,Gangshan,zero,0.1,Observe,O2,,59
+deflated,2023-04-11,Gangshan,zero,0.15,Observe,O3,,59
+deflated,2023-04-11,Gangshan,zero,0.2,Release,,0.049183155090083634,59
+deflated,2023-04-11,Taitung,d_pred,0.1,Observe,O1,,28
+deflated,2023-04-11,Taitung,d_pred,0.15,Observe,O1,,28
+deflated,2023-04-11,Taitung,d_pred,0.2,Observe,O1,,28
+deflated,2023-04-11,Taitung,d90,0.1,Observe,O1,,28
+deflated,2023-04-11,Taitung,d90,0.15,Observe,O1,,28
+deflated,2023-04-11,Taitung,d90,0.2,Observe,O1,,28
+deflated,2023-04-11,Taitung,median,0.1,Observe,O1,,28
+deflated,2023-04-11,Taitung,median,0.15,Observe,O2,,28
+deflated,2023-04-11,Taitung,median,0.2,Observe,O2,,28
+deflated,2023-04-11,Taitung,zero,0.1,Observe,O2,,28
+deflated,2023-04-11,Taitung,zero,0.15,Observe,O2,,28
+deflated,2023-04-11,Taitung,zero,0.2,Observe,O2,,28
+deflated,2023-04-11,Chiayi,d_pred,0.1,Observe,O1,,37
+deflated,2023-04-11,Chiayi,d_pred,0.15,Observe,O1,,37
+deflated,2023-04-11,Chiayi,d_pred,0.2,Observe,O1,,37
+deflated,2023-04-11,Chiayi,d90,0.1,Observe,O1,,37
+deflated,2023-04-11,Chiayi,d90,0.15,Observe,O1,,37
+deflated,2023-04-11,Chiayi,d90,0.2,Observe,O1,,37
+deflated,2023-04-11,Chiayi,median,0.1,Observe,O1,,37
+deflated,2023-04-11,Chiayi,median,0.15,Observe,O2,,37
+deflated,2023-04-11,Chiayi,median,0.2,Observe,O2,,37
+deflated,2023-04-11,Chiayi,zero,0.1,Observe,O2,,37
+deflated,2023-04-11,Chiayi,zero,0.15,Observe,O2,,37
+deflated,2023-04-11,Chiayi,zero,0.2,Observe,O2,,37
+deflated,2023-04-11,Hualien,d_pred,0.1,Observe,O1,,24
+deflated,2023-04-11,Hualien,d_pred,0.15,Observe,O1,,24
+deflated,2023-04-11,Hualien,d_pred,0.2,Observe,O1,,24
+deflated,2023-04-11,Hualien,d90,0.1,Observe,O1,,24
+deflated,2023-04-11,Hualien,d90,0.15,Observe,O1,,24
+deflated,2023-04-11,Hualien,d90,0.2,Observe,O1,,24
+deflated,2023-04-11,Hualien,median,0.1,Observe,O1,,24
+deflated,2023-04-11,Hualien,median,0.15,Observe,O1,,24
+deflated,2023-04-11,Hualien,median,0.2,Observe,O2,,24
+deflated,2023-04-11,Hualien,zero,0.1,Observe,O2,,24
+deflated,2023-04-11,Hualien,zero,0.15,Observe,O2,,24
+deflated,2023-04-11,Hualien,zero,0.2,Observe,O2,,24
+deflated,2023-04-11,Yunlin,d_pred,0.1,Observe,O1,,28
+deflated,2023-04-11,Yunlin,d_pred,0.15,Observe,O1,,28
+deflated,2023-04-11,Yunlin,d_pred,0.2,Observe,O1,,28
+deflated,2023-04-11,Yunlin,d90,0.1,Observe,O1,,28
+deflated,2023-04-11,Yunlin,d90,0.15,Observe,O1,,28
+deflated,2023-04-11,Yunlin,d90,0.2,Observe,O1,,28
+deflated,2023-04-11,Yunlin,median,0.1,Observe,O1,,28
+deflated,2023-04-11,Yunlin,median,0.15,Observe,O1,,28
+deflated,2023-04-11,Yunlin,median,0.2,Observe,O2,,28
+deflated,2023-04-11,Yunlin,zero,0.1,Observe,O2,,28
+deflated,2023-04-11,Yunlin,zero,0.15,Observe,O2,,28
+deflated,2023-04-11,Yunlin,zero,0.2,Observe,O2,,28
+deflated,2023-04-11,Changhua,d_pred,0.1,Observe,O1,,22
+deflated,2023-04-11,Changhua,d_pred,0.15,Observe,O1,,22
+deflated,2023-04-11,Changhua,d_pred,0.2,Observe,O1,,22
+deflated,2023-04-11,Changhua,d90,0.1,Observe,O1,,22
+deflated,2023-04-11,Changhua,d90,0.15,Observe,O1,,22
+deflated,2023-04-11,Changhua,d90,0.2,Observe,O1,,22
+deflated,2023-04-11,Changhua,median,0.1,Observe,O1,,22
+deflated,2023-04-11,Changhua,median,0.15,Observe,O1,,22
+deflated,2023-04-11,Changhua,median,0.2,Observe,O2,,22
+deflated,2023-04-11,Changhua,zero,0.1,Observe,O2,,22
+deflated,2023-04-11,Changhua,zero,0.15,Observe,O2,,22
+deflated,2023-04-11,Changhua,zero,0.2,Observe,O2,,22
+deflated,2023-04-11,Miaoli,d_pred,0.1,Observe,O1,,4
+deflated,2023-04-11,Miaoli,d_pred,0.15,Observe,O1,,4
+deflated,2023-04-11,Miaoli,d_pred,0.2,Observe,O1,,4
+deflated,2023-04-11,Miaoli,d90,0.1,Observe,O1,,4
+deflated,2023-04-11,Miaoli,d90,0.15,Observe,O1,,4
+deflated,2023-04-11,Miaoli,d90,0.2,Observe,O1,,4
+deflated,2023-04-11,Miaoli,median,0.1,Observe,O1,,4
+deflated,2023-04-11,Miaoli,median,0.15,Observe,O1,,4
+deflated,2023-04-11,Miaoli,median,0.2,Observe,O2,,4
+deflated,2023-04-11,Miaoli,zero,0.1,Observe,O2,,4
+deflated,2023-04-11,Miaoli,zero,0.15,Observe,O2,,4
+deflated,2023-04-11,Miaoli,zero,0.2,Observe,O2,,4
+deflated,2023-04-11,Keelung,d_pred,0.1,Observe,O1,,10
+deflated,2023-04-11,Keelung,d_pred,0.15,Observe,O1,,10
+deflated,2023-04-11,Keelung,d_pred,0.2,Observe,O1,,10
+deflated,2023-04-11,Keelung,d90,0.1,Observe,O1,,10
+deflated,2023-04-11,Keelung,d90,0.15,Observe,O1,,10
+deflated,2023-04-11,Keelung,d90,0.2,Observe,O1,,10
+deflated,2023-04-11,Keelung,median,0.1,Observe,O1,,10
+deflated,2023-04-11,Keelung,median,0.15,Observe,O1,,10
+deflated,2023-04-11,Keelung,median,0.2,Observe,O2,,10
+deflated,2023-04-11,Keelung,zero,0.1,Observe,O2,,10
+deflated,2023-04-11,Keelung,zero,0.15,Observe,O2,,10
+deflated,2023-04-11,Keelung,zero,0.2,Observe,O2,,10

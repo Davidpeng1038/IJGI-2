@@ -1,0 +1,4 @@
+﻿Outcome,Unit-dates,Units,Labels,Miscalibrated,MARE,Suggested action
+Release,29 / 33,10 / 12,1381 / 1430,48.3% / 30.3%,0.28 / 0.24,Use for a limited period with monitoring; state that drift was ignored
+O2: too few labels,70 / 70,18 / 18,187 / 187,42.9% / 35.7%,0.27 / 0.24,"Collect sales from different projects, or value manually"
+"O3 or O4: no improvement, or round limit",18 / 14,9 / 8,1740 / 1740,33.3% / 21.4%,0.30 / 0.26,Stop level calibration; reconsider the model

@@ -1,0 +1,7 @@
+﻿Property,Withheld-unit CV,Distance-matched CV,Area of applicability,Single-round probe,DMVA
+Question answered,Average error in a new unit,Map accuracy at matched distances,Are the inputs unfamiliar?,Is the model biased here now?,Is the evidence sufficient to use the model here?
+Target labels,None,None,None,Few,"Few for calibration, more for validation"
+Sees a level shift in this unit,No,No,No,Yes,Yes
+Calibration and test labels separated,Not applicable,Not applicable,Not applicable,Not specified,Required
+Change after validation,Not treated,Not treated,Not treated,Not treated,Stated as an assumption and tested
+Output,Error distribution,Accuracy estimate,Flag,Bias estimate,"Release, or Observe with a reason"

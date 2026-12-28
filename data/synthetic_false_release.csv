@@ -1,0 +1,17 @@
+scenario,rounds,labels,rate,bound
+"Independent normal errors, normal quantile",1,100,0.05167,
+Independent normal errors,1,100,0.05164,0.05
+Independent normal errors,3,100,0.04895,0.05
+Independent normal errors,5,100,0.04999,0.05
+Drift equal to a bound of 0.05,3,150,0.04898,0.05
+"30 labels, normal quantile",3,30,0.06191,
+30 labels,3,30,0.04999,0.05
+"Within-address correlation 0.3, corrected",3,100,0.0486,0.05
+"Within-address correlation 0.3, ignored",3,100,0.09039,
+"Project-level correlation 0.05, ignored",3,100,0.11056,
+"Project-level correlation 0.10, ignored",3,100,0.17243,
+"Heavy-tailed errors, t3",3,100,0.04534,
+"Drift of 0.10, bound set to 0",3,100,0.99999,
+"Same drift, included in the bound",3,100,0.04828,0.05
+"Bound exceeded with probability 0.10, in all rounds together",3,100,0.1446,0.15
+"Bound exceeded with probability 0.10, rounds independent",3,100,0.31079,0.3209999999999999

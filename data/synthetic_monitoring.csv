@@ -1,0 +1,3 @@
+scenario,suspended_share,median_periods_after_tau
+unbiased,0.0,
+bias grows 0.02 per period,1.0,6.0

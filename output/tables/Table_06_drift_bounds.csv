@@ -1,0 +1,9 @@
+﻿Drift bound d,δ,Nominal: Released,Nominal: Miscal.,Nominal: Coverage,Nominal: Drift (pp),Deflated: Released,Deflated: Miscal.,Deflated: Coverage,Deflated: Drift (pp)
+d̂_pred,0.10,0,–,–,–,0,–,–,–
+d̂_pred,0.20,0,–,–,–,0,–,–,–
+d̂_0.90,0.10,0,–,–,–,0,–,–,–
+d̂_0.90,0.20,0,–,–,–,0,–,–,–
+Median,0.10,0,–,–,–,0,–,–,–
+Median,0.20,5,5/5,19.0%,−25.4,7,3/7,75.0%,−8.1
+0 (ignored),0.10,29,15/29,18.7%,−16.6,33,9/33,31.5%,−4.1
+0 (ignored),0.20,36,18/35,33.7%,−15.2,36,10/36,52.1%,−3.3

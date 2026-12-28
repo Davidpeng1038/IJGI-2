@@ -1,0 +1,4 @@
+drift_bound,labels_required,pass_rate
+0.0,86,0.94577
+0.02,134,0.94644
+0.05,342,0.94914

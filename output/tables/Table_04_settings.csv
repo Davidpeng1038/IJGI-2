@@ -1,0 +1,14 @@
+﻿Setting,Value,Note
+Tolerance τ,0.20,Probe threshold in [11]
+Detection target δ,0.10,Sensitivity: 0.15 and 0.20
+"Error levels α, η","0.05, 0.05",α_j = α/J
+Rounds J; stopping fraction ε,3; 1%,Mean absolute relative error as the loss
+Gate Q,Upper limit of the mean absolute relative error at most 0.25,Demonstration value
+Gate S,"Slope in [0.75, 1.25] and Spearman correlation at least 0.60",Demonstration value
+Probe P,"30 labels, at most 2 per address",Most recent before t_0
+Validation windows,"Months 0–6, 6–12 and 12–18; at most 2 labels per address",Late if incomplete at the end of the window
+Sealed set E,Months 18–37; at least 30 labels to be evaluable,Addresses new to the unit since the probe
+Pseudo cut-off t_0′,37 months before t_0,Same schedule as in deployment
+Calibration m_cal,"Level in 149, empirical Bayes in 111 of 260 audits","None, level or empirical Bayes; lowest error in the imitated deployment"
+Drift statistic,d̂_0.90,"Sensitivity: d̂_pred, the median, and 0"
+σ_w; ρ_c,0.23–0.44; 0.74–0.89,Medians over source units; range over 260 audits

@@ -1,0 +1,5 @@
+﻿Role,Content,Permitted use,Prohibited use
+Probe P,Target labels dated before t_0,Diagnosis; first calibration set C_1,Evidence for release
+Calibration C_j,P and the validation labels of earlier rounds,Fitting the candidate of round j,Evidence for release in round j
+Validation V_j,"New labels, never read before round j",Release test in round j,Fitting before the test; reuse for validation
+Evaluation E,"Later labels, sealed until every decision is logged",Retrospective assessment,Any decision or threshold
