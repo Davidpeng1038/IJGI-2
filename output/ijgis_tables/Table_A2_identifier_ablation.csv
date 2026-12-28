@@ -1,0 +1,9 @@
+﻿Predictors,Random,Address,1 km block,Station withheld,Withheld + future,Mean per-unit R2,Failing (of 26),Changed,kappa
+All predictors,0.91,0.89,0.83,0.41,0.25,-0.45,13,0,1.0
+Without station name,0.91,0.89,0.83,0.41,0.25,-0.45,13,0,1.0
+Without district name,0.91,0.89,0.83,0.41,0.25,-0.45,13,0,1.0
+Without city name,0.91,0.89,0.83,-0.1,-0.33,-0.97,14,3,0.77
+Without all three names,0.9,0.88,0.82,-0.6,-0.63,-5.31,15,16,-0.23
+Without shop density,0.91,0.89,0.83,0.39,0.2,-0.5,15,2,0.85
+Without names and density,0.55,0.39,0.17,0.03,-0.04,-3.12,25,12,0.08
+"Without names and density, with coordinates",0.92,0.9,0.84,0.67,0.52,-2.09,8,5,0.62

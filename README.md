@@ -1,3 +1,34 @@
+# 重現程式：IJGI 論文（DMVA）與 IJGIS 論文（識別變數檢驗 B9）
+
+本資料夾含兩篇論文的程式，共用 `data/housing_clean.csv`（299,093 筆）與 `data/raw/California_housing.csv`：
+
+| 論文 | 執行 | 程式 | 輸出 |
+|---|---|---|---|
+| IJGI：圖 1–5、表 1–10 | `python run_all.py` | `src/`、`steps/` | `output/figures/`、`output/tables/` |
+| IJGIS：表 3 的 B9 區塊、附錄表 A1–A4 | `python run_ijgis.py` | `ijgis_b9/` | `output/ijgis_tables/` |
+
+**注意**：`run_all.py` 的釋出規則實驗（表 6–10）與 IJGIS 論文表 4、表 5 是不同的實作，封存期間與設定不同，數值不可互換。IJGIS 論文基準 B1–B8 與表 4、表 5 的原始程式不在本資料夾內。
+
+## IJGIS 部分（ijgis_b9/）
+
+```
+pip install -r requirements.txt
+python run_ijgis.py          # 用 ijgis_b9/results/ 內已算好的結果產生表格（數秒）
+python run_ijgis.py --full   # 全部重新擬合（2 核心約 1 小時；暫存於 cache/ijgis_b9/，不需上傳）
+```
+
+| 程式 | 內容 | 稿件位置 |
+|---|---|---|
+| taiwan_fit.py、taiwan_analyse.py | 臺灣識別變數消融：8 組變數、5 種驗證設計、2 個種子 | 6.1、6.2 節；表 3（B9）；附錄 C，表 A2、A3 |
+| california_scope.py | 加州訓練範圍與郡編碼方式 | 6.1 節；附錄 D，表 A4 |
+| prop2_check.py | Proposition 2 與式 (4) 的獨立模擬 | 附錄 B，表 A1 |
+| public_cases.py | 加州（只用 29 個評估郡訓練、無比率特徵）與凶殺率的獨立重算 | 核對用，未列入稿件表格 |
+| make_tables.py | 由 results/ 產生表格 | — |
+
+`results/colsample/` 是每棵樹抽取 90% 變數的敏感度結果（附錄 C）。凶殺率重算需要 `NAT.csv`：請由 GeoDa Data and Lab 的 NCOVR 資料下載，放到 `data/reference/NAT.csv`；沒有此檔時會略過該項並保留已存結果。`data/reference/us_counties-10m.json` 取自 us-atlas 3.0.1 套件。
+
+---
+
 # DMVA 重現程式：IJGI 論文圖 1–5、表 1–10
 
 ## 執行
