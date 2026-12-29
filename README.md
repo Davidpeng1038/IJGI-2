@@ -6,7 +6,7 @@
 |---|---|---|---|
 | IJGI：圖 1–5、表 1–11 | `python run_all.py` | `src/`、`steps/` | `output/figures/`、`output/tables/` |
 | IJGI：4.7 節補充空間分析、A3 與監測檢查 | `run_spatial.py`、`check_A3_and_monitoring.py`（見下） | 同左 | `output/spatial/` |
-| IJGI：正文數字、表 A7、補充表 S1–S6 | `run_text_values.py`、`run_spatial_calibration.py`、`run_supplement.py`（見下） | 同左 | `output/` |
+| IJGI：正文數字、表 A7、表 A8–A13 | `run_text_values.py`、`run_spatial_calibration.py`、`run_appendix_e.py`（見下） | 同左 | `output/` |
 | IJGIS：表 3 的 B9 區塊、附錄表 A1–A4 | `python run_ijgis.py` | `ijgis_b9/` | `output/ijgis_tables/` |
 
 **注意**：`run_all.py` 的釋出規則實驗（表 6–10）與 IJGIS 論文表 4、表 5 是不同的實作，封存期間與設定不同，數值不可互換。IJGIS 論文基準 B1–B8 與表 4、表 5 的原始程式不在本資料夾內。
@@ -86,13 +86,13 @@ python run_spatial.py --short                      # 2021 年 4 月短期情境�
 
 這些分析是看過主要結果後才加入，未做多重比較校正。
 
-## 正文數字、附錄 D 與補充表
+## 正文數字、附錄 D 與附錄 E
 
 ```
 python run_text_values.py             # 只出現在正文的數字 → output/text_values.csv（需 outer_reference 模型）
 python run_spatial_calibration.py     # 附錄 D，表 A7（需 outer_reference_nominal_2023-04-11）
 python check_miaoli.py                # 苗栗站座標的敏感度（另行擬合 130 個模型，約 4 分鐘）
-python run_supplement.py              # 補充資料表 S1–S6 → output/Supplementary_Materials.docx
+python run_appendix_e.py              # 附錄 E，表 A8–A13 → output/Appendix_E_tables.docx
 ```
 
 ## 核心程式（src/）
@@ -122,7 +122,7 @@ python run_supplement.py              # 補充資料表 S1–S6 → output/Suppl
 
 ## 與較早版本（R6）的差異
 
-論文自 v3.0 起以**本程式為 reference run**，正文、表 3–11、表 A7 與圖 1–5 的數值都出自這裡。先前草稿使用的程式（論文附錄 C 的 R6）已無法取得，數值不能重現。`output/tables/Comparison_with_R6.csv` 逐項並列兩者，也就是論文補充表 S5。
+論文自 v3.0 起以**本程式為 reference run**，正文、表 3–11、表 A7–A13 與圖 1–5 的數值都出自這裡。先前草稿使用的程式（論文附錄 C 的 R6）已無法取得，數值不能重現。`output/tables/Comparison_with_R6.csv` 逐項並列兩者，也就是論文表 A12。
 
 * 一致：預設設定 260 次稽核全部 Observe（O1）；第 90 百分位漂移值的超出率遠高於 10%；DMVA 對單輪探針的差異區間包含零。
 * 不一致：名目價格的預測界限超出 5/49（R6 為 1/49）；表 8 主要設定的超出率 6/113（R6 為 2/111）；活躍市場釋出 2/0/0 件（R6 為 1/2/2）；Q、S 門檻在平減價格下降低失準比例（R6 沒有）。
