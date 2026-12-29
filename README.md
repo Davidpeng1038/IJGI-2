@@ -4,7 +4,8 @@
 
 | 論文 | 執行 | 程式 | 輸出 |
 |---|---|---|---|
-| IJGI：圖 1–5、表 1–10 | `python run_all.py` | `src/`、`steps/` | `output/figures/`、`output/tables/` |
+| IJGI：圖 1–5、表 1–11 | `python run_all.py` | `src/`、`steps/` | `output/figures/`、`output/tables/` |
+| IJGI：4.7 節補充空間分析、A3 與監測檢查 | `run_spatial.py`、`check_A3_and_monitoring.py`（見下） | 同左 | `output/spatial/` |
 | IJGIS：表 3 的 B9 區塊、附錄表 A1–A4 | `python run_ijgis.py` | `ijgis_b9/` | `output/ijgis_tables/` |
 
 **注意**：`run_all.py` 的釋出規則實驗（表 6–10）與 IJGIS 論文表 4、表 5 是不同的實作，封存期間與設定不同，數值不可互換。IJGIS 論文基準 B1–B8 與表 4、表 5 的原始程式不在本資料夾內。
@@ -29,7 +30,7 @@ python run_ijgis.py --full   # 全部重新擬合（2 核心約 1 小時；暫�
 
 ---
 
-# DMVA 重現程式：IJGI 論文圖 1–5、表 1–10
+# DMVA 重現程式：IJGI 論文圖 1–5、表 1–11
 
 ## 執行
 
@@ -57,9 +58,32 @@ python run_all.py --audits   # 同上，但沿用 cache/ 已擬合的模型
 | 4.5 | sec_4_5_table8.py | 表 8 |
 | 4.6 | sec_4_6_table9.py | 表 9 |
 | 4.7 | sec_4_7_table10.py | 表 10 |
+| 4.7 | sec_4_7_table11.py | 表 11（讀取 `output/spatial/clustering_summary.csv`） |
 
 圖：`output/figures/*.png`（600 dpi）與 `*.pdf`。表：`output/tables/*.csv` 與可直接貼入稿件的 `*.docx`。
 `output/tables/Comparison_with_manuscript.csv` 逐項列出論文數值與本次重跑數值。
+
+## 補充空間分析（論文 4.7 節，事後加入）
+
+`run_all.py`（含 `--full`）只由已存結果產生表 11，不會重算本節。重算方式如下，須在本資料夾執行：
+
+```
+python -m src.models outer_reference               # 260 個外層模型（已在 cache/ 者略過）
+python run_spatial.py                              # 表 11；漂移與站距、重疊、Moran's I
+python check_A3_and_monitoring.py                  # 誤差偏度與每輪錯誤放行率；監測規則在 ±τ 的誤停率
+python -m src.models inner12_nominal_2018-04-11    # 2019、2020 同樣各執行一次
+python run_spatial.py --short                      # 2021 年 4 月短期情境的釋出（需先完成上列三個內層模型）
+```
+
+| `output/spatial/` 檔案 | 內容 |
+|---|---|
+| clustering_summary.csv、clustering_decisions.csv | 地址與 100、250、500 m 網格分群下的放行結果（表 11）；網格代替建案 |
+| short_horizon_clustering.csv | 短期情境在各種標準誤下的決定 |
+| drift_covariates.csv、drift_correlations.csv | 漂移與最近站距離、重疊比例、Moran's I、標籤數 |
+| drift_between_units.csv | 依站距分組的漂移相關 |
+| check_A3_by_unit_date.csv | 各單元日的偏度與偏誤為 ±τ 時的每輪錯誤放行率 |
+
+這些分析是看過主要結果後才加入，未做多重比較校正。
 
 ## 核心程式（src/）
 

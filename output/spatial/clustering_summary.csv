@@ -1,0 +1,29 @@
+price,rule,variant,unit_dates,released,miscalibrated,share_pct,NB2,lost,gained,median_se_ratio,median_clusters,median_labels,tested
+nominal,bias,"Address, Equation (3) (as in the paper)",119,54,22,40.74074074074074,-12,0,0,,,131.0,57
+nominal,bias,"Address, cluster-robust",119,54,22,40.74074074074074,-12,0,0,0.9940115768210994,115.0,131.0,57
+nominal,bias,"100 m grid, cluster-robust",119,53,22,41.509433962264154,-13,1,0,1.1568582920562571,90.0,131.0,57
+nominal,bias,"250 m grid, cluster-robust",119,52,21,40.38461538461539,-11,2,0,1.2621936345038203,71.0,131.0,57
+nominal,bias,"500 m grid, cluster-robust",119,51,21,41.1764705882353,-12,3,0,1.40270391854674,41.0,131.0,57
+nominal,bias,"100 m grid, cluster-robust + roles",119,48,19,39.583333333333336,-9,6,0,1.1419732562345586,96.0,134.5,52
+nominal,bias,"250 m grid, cluster-robust + roles",119,41,17,41.46341463414634,-10,13,0,1.2142387298376094,71.0,140.0,44
+nominal,dmva,"Address, Equation (3) (as in the paper)",119,29,15,51.724137931034484,-16,0,0,,,131.0,57
+nominal,dmva,"Address, cluster-robust",119,29,15,51.724137931034484,-16,0,0,0.9940115768210994,115.0,131.0,57
+nominal,dmva,"100 m grid, cluster-robust",119,29,15,51.724137931034484,-16,0,0,1.1568582920562571,90.0,131.0,57
+nominal,dmva,"250 m grid, cluster-robust",119,28,15,53.57142857142857,-17,1,0,1.2621936345038203,71.0,131.0,57
+nominal,dmva,"500 m grid, cluster-robust",119,29,15,51.724137931034484,-16,0,0,1.40270391854674,41.0,131.0,57
+nominal,dmva,"100 m grid, cluster-robust + roles",119,22,11,50.0,-11,12,5,1.1419732562345586,96.0,134.5,52
+nominal,dmva,"250 m grid, cluster-robust + roles",119,16,9,56.25,-11,14,1,1.2142387298376094,71.0,140.0,44
+deflated,bias,"Address, Equation (3) (as in the paper)",119,56,20,35.714285714285715,-4,0,0,,,143.0,59
+deflated,bias,"Address, cluster-robust",119,56,20,35.714285714285715,-4,0,0,0.9982948755162017,123.0,143.0,59
+deflated,bias,"100 m grid, cluster-robust",119,55,19,34.54545454545455,-2,1,0,1.1927052341180255,95.0,143.0,59
+deflated,bias,"250 m grid, cluster-robust",119,55,19,34.54545454545455,-2,1,0,1.277069295490357,70.0,143.0,59
+deflated,bias,"500 m grid, cluster-robust",119,54,18,33.333333333333336,0,2,0,1.4634477943848294,40.0,143.0,59
+deflated,bias,"100 m grid, cluster-robust + roles",119,48,15,31.25,3,8,0,1.135329198049561,100.0,144.0,51
+deflated,bias,"250 m grid, cluster-robust + roles",119,36,12,33.333333333333336,0,20,0,1.229493361081143,73.0,144.5,44
+deflated,dmva,"Address, Equation (3) (as in the paper)",119,33,9,27.272727272727273,6,0,0,,,143.0,59
+deflated,dmva,"Address, cluster-robust",119,33,9,27.272727272727273,6,0,0,0.9982948755162017,123.0,143.0,59
+deflated,dmva,"100 m grid, cluster-robust",119,32,9,28.125,5,1,0,1.1927052341180255,95.0,143.0,59
+deflated,dmva,"250 m grid, cluster-robust",119,31,9,29.032258064516128,4,2,0,1.277069295490357,70.0,143.0,59
+deflated,dmva,"500 m grid, cluster-robust",119,31,9,29.032258064516128,4,2,0,1.4634477943848294,40.0,143.0,59
+deflated,dmva,"100 m grid, cluster-robust + roles",119,24,7,29.166666666666668,3,12,3,1.135329198049561,100.0,144.0,51
+deflated,dmva,"250 m grid, cluster-robust + roles",119,18,7,38.888888888888886,-3,16,1,1.229493361081143,73.0,144.5,44

@@ -4,6 +4,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW, REF, DATA = ROOT / "data/raw", ROOT / "data/reference", ROOT / "data"
 FIG, TAB, LOG = ROOT / "output/figures", ROOT / "output/tables", ROOT / "output/logs"
 CACHE = ROOT / "cache"
+OUT_SPATIAL = ROOT / "output/spatial"
 TAU, DELTA, ALPHA, ETA, J, EPS = 0.20, 0.10, 0.05, 0.05, 3, 0.01
 Q_MAX, SLOPE_LO, SLOPE_HI, RHO_MIN = 0.25, 0.75, 1.25, 0.60
 N_PROBE, N_CHECK, CAP, MIN_EVAL = 30, 10, 2, 30
