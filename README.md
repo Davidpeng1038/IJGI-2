@@ -6,6 +6,7 @@
 |---|---|---|---|
 | IJGI：圖 1–5、表 1–11 | `python run_all.py` | `src/`、`steps/` | `output/figures/`、`output/tables/` |
 | IJGI：4.7 節補充空間分析、A3 與監測檢查 | `run_spatial.py`、`check_A3_and_monitoring.py`（見下） | 同左 | `output/spatial/` |
+| IJGI：正文數字、表 A7、補充表 S1–S6 | `run_text_values.py`、`run_spatial_calibration.py`、`run_supplement.py`（見下） | 同左 | `output/` |
 | IJGIS：表 3 的 B9 區塊、附錄表 A1–A4 | `python run_ijgis.py` | `ijgis_b9/` | `output/ijgis_tables/` |
 
 **注意**：`run_all.py` 的釋出規則實驗（表 6–10）與 IJGIS 論文表 4、表 5 是不同的實作，封存期間與設定不同，數值不可互換。IJGIS 論文基準 B1–B8 與表 4、表 5 的原始程式不在本資料夾內。
@@ -85,6 +86,15 @@ python run_spatial.py --short                      # 2021 年 4 月短期情境�
 
 這些分析是看過主要結果後才加入，未做多重比較校正。
 
+## 正文數字、附錄 D 與補充表
+
+```
+python run_text_values.py             # 只出現在正文的數字 → output/text_values.csv（需 outer_reference 模型）
+python run_spatial_calibration.py     # 附錄 D，表 A7（需 outer_reference_nominal_2023-04-11）
+python check_miaoli.py                # 苗栗站座標的敏感度（另行擬合 130 個模型，約 4 分鐘）
+python run_supplement.py              # 補充資料表 S1–S6 → output/Supplementary_Materials.docx
+```
+
 ## 核心程式（src/）
 
 `config.py` 全部門檻；`data.py` 資料修復；`models.py` LightGBM 外層與內層模型；`roles.py` 標籤角色；`stage_a.py`；`audit.py` Stage B 與獨立檢查器；`synthetic.py` 合成測試；`experiments.py` 真實資料實驗。
@@ -110,19 +120,14 @@ python run_spatial.py --short                      # 2021 年 4 月短期情境�
 | 區域指數（表 8） | 北、中、南、東四區；四季滾動特徵價格迴歸並鏈結；落後兩季；任一季少於 30 筆時改用全國指數的漲幅 |
 | 漂移界限（表 8） | 三個 12 個月期間合併後，取公式 (7) 的次序統計量 |
 
-## 本次重跑與論文的差異
+## 與較早版本（R6）的差異
 
-程式依論文文字獨立重寫，不是論文的 Archive S1，因此臨界附近的個別決定會不同。
+論文自 v3.0 起以**本程式為 reference run**，正文、表 3–11、表 A7 與圖 1–5 的數值都出自這裡。先前草稿使用的程式（論文附錄 C 的 R6）已無法取得，數值不能重現。`output/tables/Comparison_with_R6.csv` 逐項並列兩者，也就是論文補充表 S5。
 
-**重現的結論**：預設設定 260 次稽核全部 Observe（O1）；第 90 百分位漂移值 0.15–0.39；超出率 32.5%（名目）與 19.7%（平減），遠高於 10%；校正明顯改善平減價格（−30.5 個百分點）；DMVA 對單輪探針的差異區間包含零。
-
-**與論文文字不同，引用前請核對**
-
-* 4.3 節：名目價格的預測界限在 49 個單元日中超出 5 次（10.2%），論文為 1 次（2.0%）。
-* 表 8：主要設定的超出率為 6/113（5.3%），論文為 2/111（1.8%）；活躍市場的釋出為 2/0/0 件（區域／全國／無指數），論文為 1/2/2 件。
-* 表 10：前 12 個月隨機抽探針的變體，差異為 +14.1（+1.1 至 +28.4），區間不含零；論文稱所有變體都含零。
-* 表 7：平減價格加入 Q、S 門檻後，失準比例由 35.7% 降到 27.3%；論文稱門檻沒有降低比例。
-* 表 9：O2 較多（70 對 57），因本程式估得的 ρ_c 較高（0.74–0.89 對 0.61–0.84），所需標籤較多。
+* 一致：預設設定 260 次稽核全部 Observe（O1）；第 90 百分位漂移值的超出率遠高於 10%；DMVA 對單輪探針的差異區間包含零。
+* 不一致：名目價格的預測界限超出 5/49（R6 為 1/49）；表 8 主要設定的超出率 6/113（R6 為 2/111）；活躍市場釋出 2/0/0 件（R6 為 1/2/2）；Q、S 門檻在平減價格下降低失準比例（R6 沒有）。
+* 本程式估得的 ρ_c 較高（0.74–0.89，R6 為 0.61–0.84），所需標籤較多。其餘差異的成因無法釐清。
+* 苗栗站沿用原始座標；TSAS 的程式改用高鐵站（相距 4.6 公里）。`python check_miaoli.py` 顯示名目價格 130 個決定中有 7 個因此改變，與探針的比較結論不變。
 
 ## 資料來源
 

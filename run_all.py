@@ -22,5 +22,5 @@ def main():
         step("Source models", "s01_fit_models"); step("Audits", "s02_audits")
         from steps import sec_4_1_table5 as s; print("\n=== Synthetic tests (used by Tables 3 and 5)"); s.main()
     for t, n in SECTIONS: step(t, n, **({"quick": True} if n == "sec_4_1_table5" else {}))
-    step("Comparison with the values printed in the manuscript", "zz_compare"); print("\nDone. See output/figures and output/tables.")
+    step("Comparison with the earlier run R6", "zz_compare"); print("\nDone. See output/figures and output/tables.")
 if __name__ == "__main__": main()

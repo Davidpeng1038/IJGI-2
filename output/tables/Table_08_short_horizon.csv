@@ -1,7 +1,7 @@
 ﻿Setting,Audits,Bound d: range (median),d < τ,Exceeded,Released,Miscal.
-"All units, regional index (primary, fixed in advance)",130,0.15–0.60 (0.21),38,6/113 (5.3%),0,–
-"All units, national index (fixed in advance)",130,0.15–0.62 (0.21),42,3/113 (2.7%),0,–
-"All units, no index updating (fixed in advance)",130,0.14–0.61 (0.22),29,7/113 (6.2%),0,–
+"All units, regional index (primary)",130,0.15–0.60 (0.21),38,6/113 (5.3%),0,–
+"All units, national index",130,0.15–0.62 (0.21),42,3/113 (2.7%),0,–
+"All units, no index updating",130,0.14–0.61 (0.22),29,7/113 (6.2%),0,–
 "Active markets, regional index (post hoc)",76,0.14–0.60 (0.20),32,3/76 (3.9%),2,0/2
 "Active markets, national index (post hoc)",76,0.15–0.62 (0.20),30,1/76 (1.3%),0,–
 "Active markets, no index updating (post hoc)",76,0.15–0.61 (0.21),21,2/76 (2.6%),0,–

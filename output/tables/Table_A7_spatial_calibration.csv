@@ -1,0 +1,6 @@
+﻿Label design,Labels,Units,Level,Inverse-distance weighting,Gaussian process
+"Last labels before the cut-off, evaluated after it",30,26,29.3%,34.5%,31.9%
+"Random labels after the cut-off, no time gap",10,26,34.0%,36.2%,35.4%
+"Random labels after the cut-off, no time gap",30,26,36.4%,42.8%,40.2%
+"Random labels after the cut-off, no time gap",100,24,34.9%,46.6%,43.8%
+Last labels before the cut-off; source model sees later sales of other units,30,26,41.1%,43.0%,42.9%

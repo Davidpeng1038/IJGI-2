@@ -1,0 +1,58 @@
+﻿section,quantity,value
+3.3,"largest understatement of SE by Equation (3), % of the correct value",5.27
+3.7,hubs with corrected coordinates,"Pingtung, Tainan, Yilan, Taitung, Hualien, Keelung"
+3.7,sales in the 18 shared areas,190164
+3.7,sales in the 8 added units,108929
+3.7,"sales per unit, range",298 to 46343
+3.8,"share of sales not assigned to the nearest hub, %",5.03
+3.8,"share assigned to the second-nearest hub, %",4.88
+3.7,sales and units without the coordinate corrections,"285441 sales, 21 units"
+4.1,"real-data audits checked, violations","[3640, 0]"
+4.2,"d90 range (all, nominal, deflated)","[(np.float64(0.15), np.float64(0.388)), (np.float64(0.15), np.float64(0.388)), (np.float64(0.174), np.float64(0.329))]"
+4.2,source units in Stage A by cut-off,"{'2019-04-11': {'min': 11, 'max': 12}, '2020-04-11': {'min': 12, 'max': 13}, '2021-04-11': {'min': 18, 'max': 19}, '2022-04-11': {'min': 24, 'max': 25}, '2023-04-11': {'min': 23, 'max': 24}}"
+4.2,d_pred undefined (of 260); smallest and largest value,"(142, np.float64(0.227), np.float64(0.506))"
+4.2,audits with d90 < 0.20,21
+4.3,nominal: d90 exceeded,38/117 = 32.5% (24.1 to 41.8)
+4.3,nominal: d90 exceeded by cut-off,"{'2019-04-11': 12, '2020-04-11': 13, '2021-04-11': 10, '2022-04-11': 2, '2023-04-11': 1}"
+4.3,nominal: d_pred exceeded,5/49 = 10.2% (3.4 to 22.2)
+4.3,nominal: smallest d_pred at these unit-dates,0.295
+4.3,deflated: d90 exceeded,23/117 = 19.7% (12.9 to 28.0)
+4.3,deflated: d90 exceeded by cut-off,"{'2019-04-11': 6, '2020-04-11': 9, '2021-04-11': 5, '2022-04-11': 2, '2023-04-11': 1}"
+4.3,deflated: d_pred exceeded,2/49 = 4.1% (0.5 to 14.0)
+4.3,deflated: smallest d_pred at these unit-dates,0.271
+4.4,nominal: NB(2) of DMVA minus probe,11 (-25 to 46)
+4.4,"nominal: labels, DMVA / probe",4.55
+4.4,"nominal: miscalibrated share, DMVA minus bias gate only (pp)","[11.0, 0.9, 23.1]"
+4.4,deflated: NB(2) of DMVA minus probe,-6 (-31 to 19)
+4.4,"deflated: labels, DMVA / probe",4.33
+4.4,"deflated: miscalibrated share, DMVA minus bias gate only (pp)","[-8.4, -17.5, -2.1]"
+4.5,primary: bound exceeded,6/113 = 5.3% (2.0 to 11.2)
+4.5,"95th percentile of drift, fewer than 100 eligible labels (n = 37)",0.227
+4.5,"95th percentile of drift, at least 100 eligible labels (n = 76)",0.188
+4.5,settings with releases (of 18) and largest number,"(5, 3)"
+4.5,releases,"[['regional', 200, 0.2, '2020-04-11', 'Taoyuan', 458.0, 0.196, -0.065], ['regional', 200, 0.2, '2020-04-11', 'Zuoying', 209.0, 0.168, -0.038], ['regional', 100, 0.2, '2021-04-11', 'Songzhu', 554.0, 0.183, -0.152], ['regional', 200, 0.2, '2021-04-11', 'Songzhu', 272.0, 0.181, -0.152], ['regional', 50, 0.2, '2021-04-11', 'Kaohsiung', 532.0, 0.178, -0.067], ['regional', 100, 0.2, '2021-04-11', 'Kaohsiung', 472.0, 0.183, -0.067], ['national', 200, 0.2, '2021-04-11', 'Songzhu', 276.0, 0.18, -0.184], ['none', 200, 0.2, '2021-04-11', 'Songzhu', 383.0, 0.188, -0.22]]"
+4.5,"active markets, regional: bound exceeded",3/76 = 3.9% (0.8 to 11.1)
+4.5,"active markets, national: bound exceeded",1/76 = 1.3% (0.0 to 7.1)
+4.5,"active markets, none: bound exceeded",2/76 = 2.6% (0.3 to 9.2)
+4.6,"nominal: miscalibrated share, O3/O4 minus released (pp)",-14.9 (-44.4 to 9.1)
+4.6,"deflated: miscalibrated share, O3/O4 minus released (pp)",-8.9 (-32.8 to 21.2)
+4.6,"April 2023, nominal: codes","{'O2': 13, 'Release': 8, 'O3': 3, 'O4': 2}"
+4.6,"April 2023, nominal: Release","['Songzhu', 'Fu Jen University', 'Hsinchu', 'Wenxin Forest Park', 'Zuoying', 'Kaohsiung', 'Taichung', 'Pingtung']"
+4.6,"April 2023, nominal: O2","['Tainan', 'Taipei', 'Central Park', 'Songshan', 'Yilan', 'Gangshan', 'Taitung', 'Chiayi', 'Hualien', 'Yunlin', 'Changhua', 'Miaoli', 'Keelung']"
+4.6,"April 2023, nominal: O3","['Banqiao', 'Yingge', 'Nangang']"
+4.6,"April 2023, nominal: O4","['Taoyuan', 'Daan Forest Park']"
+4.6,"April 2023: released, miscalibrated","(8, 0)"
+4.6,one-sided 95% upper limit with no miscalibrated release,31.2
+4.6,"released, miscalibrated by cut-off","{'2019-04-11': (7, 6), '2020-04-11': (4, 4), '2021-04-11': (6, 4), '2022-04-11': (4, 1), '2023-04-11': (8, 0)}"
+4.7,"Reference run: mean absolute bias, uncalibrated / calibrated, %","(np.float64(26.3), np.float64(19.2))"
+4.7,"No source sales within 10 km of the hub: mean absolute bias, uncalibrated / calibrated, %","(np.float64(36.6), np.float64(19.6))"
+4.7,"No business density: mean absolute bias, uncalibrated / calibrated, %","(np.float64(28.2), np.float64(18.3))"
+4.7,"No city, district or hub identifiers: mean absolute bias, uncalibrated / calibrated, %","(np.float64(45.0), np.float64(18.5))"
+4.7,"Probe ends 60 days before the cut-off: mean absolute bias, uncalibrated / calibrated, %","(np.float64(26.3), np.float64(20.1))"
+4.7,pairs of overlapping units,27
+4.7,cluster sizes,"[8, 5, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]"
+4.7,"mean share over random draws, DMVA / probe","(20, np.float64(56.8), np.float64(46.5))"
+4.7,bootstrap of clusters,"[['nominal', 'cal', 'uncal', 'clusters', -9.4, -24.8, 17.7], ['nominal', 'dmva', 'probe', 'clusters', 9.8, -5.2, 18.4], ['deflated', 'cal', 'uncal', 'clusters', -30.5, -45.5, -11.1], ['deflated', 'dmva', 'probe', 'clusters', -2.4, -10.3, 12.5]]"
+4.4,bootstrap of units,"[['nominal', 'cal', 'uncal', 'units', -9.4, -26.6, 9.0], ['nominal', 'dmva', 'probe', 'units', 9.8, -6.1, 24.6], ['nominal', 'smallest_check10', 'same number as dmva', 'count of miscalibrated', 14.0, 29.0, nan], ['deflated', 'cal', 'uncal', 'units', -30.5, -45.5, -15.0], ['deflated', 'dmva', 'probe', 'units', -2.4, -13.0, 6.9], ['deflated', 'smallest_check10', 'same number as dmva', 'count of miscalibrated', 15.0, 33.0, nan]]"
+4.7,"Moran's I of errors in the sealed period, 116 unit-dates: median, range","(np.float64(0.23), np.float64(-0.02), np.float64(0.83))"
+4.7,"level component of the mean squared error, 119 unit-dates: median, %",38.5
