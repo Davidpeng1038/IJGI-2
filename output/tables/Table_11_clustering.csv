@@ -1,8 +1,0 @@
-﻿Clustering of the standard error,Standard error ratio,Nominal: released,Lost/gained,Deflated: released,Lost/gained ,Bias gate only: released
-"Address, Equation (3)",1,29 (15),–,33 (9),–,54 (22)/56 (20)
-"Address, cluster-robust",0.99/1.00,29 (15),0/0,33 (9),0/0,54 (22)/56 (20)
-"100 m grid, cluster-robust",1.16/1.19,29 (15),0/0,32 (9),1/0,53 (22)/55 (19)
-"250 m grid, cluster-robust",1.26/1.28,28 (15),1/0,31 (9),2/0,52 (21)/55 (19)
-"500 m grid, cluster-robust",1.40/1.46,29 (15),0/0,31 (9),2/0,51 (21)/54 (18)
-"100 m grid, and no cell in two roles",1.14/1.14,22 (11),12/5,24 (7),12/3,48 (19)/48 (15)
-"250 m grid, and no cell in two roles",1.21/1.23,16 (9),14/1,18 (7),16/1,41 (17)/36 (12)
