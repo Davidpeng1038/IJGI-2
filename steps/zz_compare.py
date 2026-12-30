@@ -19,7 +19,7 @@ def main():
         a = "Active" if x.active else "All units"; V[f"{a}, {x['index']}: released"] = x.released
         if not x.active: V[f"{a}, {x['index']}: d below tau"] = x.d_below_tau; V[f"{a}, {x['index']}: exceeded (of 111)"] = f"{x.exceeded} (of {x.evaluable})"
     for p, x in r("table9").groupby("price"): V[f"{p.title()}: Release / O2 / O3-O4 unit-dates"] = " / ".join(map(str, x.unit_dates))
-    for _, x in r("table10").iterrows(): V[f"Difference: {x.variant}"] = x.difference
+    for _, x in r("table_s18").iterrows(): V[f"Difference: {x.variant}"] = x.difference
     m = pd.read_csv(REF/"R6_values.csv", dtype=str); f = lambda v: v if isinstance(v, str) else str(int(v)) if float(v).is_integer() else f"{v:.3f}" if abs(v) < 1 else f"{v:.1f}"
     m["reference_run"] = [f(V[q]) for q in m.quantity]; m.to_csv(TAB/"Comparison_with_R6.csv", index=False, encoding="utf-8-sig"); print(m.to_string(index=False))
 if __name__ == "__main__": main()

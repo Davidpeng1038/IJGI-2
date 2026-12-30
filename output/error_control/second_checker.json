@@ -1,0 +1,56 @@
+{
+ "random_inputs": {
+  "inputs": 20000,
+  "violations": 0,
+  "release": 11371,
+  "interference_tests": 5868,
+  "interference_failures": 0,
+  "smallest_margin": 9.484494910005914e-07,
+  "broken_precondition_inputs": 2000,
+  "sealed_price_read": 2000,
+  "warnings": 0,
+  "first_violations": []
+ },
+ "simulations": {
+  "repetitions": 100000,
+  "agreement_with_equation_2": 100000,
+  "rate_all_rounds": 0.04839,
+  "rate_with_stopping_rule": 0.04008,
+  "exact_rate_1_3_5_rounds": [
+   0.05,
+   0.0492,
+   0.049
+  ],
+  "single_round_repetitions": 10000000,
+  "single_round_rate": 0.0500417,
+  "single_round_interval": [
+   0.0499,
+   0.0502
+  ],
+  "power": {
+   "d=0.00": {
+    "labels_equation_5": 86,
+    "exact_pass_rate": 0.9459,
+    "labels_for_0_95": 88
+   },
+   "d=0.02": {
+    "labels_equation_5": 134,
+    "exact_pass_rate": 0.9473,
+    "labels_for_0_95": 136
+   },
+   "d=0.05": {
+    "labels_equation_5": 342,
+    "exact_pass_rate": 0.9488,
+    "labels_for_0_95": 345
+   }
+  }
+ },
+ "real_data": {
+  "audits": 3640,
+  "violations": 0,
+  "decisions_differing_from_published": 0,
+  "interference_tests": 818,
+  "interference_failures": 0,
+  "first_violations": []
+ }
+}

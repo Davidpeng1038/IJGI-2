@@ -1,4 +1,4 @@
-"""Appendix D, Table A7: level, inverse-distance and Gaussian-process correction of the relative error (cut-off 11 April 2023, nominal prices).
+"""Section S4, Table S7: level, inverse-distance and Gaussian-process correction of the relative error (cut-off 11 April 2023, nominal prices).
 
   python -m src.models outer_reference_nominal_2023-04-11
   python run_spatial_calibration.py
@@ -41,5 +41,5 @@ def main():
     m = G.groupby(["design", "labels", "method"])[["before", "after"]].mean(); m["n"] = G.groupby(["design", "labels", "method"]).hub.nunique(); m["reduction"] = 100*(1 - m.after/m.before); print(m.round(3).to_string()); out = []
     for d, k, n in (("before", 30, "Last labels before the cut-off, evaluated after it"), ("random", 10, "Random labels after the cut-off, no time gap"), ("random", 30, "Random labels after the cut-off, no time gap"), ("random", 100, "Random labels after the cut-off, no time gap"), ("leak", 30, "Last labels before the cut-off; source model sees later sales of other units")):
         out.append([n, k, int(m.loc[(d, k, "level"), "n"]), *[f"{m.loc[(d, k, q), 'reduction']:.1f}%" for q in ("level", "idw", "gp")]])
-    save_table(pd.DataFrame(out, columns=["Label design", "Labels", "Units", "Level", "Inverse-distance weighting", "Gaussian process"]), "Table_A7_spatial_calibration", "Table A7. Reduction in the mean absolute relative error after calibration in withheld units, relative to the uncalibrated model (cut-off 11 April 2023, nominal prices). Random labels: means of 20 draws.", widths=[4, .8, .8, 1, 1.6, 1.3])
+    save_table(pd.DataFrame(out, columns=["Label design", "Labels", "Units", "Level", "Inverse-distance weighting", "Gaussian process"]), "Table_S7_spatial_calibration", "Table S7. Reduction in the mean absolute relative error after calibration in withheld units, relative to the uncalibrated model (cut-off 11 April 2023, nominal prices). Random labels: means of 20 draws.", widths=[4, .8, .8, 1, 1.6, 1.3])
 if __name__ == "__main__": main()

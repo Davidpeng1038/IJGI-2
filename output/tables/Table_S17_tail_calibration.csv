@@ -1,0 +1,6 @@
+﻿Upper confidence bound,"Bias +0.20: one round, 100 labels","One round, 300 labels","Three rounds, 100 labels","Three rounds, 300 labels","Bias +0.10: passed, 100 labels","Passed, 300 labels","DMVA releases, nominal","DMVA releases, deflated"
+t quantile (as specified),5.2%,3.9%,14.7%,11.2%,71.5%,93.7%,29 (15),33 (9)
+Bootstrap-t,3.9%,2.8%,11.2%,8.2%,60.2%,86.8%,29 (15),33 (9)
+Hall’s transformation,3.8%,2.7%,10.9%,7.9%,57.2%,83.9%,29 (15),32 (9)
+Chebyshev factor,<0.1%,<0.1%,<0.1%,<0.1%,2.1%,16.2%,23 (14),24 (9)
+Nominal rate,1.7%,1.7%,5.0%,5.0%,–,–,–,–

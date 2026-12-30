@@ -58,9 +58,9 @@ Table 8,"Active, national: released",2
 Table 8,"Active, none: released",2
 Table 9,"Nominal: Release / O2 / O3-O4 unit-dates",30 / 57 / 30
 Table 9,"Deflated: Release / O2 / O3-O4 unit-dates",32 / 59 / 26
-Table 10,Difference: Reference run,-0.1
-Table 10,Difference: No source sales within 10 km of the hub,6.2
-Table 10,Difference: No business density,7.1
-Table 10,"Difference: No city, district or hub identifiers",-1.4
-Table 10,Difference: Probe ends 60 days before the cut-off,2.1
-Table 10,Difference: Probe at random from the preceding 12 months (one draw),-3.1
+Table S18,Difference: Reference run,-0.1
+Table S18,Difference: No source sales within 10 km of the hub,6.2
+Table S18,Difference: No business density,7.1
+Table S18,"Difference: No city, district or hub identifiers",-1.4
+Table S18,Difference: Probe ends 60 days before the cut-off,2.1
+Table S18,Difference: Probe at random from the preceding 12 months (one draw),-3.1

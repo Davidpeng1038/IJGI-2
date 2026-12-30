@@ -1,0 +1,14 @@
+nominal: stand-alone 18/37, overlapping 20/80, difference 23.6 pp, 95% bootstrap [ 4.6 44.1], permutation p = 0.0255
+  correct/miscalibrated releases (Table 7): {'uncalibrated': (57, 62), 'calibrated': (67, 50), 'probe': (61, 44), 'one_round': (32, 21), 'bias_only': (32, 22), 'dmva': (14, 15), 'observe': (0, 0)}
+  best rule for loss ratio 0.000 to 1.000: calibrated
+  best rule for loss ratio 1.001 to 1.260: probe
+  best rule for loss ratio 1.261 to 1.523: one_round
+  best rule for loss ratio 1.524 to 5.000: observe
+  labels per correct release: DMVA 1674, probe 77
+deflated: stand-alone 13/37, overlapping 10/80, difference 22.6 pp, 95% bootstrap [ 4.5 44.3], permutation p = 0.0071
+  correct/miscalibrated releases (Table 7): {'uncalibrated': (44, 75), 'calibrated': (79, 38), 'probe': (76, 32), 'one_round': (36, 19), 'bias_only': (36, 20), 'dmva': (24, 9), 'observe': (0, 0)}
+  best rule for loss ratio 0.000 to 0.500: calibrated
+  best rule for loss ratio 0.501 to 2.260: probe
+  best rule for loss ratio 2.261 to 2.666: dmva
+  best rule for loss ratio 2.667 to 5.000: observe
+  labels per correct release: DMVA 963, probe 62

@@ -1,0 +1,22 @@
+﻿Bound,Unit-dates,Exceeded,Rate (95% interval),Excess beyond 1.645 standard errors
+"90th percentile, nominal prices",April 2019,12/25,48.0% (27.8–68.7%),3
+"90th percentile, nominal prices",April 2020,13/24,54.2% (32.8–74.4%),8
+"90th percentile, nominal prices",April 2021,10/24,41.7% (22.1–63.4%),5
+"90th percentile, nominal prices",April 2022,2/24,8.3% (1.0–27.0%),0
+"90th percentile, nominal prices",April 2023,1/20,5.0% (0.1–24.9%),0
+"90th percentile, nominal prices",All cut-off dates,38/117,32.5% (24.1–41.8%),16
+"90th percentile, deflated prices",April 2019,6/25,24.0% (9.4–45.1%),1
+"90th percentile, deflated prices",April 2020,9/24,37.5% (18.8–59.4%),5
+"90th percentile, deflated prices",April 2021,5/24,20.8% (7.1–42.2%),0
+"90th percentile, deflated prices",April 2022,2/24,8.3% (1.0–27.0%),0
+"90th percentile, deflated prices",April 2023,1/20,5.0% (0.1–24.9%),0
+"90th percentile, deflated prices",All cut-off dates,23/117,19.7% (12.9–28.0%),6
+"Six months of use, regional index (primary)",All,6/113,5.3% (2.0–11.2%),–
+"Six months of use, regional index (primary)",d < τ,3/33,9.1% (1.9–24.3%),–
+"Six months of use, regional index (primary)",d ≥ τ,3/80,3.8% (0.8–10.6%),–
+"Six months of use, national index",All,3/113,2.7% (0.6–7.6%),–
+"Six months of use, national index",d < τ,3/36,8.3% (1.8–22.5%),–
+"Six months of use, national index",d ≥ τ,0/77,0.0% (0.0–4.7%),–
+"Six months of use, no index updating",All,7/113,6.2% (2.5–12.3%),–
+"Six months of use, no index updating",d < τ,2/27,7.4% (0.9–24.3%),–
+"Six months of use, no index updating",d ≥ τ,5/86,5.8% (1.9–13.0%),–

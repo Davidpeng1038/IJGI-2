@@ -1,0 +1,27 @@
+﻿Unit,Rail services,Sales,Mean unit price (NT$/m2),Overlap,Cluster
+Taipei,"TRA, HSR, metro",4330,281397,100.0%,A
+Nangang,"TRA, HSR, metro",5450,216146,100.0%,A
+Banqiao,"TRA, HSR, metro",27964,140638,100.0%,A
+Taichung,"TRA, HSR, metro",12138,74245,100.0%,C
+Zuoying,"TRA, HSR, metro",20120,74743,100.0%,B
+Hsinchu,"TRA, HSR",29802,100095,0.0%,–
+Miaoli,"TRA, HSR",623,62334,0.0%,–
+Tainan,"TRA, HSR",4725,83148,0.0%,–
+Songshan,"TRA, metro",2505,290389,100.0%,A
+Songzhu,"TRA, metro",46343,85548,99.9%,C
+Kaohsiung,"TRA, metro",16485,77076,100.0%,B
+Gangshan,TRA; metro from June 2024,2416,59447,4.0%,B
+Keelung,TRA,298,83591,0.0%,–
+Yilan,TRA,2484,72595,0.0%,–
+Hualien,TRA,1106,70651,0.0%,–
+Taitung,TRA,1447,55723,0.0%,–
+Pingtung,TRA,4772,52549,0.1%,B
+Yingge,TRA (metro from 30 June 2026),7156,78536,0.0%,A
+Taoyuan HSR,"HSR, metro",38597,88208,6.9%,A
+Changhua HSR,HSR,860,45707,0.0%,–
+Yunlin HSR,HSR,901,53236,0.0%,–
+Chiayi HSR,HSR,1303,63850,0.0%,–
+Fu Jen University,Metro,31108,129110,100.0%,A
+Daan Forest Park,Metro,5450,330310,100.0%,A
+Wenxin Forest Park,Metro,27417,90824,100.0%,C
+Central Park,Metro,3293,80655,100.0%,B

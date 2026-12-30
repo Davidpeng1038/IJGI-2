@@ -10,7 +10,7 @@ from src.config import DATA, CACHE
 SECTIONS = [("2.3  Release Decisions and Risk Control: Table 1", "sec_2_3_table1"), ("3.2  Algorithm: Figure 1, Table 2", "sec_3_2_figure1_table2"), ("3.7  Data: Figure 2", "sec_3_7_figure2"),
             ("3.8  Control of Data Leakage: Table 3", "sec_3_8_table3"), ("3.9  Reference Run and Settings: Table 4", "sec_3_9_table4"), ("4.1  Synthetic Tests: Table 5", "sec_4_1_table5"),
             ("4.2  H1: Figure 3, Table 6, Figure 4", "sec_4_2_figure3_table6_figure4"), ("4.4  Which Components Changed the Result: Table 7, Figure 5", "sec_4_4_table7_figure5"),
-            ("4.5  A Deployment Setting in Which Release Is Possible: Table 8", "sec_4_5_table8"), ("4.6  What Observe Reveals: Table 9", "sec_4_6_table9"), ("4.7  Geographic Independence and Robustness: Table 10", "sec_4_7_table10"), ("4.7  Address against development clustering: Table 11", "sec_4_7_table11")]
+            ("4.5  A Deployment Setting in Which Release Is Possible: Table 8", "sec_4_5_table8"), ("4.6  What Observe Reveals: Table 9", "sec_4_6_table9"), ("S6.3 Geographic Independence and Robustness: Table S18", "sec_s6_table_s18"), ("S6.3 Address against development clustering: Table S19", "sec_s6_table_s19")]
 def step(title, name, **kw):
     t = time.time(); print(f"\n=== {title}", flush=True); importlib.import_module(f"steps.{name}").main(**kw); print(f"    ({time.time()-t:.0f} s)", flush=True)
 def main():

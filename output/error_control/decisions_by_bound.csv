@@ -1,0 +1,1041 @@
+price,cutoff,hub,bound,release,code,bias,n_sealed
+nominal,2019-04-11,Songzhu,t,True,,-0.2900818932195939,7039
+nominal,2019-04-11,Songzhu,bootstrap_t,True,,-0.2900818932195939,7039
+nominal,2019-04-11,Songzhu,hall,True,,-0.2900818932195939,7039
+nominal,2019-04-11,Songzhu,chebyshev,True,,-0.2900818932195939,7039
+nominal,2019-04-11,Taoyuan,t,True,,-0.24399482443146434,5913
+nominal,2019-04-11,Taoyuan,bootstrap_t,True,,-0.24399482443146434,5913
+nominal,2019-04-11,Taoyuan,hall,True,,-0.24399482443146434,5913
+nominal,2019-04-11,Taoyuan,chebyshev,True,,-0.24399482443146434,5913
+nominal,2019-04-11,Fu Jen University,t,True,,-0.2686192321204687,2454
+nominal,2019-04-11,Fu Jen University,bootstrap_t,True,,-0.2686192321204687,2454
+nominal,2019-04-11,Fu Jen University,hall,True,,-0.2686192321204687,2454
+nominal,2019-04-11,Fu Jen University,chebyshev,True,,-0.2686192321204687,2454
+nominal,2019-04-11,Hsinchu,t,True,,-0.31094216819829623,4700
+nominal,2019-04-11,Hsinchu,bootstrap_t,True,,-0.31094216819829623,4700
+nominal,2019-04-11,Hsinchu,hall,True,,-0.31094216819829623,4700
+nominal,2019-04-11,Hsinchu,chebyshev,True,,-0.31094216819829623,4700
+nominal,2019-04-11,Banqiao,t,False,O3,,2335
+nominal,2019-04-11,Banqiao,bootstrap_t,False,O3,,2335
+nominal,2019-04-11,Banqiao,hall,False,O3,,2335
+nominal,2019-04-11,Banqiao,chebyshev,False,O3,,2335
+nominal,2019-04-11,Wenxin Forest Park,t,True,,-0.23540022410764042,1382
+nominal,2019-04-11,Wenxin Forest Park,bootstrap_t,True,,-0.23540022410764042,1382
+nominal,2019-04-11,Wenxin Forest Park,hall,True,,-0.23540022410764042,1382
+nominal,2019-04-11,Wenxin Forest Park,chebyshev,True,,-0.23540022410764042,1382
+nominal,2019-04-11,Zuoying,t,True,,-0.30481642780765406,1805
+nominal,2019-04-11,Zuoying,bootstrap_t,True,,-0.30481642780765406,1805
+nominal,2019-04-11,Zuoying,hall,True,,-0.30481642780765406,1805
+nominal,2019-04-11,Zuoying,chebyshev,True,,-0.30481642780765406,1805
+nominal,2019-04-11,Kaohsiung,t,True,,-0.15272301849095749,1605
+nominal,2019-04-11,Kaohsiung,bootstrap_t,True,,-0.15272301849095749,1605
+nominal,2019-04-11,Kaohsiung,hall,True,,-0.15272301849095749,1605
+nominal,2019-04-11,Kaohsiung,chebyshev,True,,-0.15272301849095749,1605
+nominal,2019-04-11,Taichung,t,False,O2,,1056
+nominal,2019-04-11,Taichung,bootstrap_t,False,O2,,1056
+nominal,2019-04-11,Taichung,hall,False,O2,,1056
+nominal,2019-04-11,Taichung,chebyshev,False,O2,,1056
+nominal,2019-04-11,Yingge,t,False,O2,,1396
+nominal,2019-04-11,Yingge,bootstrap_t,False,O2,,1396
+nominal,2019-04-11,Yingge,hall,False,O2,,1396
+nominal,2019-04-11,Yingge,chebyshev,False,O2,,1396
+nominal,2019-04-11,Nangang,t,False,O2,,843
+nominal,2019-04-11,Nangang,bootstrap_t,False,O2,,843
+nominal,2019-04-11,Nangang,hall,False,O2,,843
+nominal,2019-04-11,Nangang,chebyshev,False,O2,,843
+nominal,2019-04-11,Daan Forest Park,t,False,O2,,623
+nominal,2019-04-11,Daan Forest Park,bootstrap_t,False,O2,,623
+nominal,2019-04-11,Daan Forest Park,hall,False,O2,,623
+nominal,2019-04-11,Daan Forest Park,chebyshev,False,O2,,623
+nominal,2019-04-11,Pingtung,t,False,O2,,809
+nominal,2019-04-11,Pingtung,bootstrap_t,False,O2,,809
+nominal,2019-04-11,Pingtung,hall,False,O2,,809
+nominal,2019-04-11,Pingtung,chebyshev,False,O2,,809
+nominal,2019-04-11,Tainan,t,False,O2,,1393
+nominal,2019-04-11,Tainan,bootstrap_t,False,O2,,1393
+nominal,2019-04-11,Tainan,hall,False,O2,,1393
+nominal,2019-04-11,Tainan,chebyshev,False,O2,,1393
+nominal,2019-04-11,Taipei,t,False,O2,,385
+nominal,2019-04-11,Taipei,bootstrap_t,False,O2,,385
+nominal,2019-04-11,Taipei,hall,False,O2,,385
+nominal,2019-04-11,Taipei,chebyshev,False,O2,,385
+nominal,2019-04-11,Central Park,t,False,O2,,386
+nominal,2019-04-11,Central Park,bootstrap_t,False,O2,,386
+nominal,2019-04-11,Central Park,hall,False,O2,,386
+nominal,2019-04-11,Central Park,chebyshev,False,O2,,386
+nominal,2019-04-11,Songshan,t,False,O2,,325
+nominal,2019-04-11,Songshan,bootstrap_t,False,O2,,325
+nominal,2019-04-11,Songshan,hall,False,O2,,325
+nominal,2019-04-11,Songshan,chebyshev,False,O2,,325
+nominal,2019-04-11,Yilan,t,False,O2,,354
+nominal,2019-04-11,Yilan,bootstrap_t,False,O2,,354
+nominal,2019-04-11,Yilan,hall,False,O2,,354
+nominal,2019-04-11,Yilan,chebyshev,False,O2,,354
+nominal,2019-04-11,Gangshan,t,False,O2,,341
+nominal,2019-04-11,Gangshan,bootstrap_t,False,O2,,341
+nominal,2019-04-11,Gangshan,hall,False,O2,,341
+nominal,2019-04-11,Gangshan,chebyshev,False,O2,,341
+nominal,2019-04-11,Taitung,t,False,O2,,251
+nominal,2019-04-11,Taitung,bootstrap_t,False,O2,,251
+nominal,2019-04-11,Taitung,hall,False,O2,,251
+nominal,2019-04-11,Taitung,chebyshev,False,O2,,251
+nominal,2019-04-11,Chiayi,t,False,O2,,564
+nominal,2019-04-11,Chiayi,bootstrap_t,False,O2,,564
+nominal,2019-04-11,Chiayi,hall,False,O2,,564
+nominal,2019-04-11,Chiayi,chebyshev,False,O2,,564
+nominal,2019-04-11,Hualien,t,False,O2,,225
+nominal,2019-04-11,Hualien,bootstrap_t,False,O2,,225
+nominal,2019-04-11,Hualien,hall,False,O2,,225
+nominal,2019-04-11,Hualien,chebyshev,False,O2,,225
+nominal,2019-04-11,Yunlin,t,False,O2,,148
+nominal,2019-04-11,Yunlin,bootstrap_t,False,O2,,148
+nominal,2019-04-11,Yunlin,hall,False,O2,,148
+nominal,2019-04-11,Yunlin,chebyshev,False,O2,,148
+nominal,2019-04-11,Changhua,t,False,O2,,275
+nominal,2019-04-11,Changhua,bootstrap_t,False,O2,,275
+nominal,2019-04-11,Changhua,hall,False,O2,,275
+nominal,2019-04-11,Changhua,chebyshev,False,O2,,275
+nominal,2019-04-11,Miaoli,t,False,O2,,72
+nominal,2019-04-11,Miaoli,bootstrap_t,False,O2,,72
+nominal,2019-04-11,Miaoli,hall,False,O2,,72
+nominal,2019-04-11,Miaoli,chebyshev,False,O2,,72
+nominal,2019-04-11,Keelung,t,False,O2,,57
+nominal,2019-04-11,Keelung,bootstrap_t,False,O2,,57
+nominal,2019-04-11,Keelung,hall,False,O2,,57
+nominal,2019-04-11,Keelung,chebyshev,False,O2,,57
+nominal,2020-04-11,Songzhu,t,False,O3,,2641
+nominal,2020-04-11,Songzhu,bootstrap_t,False,O3,,2641
+nominal,2020-04-11,Songzhu,hall,False,O3,,2641
+nominal,2020-04-11,Songzhu,chebyshev,False,O3,,2641
+nominal,2020-04-11,Taoyuan,t,True,,-0.32879159038348027,4711
+nominal,2020-04-11,Taoyuan,bootstrap_t,True,,-0.32879159038348027,4711
+nominal,2020-04-11,Taoyuan,hall,True,,-0.32879159038348027,4711
+nominal,2020-04-11,Taoyuan,chebyshev,True,,-0.32879159038348027,4711
+nominal,2020-04-11,Fu Jen University,t,False,O3,,1534
+nominal,2020-04-11,Fu Jen University,bootstrap_t,False,O3,,1534
+nominal,2020-04-11,Fu Jen University,hall,False,O3,,1534
+nominal,2020-04-11,Fu Jen University,chebyshev,False,O3,,1534
+nominal,2020-04-11,Hsinchu,t,False,O3,,2303
+nominal,2020-04-11,Hsinchu,bootstrap_t,False,O3,,2303
+nominal,2020-04-11,Hsinchu,hall,False,O3,,2303
+nominal,2020-04-11,Hsinchu,chebyshev,False,O3,,2303
+nominal,2020-04-11,Banqiao,t,False,O3,,1102
+nominal,2020-04-11,Banqiao,bootstrap_t,False,O3,,1102
+nominal,2020-04-11,Banqiao,hall,False,O3,,1102
+nominal,2020-04-11,Banqiao,chebyshev,False,O3,,1102
+nominal,2020-04-11,Wenxin Forest Park,t,True,,-0.3135277552221462,673
+nominal,2020-04-11,Wenxin Forest Park,bootstrap_t,True,,-0.3135277552221462,673
+nominal,2020-04-11,Wenxin Forest Park,hall,True,,-0.3135277552221462,673
+nominal,2020-04-11,Wenxin Forest Park,chebyshev,True,,-0.3135277552221462,673
+nominal,2020-04-11,Zuoying,t,True,,-0.23379286646608552,1399
+nominal,2020-04-11,Zuoying,bootstrap_t,True,,-0.23379286646608552,1399
+nominal,2020-04-11,Zuoying,hall,True,,-0.23379286646608552,1399
+nominal,2020-04-11,Zuoying,chebyshev,True,,-0.23379286646608552,1399
+nominal,2020-04-11,Kaohsiung,t,True,,-0.23825837176257422,722
+nominal,2020-04-11,Kaohsiung,bootstrap_t,True,,-0.23825837176257422,722
+nominal,2020-04-11,Kaohsiung,hall,True,,-0.23825837176257422,722
+nominal,2020-04-11,Kaohsiung,chebyshev,True,,-0.30687540157191884,722
+nominal,2020-04-11,Taichung,t,False,O2,,751
+nominal,2020-04-11,Taichung,bootstrap_t,False,O2,,751
+nominal,2020-04-11,Taichung,hall,False,O2,,751
+nominal,2020-04-11,Taichung,chebyshev,False,O2,,751
+nominal,2020-04-11,Yingge,t,False,O2,,627
+nominal,2020-04-11,Yingge,bootstrap_t,False,O2,,627
+nominal,2020-04-11,Yingge,hall,False,O2,,627
+nominal,2020-04-11,Yingge,chebyshev,False,O2,,627
+nominal,2020-04-11,Nangang,t,False,O2,,307
+nominal,2020-04-11,Nangang,bootstrap_t,False,O2,,307
+nominal,2020-04-11,Nangang,hall,False,O2,,307
+nominal,2020-04-11,Nangang,chebyshev,False,O2,,307
+nominal,2020-04-11,Daan Forest Park,t,False,O2,,418
+nominal,2020-04-11,Daan Forest Park,bootstrap_t,False,O2,,418
+nominal,2020-04-11,Daan Forest Park,hall,False,O2,,418
+nominal,2020-04-11,Daan Forest Park,chebyshev,False,O2,,418
+nominal,2020-04-11,Pingtung,t,False,O2,,683
+nominal,2020-04-11,Pingtung,bootstrap_t,False,O2,,683
+nominal,2020-04-11,Pingtung,hall,False,O2,,683
+nominal,2020-04-11,Pingtung,chebyshev,False,O2,,683
+nominal,2020-04-11,Tainan,t,False,O2,,537
+nominal,2020-04-11,Tainan,bootstrap_t,False,O2,,537
+nominal,2020-04-11,Tainan,hall,False,O2,,537
+nominal,2020-04-11,Tainan,chebyshev,False,O2,,537
+nominal,2020-04-11,Taipei,t,False,O2,,215
+nominal,2020-04-11,Taipei,bootstrap_t,False,O2,,215
+nominal,2020-04-11,Taipei,hall,False,O2,,215
+nominal,2020-04-11,Taipei,chebyshev,False,O2,,215
+nominal,2020-04-11,Central Park,t,False,O2,,84
+nominal,2020-04-11,Central Park,bootstrap_t,False,O2,,84
+nominal,2020-04-11,Central Park,hall,False,O2,,84
+nominal,2020-04-11,Central Park,chebyshev,False,O2,,84
+nominal,2020-04-11,Songshan,t,False,O2,,226
+nominal,2020-04-11,Songshan,bootstrap_t,False,O2,,226
+nominal,2020-04-11,Songshan,hall,False,O2,,226
+nominal,2020-04-11,Songshan,chebyshev,False,O2,,226
+nominal,2020-04-11,Yilan,t,False,O2,,496
+nominal,2020-04-11,Yilan,bootstrap_t,False,O2,,496
+nominal,2020-04-11,Yilan,hall,False,O2,,496
+nominal,2020-04-11,Yilan,chebyshev,False,O2,,496
+nominal,2020-04-11,Gangshan,t,False,O2,,114
+nominal,2020-04-11,Gangshan,bootstrap_t,False,O2,,114
+nominal,2020-04-11,Gangshan,hall,False,O2,,114
+nominal,2020-04-11,Gangshan,chebyshev,False,O2,,114
+nominal,2020-04-11,Taitung,t,False,O2,,145
+nominal,2020-04-11,Taitung,bootstrap_t,False,O2,,145
+nominal,2020-04-11,Taitung,hall,False,O2,,145
+nominal,2020-04-11,Taitung,chebyshev,False,O2,,145
+nominal,2020-04-11,Chiayi,t,False,O2,,660
+nominal,2020-04-11,Chiayi,bootstrap_t,False,O2,,660
+nominal,2020-04-11,Chiayi,hall,False,O2,,660
+nominal,2020-04-11,Chiayi,chebyshev,False,O2,,660
+nominal,2020-04-11,Hualien,t,False,O2,,178
+nominal,2020-04-11,Hualien,bootstrap_t,False,O2,,178
+nominal,2020-04-11,Hualien,hall,False,O2,,178
+nominal,2020-04-11,Hualien,chebyshev,False,O2,,178
+nominal,2020-04-11,Yunlin,t,False,O2,,74
+nominal,2020-04-11,Yunlin,bootstrap_t,False,O2,,74
+nominal,2020-04-11,Yunlin,hall,False,O2,,74
+nominal,2020-04-11,Yunlin,chebyshev,False,O2,,74
+nominal,2020-04-11,Changhua,t,False,O2,,239
+nominal,2020-04-11,Changhua,bootstrap_t,False,O2,,239
+nominal,2020-04-11,Changhua,hall,False,O2,,239
+nominal,2020-04-11,Changhua,chebyshev,False,O2,,239
+nominal,2020-04-11,Miaoli,t,False,O2,,92
+nominal,2020-04-11,Miaoli,bootstrap_t,False,O2,,92
+nominal,2020-04-11,Miaoli,hall,False,O2,,92
+nominal,2020-04-11,Miaoli,chebyshev,False,O2,,92
+nominal,2020-04-11,Keelung,t,False,O2,,14
+nominal,2020-04-11,Keelung,bootstrap_t,False,O2,,14
+nominal,2020-04-11,Keelung,hall,False,O2,,14
+nominal,2020-04-11,Keelung,chebyshev,False,O2,,14
+nominal,2021-04-11,Songzhu,t,True,,-0.3415816658916423,2227
+nominal,2021-04-11,Songzhu,bootstrap_t,True,,-0.3415816658916423,2227
+nominal,2021-04-11,Songzhu,hall,True,,-0.3415816658916423,2227
+nominal,2021-04-11,Songzhu,chebyshev,True,,-0.3415816658916423,2227
+nominal,2021-04-11,Taoyuan,t,False,O3,,3393
+nominal,2021-04-11,Taoyuan,bootstrap_t,False,O3,,3393
+nominal,2021-04-11,Taoyuan,hall,False,O3,,3393
+nominal,2021-04-11,Taoyuan,chebyshev,False,O3,,3393
+nominal,2021-04-11,Fu Jen University,t,False,O4,,1221
+nominal,2021-04-11,Fu Jen University,bootstrap_t,False,O4,,1221
+nominal,2021-04-11,Fu Jen University,hall,False,O4,,1221
+nominal,2021-04-11,Fu Jen University,chebyshev,False,O4,,1221
+nominal,2021-04-11,Hsinchu,t,False,O3,,2109
+nominal,2021-04-11,Hsinchu,bootstrap_t,False,O3,,2109
+nominal,2021-04-11,Hsinchu,hall,False,O3,,2109
+nominal,2021-04-11,Hsinchu,chebyshev,False,O3,,2109
+nominal,2021-04-11,Banqiao,t,False,O3,,1463
+nominal,2021-04-11,Banqiao,bootstrap_t,False,O3,,1463
+nominal,2021-04-11,Banqiao,hall,False,O3,,1463
+nominal,2021-04-11,Banqiao,chebyshev,False,O3,,1463
+nominal,2021-04-11,Wenxin Forest Park,t,True,,-0.14152611847590627,798
+nominal,2021-04-11,Wenxin Forest Park,bootstrap_t,True,,-0.14152611847590627,798
+nominal,2021-04-11,Wenxin Forest Park,hall,True,,-0.14152611847590627,798
+nominal,2021-04-11,Wenxin Forest Park,chebyshev,True,,-0.14152611847590627,798
+nominal,2021-04-11,Zuoying,t,True,,-0.2804977594100303,1783
+nominal,2021-04-11,Zuoying,bootstrap_t,True,,-0.2804977594100303,1783
+nominal,2021-04-11,Zuoying,hall,True,,-0.2804977594100303,1783
+nominal,2021-04-11,Zuoying,chebyshev,True,,-0.2804977594100303,1783
+nominal,2021-04-11,Kaohsiung,t,True,,-0.30754469788611166,1401
+nominal,2021-04-11,Kaohsiung,bootstrap_t,True,,-0.30754469788611166,1401
+nominal,2021-04-11,Kaohsiung,hall,True,,-0.30754469788611166,1401
+nominal,2021-04-11,Kaohsiung,chebyshev,False,O3,,1401
+nominal,2021-04-11,Taichung,t,True,,-0.26540732696936253,270
+nominal,2021-04-11,Taichung,bootstrap_t,True,,-0.26540732696936253,270
+nominal,2021-04-11,Taichung,hall,True,,-0.26540732696936253,270
+nominal,2021-04-11,Taichung,chebyshev,True,,-0.26540732696936253,270
+nominal,2021-04-11,Yingge,t,False,O2,,669
+nominal,2021-04-11,Yingge,bootstrap_t,False,O2,,669
+nominal,2021-04-11,Yingge,hall,False,O2,,669
+nominal,2021-04-11,Yingge,chebyshev,False,O2,,669
+nominal,2021-04-11,Nangang,t,True,,-0.0625795097909227,239
+nominal,2021-04-11,Nangang,bootstrap_t,True,,-0.0625795097909227,239
+nominal,2021-04-11,Nangang,hall,True,,-0.0625795097909227,239
+nominal,2021-04-11,Nangang,chebyshev,False,O2,,239
+nominal,2021-04-11,Daan Forest Park,t,False,O2,,304
+nominal,2021-04-11,Daan Forest Park,bootstrap_t,False,O2,,304
+nominal,2021-04-11,Daan Forest Park,hall,False,O2,,304
+nominal,2021-04-11,Daan Forest Park,chebyshev,False,O2,,304
+nominal,2021-04-11,Pingtung,t,False,O2,,560
+nominal,2021-04-11,Pingtung,bootstrap_t,False,O2,,560
+nominal,2021-04-11,Pingtung,hall,False,O2,,560
+nominal,2021-04-11,Pingtung,chebyshev,False,O2,,560
+nominal,2021-04-11,Tainan,t,False,O2,,351
+nominal,2021-04-11,Tainan,bootstrap_t,False,O2,,351
+nominal,2021-04-11,Tainan,hall,False,O2,,351
+nominal,2021-04-11,Tainan,chebyshev,False,O2,,351
+nominal,2021-04-11,Taipei,t,False,O2,,156
+nominal,2021-04-11,Taipei,bootstrap_t,False,O2,,156
+nominal,2021-04-11,Taipei,hall,False,O2,,156
+nominal,2021-04-11,Taipei,chebyshev,False,O2,,156
+nominal,2021-04-11,Central Park,t,False,O2,,172
+nominal,2021-04-11,Central Park,bootstrap_t,False,O2,,172
+nominal,2021-04-11,Central Park,hall,False,O2,,172
+nominal,2021-04-11,Central Park,chebyshev,False,O2,,172
+nominal,2021-04-11,Songshan,t,False,O2,,197
+nominal,2021-04-11,Songshan,bootstrap_t,False,O2,,197
+nominal,2021-04-11,Songshan,hall,False,O2,,197
+nominal,2021-04-11,Songshan,chebyshev,False,O2,,197
+nominal,2021-04-11,Yilan,t,False,O2,,394
+nominal,2021-04-11,Yilan,bootstrap_t,False,O2,,394
+nominal,2021-04-11,Yilan,hall,False,O2,,394
+nominal,2021-04-11,Yilan,chebyshev,False,O2,,394
+nominal,2021-04-11,Gangshan,t,False,O2,,362
+nominal,2021-04-11,Gangshan,bootstrap_t,False,O2,,362
+nominal,2021-04-11,Gangshan,hall,False,O2,,362
+nominal,2021-04-11,Gangshan,chebyshev,False,O2,,362
+nominal,2021-04-11,Taitung,t,False,O2,,81
+nominal,2021-04-11,Taitung,bootstrap_t,False,O2,,81
+nominal,2021-04-11,Taitung,hall,False,O2,,81
+nominal,2021-04-11,Taitung,chebyshev,False,O2,,81
+nominal,2021-04-11,Chiayi,t,False,O2,,28
+nominal,2021-04-11,Chiayi,bootstrap_t,False,O2,,28
+nominal,2021-04-11,Chiayi,hall,False,O2,,28
+nominal,2021-04-11,Chiayi,chebyshev,False,O2,,28
+nominal,2021-04-11,Hualien,t,False,O2,,86
+nominal,2021-04-11,Hualien,bootstrap_t,False,O2,,86
+nominal,2021-04-11,Hualien,hall,False,O2,,86
+nominal,2021-04-11,Hualien,chebyshev,False,O2,,86
+nominal,2021-04-11,Yunlin,t,False,O2,,91
+nominal,2021-04-11,Yunlin,bootstrap_t,False,O2,,91
+nominal,2021-04-11,Yunlin,hall,False,O2,,91
+nominal,2021-04-11,Yunlin,chebyshev,False,O2,,91
+nominal,2021-04-11,Changhua,t,False,O2,,90
+nominal,2021-04-11,Changhua,bootstrap_t,False,O2,,90
+nominal,2021-04-11,Changhua,hall,False,O2,,90
+nominal,2021-04-11,Changhua,chebyshev,False,O2,,90
+nominal,2021-04-11,Miaoli,t,False,O2,,107
+nominal,2021-04-11,Miaoli,bootstrap_t,False,O2,,107
+nominal,2021-04-11,Miaoli,hall,False,O2,,107
+nominal,2021-04-11,Miaoli,chebyshev,False,O2,,107
+nominal,2021-04-11,Keelung,t,False,O2,,15
+nominal,2021-04-11,Keelung,bootstrap_t,False,O2,,15
+nominal,2021-04-11,Keelung,hall,False,O2,,15
+nominal,2021-04-11,Keelung,chebyshev,False,O2,,15
+nominal,2022-04-11,Songzhu,t,True,,-0.11143255937651389,1368
+nominal,2022-04-11,Songzhu,bootstrap_t,True,,-0.11143255937651389,1368
+nominal,2022-04-11,Songzhu,hall,True,,-0.11143255937651389,1368
+nominal,2022-04-11,Songzhu,chebyshev,False,O3,,1368
+nominal,2022-04-11,Taoyuan,t,False,O3,,2233
+nominal,2022-04-11,Taoyuan,bootstrap_t,False,O3,,2233
+nominal,2022-04-11,Taoyuan,hall,False,O3,,2233
+nominal,2022-04-11,Taoyuan,chebyshev,False,O3,,2233
+nominal,2022-04-11,Fu Jen University,t,True,,-0.11208537033269426,1249
+nominal,2022-04-11,Fu Jen University,bootstrap_t,True,,-0.11208537033269426,1249
+nominal,2022-04-11,Fu Jen University,hall,True,,-0.11208537033269426,1249
+nominal,2022-04-11,Fu Jen University,chebyshev,True,,-0.11208537033269426,1249
+nominal,2022-04-11,Hsinchu,t,False,O3,,1640
+nominal,2022-04-11,Hsinchu,bootstrap_t,False,O3,,1640
+nominal,2022-04-11,Hsinchu,hall,False,O3,,1640
+nominal,2022-04-11,Hsinchu,chebyshev,False,O3,,1640
+nominal,2022-04-11,Banqiao,t,False,O3,,1043
+nominal,2022-04-11,Banqiao,bootstrap_t,False,O3,,1043
+nominal,2022-04-11,Banqiao,hall,False,O3,,1043
+nominal,2022-04-11,Banqiao,chebyshev,False,O3,,1043
+nominal,2022-04-11,Wenxin Forest Park,t,False,O3,,667
+nominal,2022-04-11,Wenxin Forest Park,bootstrap_t,False,O3,,667
+nominal,2022-04-11,Wenxin Forest Park,hall,False,O3,,667
+nominal,2022-04-11,Wenxin Forest Park,chebyshev,False,O3,,667
+nominal,2022-04-11,Zuoying,t,True,,-0.0976685916766606,1414
+nominal,2022-04-11,Zuoying,bootstrap_t,True,,-0.0976685916766606,1414
+nominal,2022-04-11,Zuoying,hall,True,,-0.0976685916766606,1414
+nominal,2022-04-11,Zuoying,chebyshev,False,O3,,1414
+nominal,2022-04-11,Kaohsiung,t,True,,-0.24361437284742082,1931
+nominal,2022-04-11,Kaohsiung,bootstrap_t,True,,-0.24361437284742082,1931
+nominal,2022-04-11,Kaohsiung,hall,True,,-0.24361437284742082,1931
+nominal,2022-04-11,Kaohsiung,chebyshev,True,,-0.24361437284742082,1931
+nominal,2022-04-11,Taichung,t,False,O2,,288
+nominal,2022-04-11,Taichung,bootstrap_t,False,O2,,288
+nominal,2022-04-11,Taichung,hall,False,O2,,288
+nominal,2022-04-11,Taichung,chebyshev,False,O2,,288
+nominal,2022-04-11,Yingge,t,False,O2,,317
+nominal,2022-04-11,Yingge,bootstrap_t,False,O2,,317
+nominal,2022-04-11,Yingge,hall,False,O2,,317
+nominal,2022-04-11,Yingge,chebyshev,False,O2,,317
+nominal,2022-04-11,Nangang,t,False,O2,,237
+nominal,2022-04-11,Nangang,bootstrap_t,False,O2,,237
+nominal,2022-04-11,Nangang,hall,False,O2,,237
+nominal,2022-04-11,Nangang,chebyshev,False,O2,,237
+nominal,2022-04-11,Daan Forest Park,t,False,O2,,315
+nominal,2022-04-11,Daan Forest Park,bootstrap_t,False,O2,,315
+nominal,2022-04-11,Daan Forest Park,hall,False,O2,,315
+nominal,2022-04-11,Daan Forest Park,chebyshev,False,O2,,315
+nominal,2022-04-11,Pingtung,t,False,O2,,526
+nominal,2022-04-11,Pingtung,bootstrap_t,False,O2,,526
+nominal,2022-04-11,Pingtung,hall,False,O2,,526
+nominal,2022-04-11,Pingtung,chebyshev,False,O2,,526
+nominal,2022-04-11,Tainan,t,False,O2,,1036
+nominal,2022-04-11,Tainan,bootstrap_t,False,O2,,1036
+nominal,2022-04-11,Tainan,hall,False,O2,,1036
+nominal,2022-04-11,Tainan,chebyshev,False,O2,,1036
+nominal,2022-04-11,Taipei,t,False,O2,,201
+nominal,2022-04-11,Taipei,bootstrap_t,False,O2,,201
+nominal,2022-04-11,Taipei,hall,False,O2,,201
+nominal,2022-04-11,Taipei,chebyshev,False,O2,,201
+nominal,2022-04-11,Central Park,t,False,O2,,145
+nominal,2022-04-11,Central Park,bootstrap_t,False,O2,,145
+nominal,2022-04-11,Central Park,hall,False,O2,,145
+nominal,2022-04-11,Central Park,chebyshev,False,O2,,145
+nominal,2022-04-11,Songshan,t,False,O2,,204
+nominal,2022-04-11,Songshan,bootstrap_t,False,O2,,204
+nominal,2022-04-11,Songshan,hall,False,O2,,204
+nominal,2022-04-11,Songshan,chebyshev,False,O2,,204
+nominal,2022-04-11,Yilan,t,False,O2,,160
+nominal,2022-04-11,Yilan,bootstrap_t,False,O2,,160
+nominal,2022-04-11,Yilan,hall,False,O2,,160
+nominal,2022-04-11,Yilan,chebyshev,False,O2,,160
+nominal,2022-04-11,Gangshan,t,False,O2,,167
+nominal,2022-04-11,Gangshan,bootstrap_t,False,O2,,167
+nominal,2022-04-11,Gangshan,hall,False,O2,,167
+nominal,2022-04-11,Gangshan,chebyshev,False,O2,,167
+nominal,2022-04-11,Taitung,t,False,O2,,68
+nominal,2022-04-11,Taitung,bootstrap_t,False,O2,,68
+nominal,2022-04-11,Taitung,hall,False,O2,,68
+nominal,2022-04-11,Taitung,chebyshev,False,O2,,68
+nominal,2022-04-11,Chiayi,t,False,O2,,6
+nominal,2022-04-11,Chiayi,bootstrap_t,False,O2,,6
+nominal,2022-04-11,Chiayi,hall,False,O2,,6
+nominal,2022-04-11,Chiayi,chebyshev,False,O2,,6
+nominal,2022-04-11,Hualien,t,False,O2,,71
+nominal,2022-04-11,Hualien,bootstrap_t,False,O2,,71
+nominal,2022-04-11,Hualien,hall,False,O2,,71
+nominal,2022-04-11,Hualien,chebyshev,False,O2,,71
+nominal,2022-04-11,Yunlin,t,False,O2,,77
+nominal,2022-04-11,Yunlin,bootstrap_t,False,O2,,77
+nominal,2022-04-11,Yunlin,hall,False,O2,,77
+nominal,2022-04-11,Yunlin,chebyshev,False,O2,,77
+nominal,2022-04-11,Changhua,t,False,O2,,46
+nominal,2022-04-11,Changhua,bootstrap_t,False,O2,,46
+nominal,2022-04-11,Changhua,hall,False,O2,,46
+nominal,2022-04-11,Changhua,chebyshev,False,O2,,46
+nominal,2022-04-11,Miaoli,t,False,O2,,134
+nominal,2022-04-11,Miaoli,bootstrap_t,False,O2,,134
+nominal,2022-04-11,Miaoli,hall,False,O2,,134
+nominal,2022-04-11,Miaoli,chebyshev,False,O2,,134
+nominal,2022-04-11,Keelung,t,False,O2,,14
+nominal,2022-04-11,Keelung,bootstrap_t,False,O2,,14
+nominal,2022-04-11,Keelung,hall,False,O2,,14
+nominal,2022-04-11,Keelung,chebyshev,False,O2,,14
+nominal,2023-04-11,Songzhu,t,True,,-0.04405680266891976,551
+nominal,2023-04-11,Songzhu,bootstrap_t,True,,-0.04405680266891976,551
+nominal,2023-04-11,Songzhu,hall,True,,-0.04405680266891976,551
+nominal,2023-04-11,Songzhu,chebyshev,False,O4,,551
+nominal,2023-04-11,Taoyuan,t,False,O4,,843
+nominal,2023-04-11,Taoyuan,bootstrap_t,False,O4,,843
+nominal,2023-04-11,Taoyuan,hall,False,O4,,843
+nominal,2023-04-11,Taoyuan,chebyshev,False,O4,,843
+nominal,2023-04-11,Fu Jen University,t,True,,-0.06086738250162996,823
+nominal,2023-04-11,Fu Jen University,bootstrap_t,True,,-0.06086738250162996,823
+nominal,2023-04-11,Fu Jen University,hall,True,,-0.06086738250162996,823
+nominal,2023-04-11,Fu Jen University,chebyshev,False,O3,,823
+nominal,2023-04-11,Hsinchu,t,True,,-0.11481886451685969,647
+nominal,2023-04-11,Hsinchu,bootstrap_t,True,,-0.11481886451685969,647
+nominal,2023-04-11,Hsinchu,hall,True,,-0.11481886451685969,647
+nominal,2023-04-11,Hsinchu,chebyshev,True,,-0.11481886451685969,647
+nominal,2023-04-11,Banqiao,t,False,O3,,756
+nominal,2023-04-11,Banqiao,bootstrap_t,False,O3,,756
+nominal,2023-04-11,Banqiao,hall,False,O3,,756
+nominal,2023-04-11,Banqiao,chebyshev,False,O3,,756
+nominal,2023-04-11,Wenxin Forest Park,t,True,,-0.10655347454379155,244
+nominal,2023-04-11,Wenxin Forest Park,bootstrap_t,True,,-0.10655347454379155,244
+nominal,2023-04-11,Wenxin Forest Park,hall,True,,-0.10655347454379155,244
+nominal,2023-04-11,Wenxin Forest Park,chebyshev,True,,-0.10655347454379155,244
+nominal,2023-04-11,Zuoying,t,True,,-0.15115264910403184,381
+nominal,2023-04-11,Zuoying,bootstrap_t,True,,-0.15115264910403184,381
+nominal,2023-04-11,Zuoying,hall,True,,-0.15115264910403184,381
+nominal,2023-04-11,Zuoying,chebyshev,True,,-0.15115264910403184,381
+nominal,2023-04-11,Kaohsiung,t,True,,-0.14268176372747995,677
+nominal,2023-04-11,Kaohsiung,bootstrap_t,True,,-0.14268176372747995,677
+nominal,2023-04-11,Kaohsiung,hall,True,,-0.14268176372747995,677
+nominal,2023-04-11,Kaohsiung,chebyshev,True,,-0.14268176372747995,677
+nominal,2023-04-11,Taichung,t,True,,-0.051270910080786186,53
+nominal,2023-04-11,Taichung,bootstrap_t,True,,-0.051270910080786186,53
+nominal,2023-04-11,Taichung,hall,True,,-0.051270910080786186,53
+nominal,2023-04-11,Taichung,chebyshev,True,,-0.051270910080786186,53
+nominal,2023-04-11,Yingge,t,False,O3,,138
+nominal,2023-04-11,Yingge,bootstrap_t,False,O3,,138
+nominal,2023-04-11,Yingge,hall,False,O3,,138
+nominal,2023-04-11,Yingge,chebyshev,False,O3,,138
+nominal,2023-04-11,Nangang,t,False,O3,,168
+nominal,2023-04-11,Nangang,bootstrap_t,False,O3,,168
+nominal,2023-04-11,Nangang,hall,False,O3,,168
+nominal,2023-04-11,Nangang,chebyshev,False,O3,,168
+nominal,2023-04-11,Daan Forest Park,t,False,O4,,235
+nominal,2023-04-11,Daan Forest Park,bootstrap_t,False,O4,,235
+nominal,2023-04-11,Daan Forest Park,hall,False,O4,,235
+nominal,2023-04-11,Daan Forest Park,chebyshev,False,O4,,235
+nominal,2023-04-11,Pingtung,t,True,,-0.16871936298899298,179
+nominal,2023-04-11,Pingtung,bootstrap_t,True,,-0.16871936298899298,179
+nominal,2023-04-11,Pingtung,hall,True,,-0.16871936298899298,179
+nominal,2023-04-11,Pingtung,chebyshev,True,,-0.16871936298899298,179
+nominal,2023-04-11,Tainan,t,False,O2,,82
+nominal,2023-04-11,Tainan,bootstrap_t,False,O2,,82
+nominal,2023-04-11,Tainan,hall,False,O2,,82
+nominal,2023-04-11,Tainan,chebyshev,False,O2,,82
+nominal,2023-04-11,Taipei,t,False,O2,,150
+nominal,2023-04-11,Taipei,bootstrap_t,False,O2,,150
+nominal,2023-04-11,Taipei,hall,False,O2,,150
+nominal,2023-04-11,Taipei,chebyshev,False,O2,,150
+nominal,2023-04-11,Central Park,t,False,O2,,38
+nominal,2023-04-11,Central Park,bootstrap_t,False,O2,,38
+nominal,2023-04-11,Central Park,hall,False,O2,,38
+nominal,2023-04-11,Central Park,chebyshev,False,O2,,38
+nominal,2023-04-11,Songshan,t,False,O2,,135
+nominal,2023-04-11,Songshan,bootstrap_t,False,O2,,135
+nominal,2023-04-11,Songshan,hall,False,O2,,135
+nominal,2023-04-11,Songshan,chebyshev,False,O2,,135
+nominal,2023-04-11,Yilan,t,False,O2,,108
+nominal,2023-04-11,Yilan,bootstrap_t,False,O2,,108
+nominal,2023-04-11,Yilan,hall,False,O2,,108
+nominal,2023-04-11,Yilan,chebyshev,False,O2,,108
+nominal,2023-04-11,Gangshan,t,False,O2,,59
+nominal,2023-04-11,Gangshan,bootstrap_t,False,O2,,59
+nominal,2023-04-11,Gangshan,hall,False,O2,,59
+nominal,2023-04-11,Gangshan,chebyshev,False,O2,,59
+nominal,2023-04-11,Taitung,t,False,O2,,28
+nominal,2023-04-11,Taitung,bootstrap_t,False,O2,,28
+nominal,2023-04-11,Taitung,hall,False,O2,,28
+nominal,2023-04-11,Taitung,chebyshev,False,O2,,28
+nominal,2023-04-11,Chiayi,t,False,O2,,37
+nominal,2023-04-11,Chiayi,bootstrap_t,False,O2,,37
+nominal,2023-04-11,Chiayi,hall,False,O2,,37
+nominal,2023-04-11,Chiayi,chebyshev,False,O2,,37
+nominal,2023-04-11,Hualien,t,False,O2,,24
+nominal,2023-04-11,Hualien,bootstrap_t,False,O2,,24
+nominal,2023-04-11,Hualien,hall,False,O2,,24
+nominal,2023-04-11,Hualien,chebyshev,False,O2,,24
+nominal,2023-04-11,Yunlin,t,False,O2,,28
+nominal,2023-04-11,Yunlin,bootstrap_t,False,O2,,28
+nominal,2023-04-11,Yunlin,hall,False,O2,,28
+nominal,2023-04-11,Yunlin,chebyshev,False,O2,,28
+nominal,2023-04-11,Changhua,t,False,O2,,22
+nominal,2023-04-11,Changhua,bootstrap_t,False,O2,,22
+nominal,2023-04-11,Changhua,hall,False,O2,,22
+nominal,2023-04-11,Changhua,chebyshev,False,O2,,22
+nominal,2023-04-11,Miaoli,t,False,O2,,4
+nominal,2023-04-11,Miaoli,bootstrap_t,False,O2,,4
+nominal,2023-04-11,Miaoli,hall,False,O2,,4
+nominal,2023-04-11,Miaoli,chebyshev,False,O2,,4
+nominal,2023-04-11,Keelung,t,False,O2,,10
+nominal,2023-04-11,Keelung,bootstrap_t,False,O2,,10
+nominal,2023-04-11,Keelung,hall,False,O2,,10
+nominal,2023-04-11,Keelung,chebyshev,False,O2,,10
+deflated,2019-04-11,Songzhu,t,True,,-0.2417059741181787,7039
+deflated,2019-04-11,Songzhu,bootstrap_t,True,,-0.2417059741181787,7039
+deflated,2019-04-11,Songzhu,hall,True,,-0.2417059741181787,7039
+deflated,2019-04-11,Songzhu,chebyshev,True,,-0.2417059741181787,7039
+deflated,2019-04-11,Taoyuan,t,True,,-0.18158437095815996,5913
+deflated,2019-04-11,Taoyuan,bootstrap_t,True,,-0.18158437095815996,5913
+deflated,2019-04-11,Taoyuan,hall,True,,-0.18158437095815996,5913
+deflated,2019-04-11,Taoyuan,chebyshev,True,,-0.18158437095815996,5913
+deflated,2019-04-11,Fu Jen University,t,True,,-0.20529672829589432,2454
+deflated,2019-04-11,Fu Jen University,bootstrap_t,True,,-0.20529672829589432,2454
+deflated,2019-04-11,Fu Jen University,hall,True,,-0.20529672829589432,2454
+deflated,2019-04-11,Fu Jen University,chebyshev,True,,-0.20529672829589432,2454
+deflated,2019-04-11,Hsinchu,t,True,,-0.31381717328684433,4700
+deflated,2019-04-11,Hsinchu,bootstrap_t,True,,-0.31381717328684433,4700
+deflated,2019-04-11,Hsinchu,hall,True,,-0.31381717328684433,4700
+deflated,2019-04-11,Hsinchu,chebyshev,True,,-0.31381717328684433,4700
+deflated,2019-04-11,Banqiao,t,False,O3,,2335
+deflated,2019-04-11,Banqiao,bootstrap_t,False,O3,,2335
+deflated,2019-04-11,Banqiao,hall,False,O3,,2335
+deflated,2019-04-11,Banqiao,chebyshev,False,O3,,2335
+deflated,2019-04-11,Wenxin Forest Park,t,True,,-0.19470729718837432,1382
+deflated,2019-04-11,Wenxin Forest Park,bootstrap_t,True,,-0.19470729718837432,1382
+deflated,2019-04-11,Wenxin Forest Park,hall,False,O3,,1382
+deflated,2019-04-11,Wenxin Forest Park,chebyshev,True,,-0.19470729718837432,1382
+deflated,2019-04-11,Zuoying,t,True,,-0.2424427504768538,1805
+deflated,2019-04-11,Zuoying,bootstrap_t,True,,-0.2424427504768538,1805
+deflated,2019-04-11,Zuoying,hall,True,,-0.2424427504768538,1805
+deflated,2019-04-11,Zuoying,chebyshev,True,,-0.2424427504768538,1805
+deflated,2019-04-11,Kaohsiung,t,True,,-0.10529122941089604,1605
+deflated,2019-04-11,Kaohsiung,bootstrap_t,True,,-0.10529122941089604,1605
+deflated,2019-04-11,Kaohsiung,hall,True,,-0.10529122941089604,1605
+deflated,2019-04-11,Kaohsiung,chebyshev,True,,-0.10529122941089604,1605
+deflated,2019-04-11,Taichung,t,False,O2,,1056
+deflated,2019-04-11,Taichung,bootstrap_t,False,O2,,1056
+deflated,2019-04-11,Taichung,hall,False,O2,,1056
+deflated,2019-04-11,Taichung,chebyshev,False,O2,,1056
+deflated,2019-04-11,Yingge,t,False,O2,,1396
+deflated,2019-04-11,Yingge,bootstrap_t,False,O2,,1396
+deflated,2019-04-11,Yingge,hall,False,O2,,1396
+deflated,2019-04-11,Yingge,chebyshev,False,O2,,1396
+deflated,2019-04-11,Nangang,t,False,O2,,843
+deflated,2019-04-11,Nangang,bootstrap_t,False,O2,,843
+deflated,2019-04-11,Nangang,hall,False,O2,,843
+deflated,2019-04-11,Nangang,chebyshev,False,O2,,843
+deflated,2019-04-11,Daan Forest Park,t,False,O2,,623
+deflated,2019-04-11,Daan Forest Park,bootstrap_t,False,O2,,623
+deflated,2019-04-11,Daan Forest Park,hall,False,O2,,623
+deflated,2019-04-11,Daan Forest Park,chebyshev,False,O2,,623
+deflated,2019-04-11,Pingtung,t,False,O2,,809
+deflated,2019-04-11,Pingtung,bootstrap_t,False,O2,,809
+deflated,2019-04-11,Pingtung,hall,False,O2,,809
+deflated,2019-04-11,Pingtung,chebyshev,False,O2,,809
+deflated,2019-04-11,Tainan,t,False,O2,,1393
+deflated,2019-04-11,Tainan,bootstrap_t,False,O2,,1393
+deflated,2019-04-11,Tainan,hall,False,O2,,1393
+deflated,2019-04-11,Tainan,chebyshev,False,O2,,1393
+deflated,2019-04-11,Taipei,t,False,O2,,385
+deflated,2019-04-11,Taipei,bootstrap_t,False,O2,,385
+deflated,2019-04-11,Taipei,hall,False,O2,,385
+deflated,2019-04-11,Taipei,chebyshev,False,O2,,385
+deflated,2019-04-11,Central Park,t,False,O2,,386
+deflated,2019-04-11,Central Park,bootstrap_t,False,O2,,386
+deflated,2019-04-11,Central Park,hall,False,O2,,386
+deflated,2019-04-11,Central Park,chebyshev,False,O2,,386
+deflated,2019-04-11,Songshan,t,False,O2,,325
+deflated,2019-04-11,Songshan,bootstrap_t,False,O2,,325
+deflated,2019-04-11,Songshan,hall,False,O2,,325
+deflated,2019-04-11,Songshan,chebyshev,False,O2,,325
+deflated,2019-04-11,Yilan,t,False,O2,,354
+deflated,2019-04-11,Yilan,bootstrap_t,False,O2,,354
+deflated,2019-04-11,Yilan,hall,False,O2,,354
+deflated,2019-04-11,Yilan,chebyshev,False,O2,,354
+deflated,2019-04-11,Gangshan,t,False,O2,,341
+deflated,2019-04-11,Gangshan,bootstrap_t,False,O2,,341
+deflated,2019-04-11,Gangshan,hall,False,O2,,341
+deflated,2019-04-11,Gangshan,chebyshev,False,O2,,341
+deflated,2019-04-11,Taitung,t,False,O2,,251
+deflated,2019-04-11,Taitung,bootstrap_t,False,O2,,251
+deflated,2019-04-11,Taitung,hall,False,O2,,251
+deflated,2019-04-11,Taitung,chebyshev,False,O2,,251
+deflated,2019-04-11,Chiayi,t,False,O2,,564
+deflated,2019-04-11,Chiayi,bootstrap_t,False,O2,,564
+deflated,2019-04-11,Chiayi,hall,False,O2,,564
+deflated,2019-04-11,Chiayi,chebyshev,False,O2,,564
+deflated,2019-04-11,Hualien,t,False,O2,,225
+deflated,2019-04-11,Hualien,bootstrap_t,False,O2,,225
+deflated,2019-04-11,Hualien,hall,False,O2,,225
+deflated,2019-04-11,Hualien,chebyshev,False,O2,,225
+deflated,2019-04-11,Yunlin,t,False,O2,,148
+deflated,2019-04-11,Yunlin,bootstrap_t,False,O2,,148
+deflated,2019-04-11,Yunlin,hall,False,O2,,148
+deflated,2019-04-11,Yunlin,chebyshev,False,O2,,148
+deflated,2019-04-11,Changhua,t,False,O2,,275
+deflated,2019-04-11,Changhua,bootstrap_t,False,O2,,275
+deflated,2019-04-11,Changhua,hall,False,O2,,275
+deflated,2019-04-11,Changhua,chebyshev,False,O2,,275
+deflated,2019-04-11,Miaoli,t,False,O2,,72
+deflated,2019-04-11,Miaoli,bootstrap_t,False,O2,,72
+deflated,2019-04-11,Miaoli,hall,False,O2,,72
+deflated,2019-04-11,Miaoli,chebyshev,False,O2,,72
+deflated,2019-04-11,Keelung,t,False,O2,,57
+deflated,2019-04-11,Keelung,bootstrap_t,False,O2,,57
+deflated,2019-04-11,Keelung,hall,False,O2,,57
+deflated,2019-04-11,Keelung,chebyshev,False,O2,,57
+deflated,2020-04-11,Songzhu,t,False,O3,,2641
+deflated,2020-04-11,Songzhu,bootstrap_t,False,O3,,2641
+deflated,2020-04-11,Songzhu,hall,False,O3,,2641
+deflated,2020-04-11,Songzhu,chebyshev,False,O3,,2641
+deflated,2020-04-11,Taoyuan,t,True,,-0.23826715764774517,4711
+deflated,2020-04-11,Taoyuan,bootstrap_t,True,,-0.23826715764774517,4711
+deflated,2020-04-11,Taoyuan,hall,True,,-0.23826715764774517,4711
+deflated,2020-04-11,Taoyuan,chebyshev,True,,-0.23826715764774517,4711
+deflated,2020-04-11,Fu Jen University,t,True,,-0.18564189176742532,1534
+deflated,2020-04-11,Fu Jen University,bootstrap_t,True,,-0.18564189176742532,1534
+deflated,2020-04-11,Fu Jen University,hall,True,,-0.18564189176742532,1534
+deflated,2020-04-11,Fu Jen University,chebyshev,True,,-0.18564189176742532,1534
+deflated,2020-04-11,Hsinchu,t,True,,-0.3684614342065524,2303
+deflated,2020-04-11,Hsinchu,bootstrap_t,True,,-0.3684614342065524,2303
+deflated,2020-04-11,Hsinchu,hall,True,,-0.3684614342065524,2303
+deflated,2020-04-11,Hsinchu,chebyshev,True,,-0.3684614342065524,2303
+deflated,2020-04-11,Banqiao,t,False,O3,,1102
+deflated,2020-04-11,Banqiao,bootstrap_t,False,O3,,1102
+deflated,2020-04-11,Banqiao,hall,False,O3,,1102
+deflated,2020-04-11,Banqiao,chebyshev,False,O3,,1102
+deflated,2020-04-11,Wenxin Forest Park,t,True,,-0.22055767084841307,673
+deflated,2020-04-11,Wenxin Forest Park,bootstrap_t,True,,-0.22055767084841307,673
+deflated,2020-04-11,Wenxin Forest Park,hall,True,,-0.22055767084841307,673
+deflated,2020-04-11,Wenxin Forest Park,chebyshev,True,,-0.22055767084841307,673
+deflated,2020-04-11,Zuoying,t,True,,-0.17459280828377147,1399
+deflated,2020-04-11,Zuoying,bootstrap_t,True,,-0.17459280828377147,1399
+deflated,2020-04-11,Zuoying,hall,True,,-0.17459280828377147,1399
+deflated,2020-04-11,Zuoying,chebyshev,True,,-0.17459280828377147,1399
+deflated,2020-04-11,Kaohsiung,t,True,,-0.22663034038930027,722
+deflated,2020-04-11,Kaohsiung,bootstrap_t,True,,-0.22663034038930027,722
+deflated,2020-04-11,Kaohsiung,hall,True,,-0.22663034038930027,722
+deflated,2020-04-11,Kaohsiung,chebyshev,True,,-0.22663034038930027,722
+deflated,2020-04-11,Taichung,t,False,O2,,751
+deflated,2020-04-11,Taichung,bootstrap_t,False,O2,,751
+deflated,2020-04-11,Taichung,hall,False,O2,,751
+deflated,2020-04-11,Taichung,chebyshev,False,O2,,751
+deflated,2020-04-11,Yingge,t,False,O2,,627
+deflated,2020-04-11,Yingge,bootstrap_t,False,O2,,627
+deflated,2020-04-11,Yingge,hall,False,O2,,627
+deflated,2020-04-11,Yingge,chebyshev,False,O2,,627
+deflated,2020-04-11,Nangang,t,False,O2,,307
+deflated,2020-04-11,Nangang,bootstrap_t,False,O2,,307
+deflated,2020-04-11,Nangang,hall,False,O2,,307
+deflated,2020-04-11,Nangang,chebyshev,False,O2,,307
+deflated,2020-04-11,Daan Forest Park,t,True,,-0.16000876340403383,418
+deflated,2020-04-11,Daan Forest Park,bootstrap_t,True,,-0.16000876340403383,418
+deflated,2020-04-11,Daan Forest Park,hall,True,,-0.16000876340403383,418
+deflated,2020-04-11,Daan Forest Park,chebyshev,True,,-0.16000876340403383,418
+deflated,2020-04-11,Pingtung,t,False,O2,,683
+deflated,2020-04-11,Pingtung,bootstrap_t,False,O2,,683
+deflated,2020-04-11,Pingtung,hall,False,O2,,683
+deflated,2020-04-11,Pingtung,chebyshev,False,O2,,683
+deflated,2020-04-11,Tainan,t,False,O2,,537
+deflated,2020-04-11,Tainan,bootstrap_t,False,O2,,537
+deflated,2020-04-11,Tainan,hall,False,O2,,537
+deflated,2020-04-11,Tainan,chebyshev,False,O2,,537
+deflated,2020-04-11,Taipei,t,False,O2,,215
+deflated,2020-04-11,Taipei,bootstrap_t,False,O2,,215
+deflated,2020-04-11,Taipei,hall,False,O2,,215
+deflated,2020-04-11,Taipei,chebyshev,False,O2,,215
+deflated,2020-04-11,Central Park,t,False,O2,,84
+deflated,2020-04-11,Central Park,bootstrap_t,False,O2,,84
+deflated,2020-04-11,Central Park,hall,False,O2,,84
+deflated,2020-04-11,Central Park,chebyshev,False,O2,,84
+deflated,2020-04-11,Songshan,t,False,O2,,226
+deflated,2020-04-11,Songshan,bootstrap_t,False,O2,,226
+deflated,2020-04-11,Songshan,hall,False,O2,,226
+deflated,2020-04-11,Songshan,chebyshev,False,O2,,226
+deflated,2020-04-11,Yilan,t,False,O2,,496
+deflated,2020-04-11,Yilan,bootstrap_t,False,O2,,496
+deflated,2020-04-11,Yilan,hall,False,O2,,496
+deflated,2020-04-11,Yilan,chebyshev,False,O2,,496
+deflated,2020-04-11,Gangshan,t,False,O2,,114
+deflated,2020-04-11,Gangshan,bootstrap_t,False,O2,,114
+deflated,2020-04-11,Gangshan,hall,False,O2,,114
+deflated,2020-04-11,Gangshan,chebyshev,False,O2,,114
+deflated,2020-04-11,Taitung,t,False,O2,,145
+deflated,2020-04-11,Taitung,bootstrap_t,False,O2,,145
+deflated,2020-04-11,Taitung,hall,False,O2,,145
+deflated,2020-04-11,Taitung,chebyshev,False,O2,,145
+deflated,2020-04-11,Chiayi,t,False,O2,,660
+deflated,2020-04-11,Chiayi,bootstrap_t,False,O2,,660
+deflated,2020-04-11,Chiayi,hall,False,O2,,660
+deflated,2020-04-11,Chiayi,chebyshev,False,O2,,660
+deflated,2020-04-11,Hualien,t,False,O2,,178
+deflated,2020-04-11,Hualien,bootstrap_t,False,O2,,178
+deflated,2020-04-11,Hualien,hall,False,O2,,178
+deflated,2020-04-11,Hualien,chebyshev,False,O2,,178
+deflated,2020-04-11,Yunlin,t,False,O2,,74
+deflated,2020-04-11,Yunlin,bootstrap_t,False,O2,,74
+deflated,2020-04-11,Yunlin,hall,False,O2,,74
+deflated,2020-04-11,Yunlin,chebyshev,False,O2,,74
+deflated,2020-04-11,Changhua,t,False,O2,,239
+deflated,2020-04-11,Changhua,bootstrap_t,False,O2,,239
+deflated,2020-04-11,Changhua,hall,False,O2,,239
+deflated,2020-04-11,Changhua,chebyshev,False,O2,,239
+deflated,2020-04-11,Miaoli,t,False,O2,,92
+deflated,2020-04-11,Miaoli,bootstrap_t,False,O2,,92
+deflated,2020-04-11,Miaoli,hall,False,O2,,92
+deflated,2020-04-11,Miaoli,chebyshev,False,O2,,92
+deflated,2020-04-11,Keelung,t,False,O2,,14
+deflated,2020-04-11,Keelung,bootstrap_t,False,O2,,14
+deflated,2020-04-11,Keelung,hall,False,O2,,14
+deflated,2020-04-11,Keelung,chebyshev,False,O2,,14
+deflated,2021-04-11,Songzhu,t,True,,-0.21616642903006167,2227
+deflated,2021-04-11,Songzhu,bootstrap_t,True,,-0.21616642903006167,2227
+deflated,2021-04-11,Songzhu,hall,True,,-0.21616642903006167,2227
+deflated,2021-04-11,Songzhu,chebyshev,True,,-0.21616642903006167,2227
+deflated,2021-04-11,Taoyuan,t,False,O3,,3393
+deflated,2021-04-11,Taoyuan,bootstrap_t,False,O3,,3393
+deflated,2021-04-11,Taoyuan,hall,False,O3,,3393
+deflated,2021-04-11,Taoyuan,chebyshev,False,O3,,3393
+deflated,2021-04-11,Fu Jen University,t,False,O4,,1221
+deflated,2021-04-11,Fu Jen University,bootstrap_t,False,O4,,1221
+deflated,2021-04-11,Fu Jen University,hall,False,O4,,1221
+deflated,2021-04-11,Fu Jen University,chebyshev,False,O4,,1221
+deflated,2021-04-11,Hsinchu,t,False,O3,,2109
+deflated,2021-04-11,Hsinchu,bootstrap_t,False,O3,,2109
+deflated,2021-04-11,Hsinchu,hall,False,O3,,2109
+deflated,2021-04-11,Hsinchu,chebyshev,False,O3,,2109
+deflated,2021-04-11,Banqiao,t,False,O3,,1463
+deflated,2021-04-11,Banqiao,bootstrap_t,False,O3,,1463
+deflated,2021-04-11,Banqiao,hall,False,O3,,1463
+deflated,2021-04-11,Banqiao,chebyshev,False,O3,,1463
+deflated,2021-04-11,Wenxin Forest Park,t,True,,0.02432722656391713,798
+deflated,2021-04-11,Wenxin Forest Park,bootstrap_t,True,,0.02432722656391713,798
+deflated,2021-04-11,Wenxin Forest Park,hall,True,,0.02432722656391713,798
+deflated,2021-04-11,Wenxin Forest Park,chebyshev,True,,0.02432722656391713,798
+deflated,2021-04-11,Zuoying,t,True,,-0.19601832725774807,1783
+deflated,2021-04-11,Zuoying,bootstrap_t,True,,-0.19601832725774807,1783
+deflated,2021-04-11,Zuoying,hall,True,,-0.19601832725774807,1783
+deflated,2021-04-11,Zuoying,chebyshev,True,,-0.19601832725774807,1783
+deflated,2021-04-11,Kaohsiung,t,True,,-0.1454993639777348,1401
+deflated,2021-04-11,Kaohsiung,bootstrap_t,True,,-0.1454993639777348,1401
+deflated,2021-04-11,Kaohsiung,hall,True,,-0.1454993639777348,1401
+deflated,2021-04-11,Kaohsiung,chebyshev,False,O4,,1401
+deflated,2021-04-11,Taichung,t,True,,-0.11586417371341669,270
+deflated,2021-04-11,Taichung,bootstrap_t,True,,-0.11586417371341669,270
+deflated,2021-04-11,Taichung,hall,True,,-0.11586417371341669,270
+deflated,2021-04-11,Taichung,chebyshev,True,,-0.11586417371341669,270
+deflated,2021-04-11,Yingge,t,False,O2,,669
+deflated,2021-04-11,Yingge,bootstrap_t,False,O2,,669
+deflated,2021-04-11,Yingge,hall,False,O2,,669
+deflated,2021-04-11,Yingge,chebyshev,False,O2,,669
+deflated,2021-04-11,Nangang,t,True,,0.13891404127497342,239
+deflated,2021-04-11,Nangang,bootstrap_t,True,,0.13891404127497342,239
+deflated,2021-04-11,Nangang,hall,True,,0.13891404127497342,239
+deflated,2021-04-11,Nangang,chebyshev,False,O2,,239
+deflated,2021-04-11,Daan Forest Park,t,False,O2,,304
+deflated,2021-04-11,Daan Forest Park,bootstrap_t,False,O2,,304
+deflated,2021-04-11,Daan Forest Park,hall,False,O2,,304
+deflated,2021-04-11,Daan Forest Park,chebyshev,False,O2,,304
+deflated,2021-04-11,Pingtung,t,False,O2,,560
+deflated,2021-04-11,Pingtung,bootstrap_t,False,O2,,560
+deflated,2021-04-11,Pingtung,hall,False,O2,,560
+deflated,2021-04-11,Pingtung,chebyshev,False,O2,,560
+deflated,2021-04-11,Tainan,t,False,O2,,351
+deflated,2021-04-11,Tainan,bootstrap_t,False,O2,,351
+deflated,2021-04-11,Tainan,hall,False,O2,,351
+deflated,2021-04-11,Tainan,chebyshev,False,O2,,351
+deflated,2021-04-11,Taipei,t,False,O2,,156
+deflated,2021-04-11,Taipei,bootstrap_t,False,O2,,156
+deflated,2021-04-11,Taipei,hall,False,O2,,156
+deflated,2021-04-11,Taipei,chebyshev,False,O2,,156
+deflated,2021-04-11,Central Park,t,False,O2,,172
+deflated,2021-04-11,Central Park,bootstrap_t,False,O2,,172
+deflated,2021-04-11,Central Park,hall,False,O2,,172
+deflated,2021-04-11,Central Park,chebyshev,False,O2,,172
+deflated,2021-04-11,Songshan,t,False,O2,,197
+deflated,2021-04-11,Songshan,bootstrap_t,False,O2,,197
+deflated,2021-04-11,Songshan,hall,False,O2,,197
+deflated,2021-04-11,Songshan,chebyshev,False,O2,,197
+deflated,2021-04-11,Yilan,t,False,O2,,394
+deflated,2021-04-11,Yilan,bootstrap_t,False,O2,,394
+deflated,2021-04-11,Yilan,hall,False,O2,,394
+deflated,2021-04-11,Yilan,chebyshev,False,O2,,394
+deflated,2021-04-11,Gangshan,t,False,O2,,362
+deflated,2021-04-11,Gangshan,bootstrap_t,False,O2,,362
+deflated,2021-04-11,Gangshan,hall,False,O2,,362
+deflated,2021-04-11,Gangshan,chebyshev,False,O2,,362
+deflated,2021-04-11,Taitung,t,False,O2,,81
+deflated,2021-04-11,Taitung,bootstrap_t,False,O2,,81
+deflated,2021-04-11,Taitung,hall,False,O2,,81
+deflated,2021-04-11,Taitung,chebyshev,False,O2,,81
+deflated,2021-04-11,Chiayi,t,False,O2,,28
+deflated,2021-04-11,Chiayi,bootstrap_t,False,O2,,28
+deflated,2021-04-11,Chiayi,hall,False,O2,,28
+deflated,2021-04-11,Chiayi,chebyshev,False,O2,,28
+deflated,2021-04-11,Hualien,t,False,O2,,86
+deflated,2021-04-11,Hualien,bootstrap_t,False,O2,,86
+deflated,2021-04-11,Hualien,hall,False,O2,,86
+deflated,2021-04-11,Hualien,chebyshev,False,O2,,86
+deflated,2021-04-11,Yunlin,t,False,O2,,91
+deflated,2021-04-11,Yunlin,bootstrap_t,False,O2,,91
+deflated,2021-04-11,Yunlin,hall,False,O2,,91
+deflated,2021-04-11,Yunlin,chebyshev,False,O2,,91
+deflated,2021-04-11,Changhua,t,False,O2,,90
+deflated,2021-04-11,Changhua,bootstrap_t,False,O2,,90
+deflated,2021-04-11,Changhua,hall,False,O2,,90
+deflated,2021-04-11,Changhua,chebyshev,False,O2,,90
+deflated,2021-04-11,Miaoli,t,False,O2,,107
+deflated,2021-04-11,Miaoli,bootstrap_t,False,O2,,107
+deflated,2021-04-11,Miaoli,hall,False,O2,,107
+deflated,2021-04-11,Miaoli,chebyshev,False,O2,,107
+deflated,2021-04-11,Keelung,t,False,O2,,15
+deflated,2021-04-11,Keelung,bootstrap_t,False,O2,,15
+deflated,2021-04-11,Keelung,hall,False,O2,,15
+deflated,2021-04-11,Keelung,chebyshev,False,O2,,15
+deflated,2022-04-11,Songzhu,t,True,,0.041569168518224404,1368
+deflated,2022-04-11,Songzhu,bootstrap_t,True,,0.041569168518224404,1368
+deflated,2022-04-11,Songzhu,hall,True,,0.041569168518224404,1368
+deflated,2022-04-11,Songzhu,chebyshev,False,O3,,1368
+deflated,2022-04-11,Taoyuan,t,False,O3,,2233
+deflated,2022-04-11,Taoyuan,bootstrap_t,False,O3,,2233
+deflated,2022-04-11,Taoyuan,hall,False,O3,,2233
+deflated,2022-04-11,Taoyuan,chebyshev,False,O3,,2233
+deflated,2022-04-11,Fu Jen University,t,True,,0.04152284255343072,1249
+deflated,2022-04-11,Fu Jen University,bootstrap_t,True,,0.04152284255343072,1249
+deflated,2022-04-11,Fu Jen University,hall,True,,0.04152284255343072,1249
+deflated,2022-04-11,Fu Jen University,chebyshev,False,O3,,1249
+deflated,2022-04-11,Hsinchu,t,True,,-0.012479584735368589,1640
+deflated,2022-04-11,Hsinchu,bootstrap_t,True,,-0.012479584735368589,1640
+deflated,2022-04-11,Hsinchu,hall,True,,-0.012479584735368589,1640
+deflated,2022-04-11,Hsinchu,chebyshev,False,O3,,1640
+deflated,2022-04-11,Banqiao,t,False,O3,,1043
+deflated,2022-04-11,Banqiao,bootstrap_t,False,O3,,1043
+deflated,2022-04-11,Banqiao,hall,False,O3,,1043
+deflated,2022-04-11,Banqiao,chebyshev,False,O3,,1043
+deflated,2022-04-11,Wenxin Forest Park,t,True,,0.07162057691811448,667
+deflated,2022-04-11,Wenxin Forest Park,bootstrap_t,True,,0.07162057691811448,667
+deflated,2022-04-11,Wenxin Forest Park,hall,True,,0.07162057691811448,667
+deflated,2022-04-11,Wenxin Forest Park,chebyshev,False,O3,,667
+deflated,2022-04-11,Zuoying,t,True,,0.043756334382446874,1414
+deflated,2022-04-11,Zuoying,bootstrap_t,True,,0.043756334382446874,1414
+deflated,2022-04-11,Zuoying,hall,True,,0.043756334382446874,1414
+deflated,2022-04-11,Zuoying,chebyshev,False,O3,,1414
+deflated,2022-04-11,Kaohsiung,t,True,,-0.10436015528092754,1931
+deflated,2022-04-11,Kaohsiung,bootstrap_t,True,,-0.10436015528092754,1931
+deflated,2022-04-11,Kaohsiung,hall,True,,-0.10436015528092754,1931
+deflated,2022-04-11,Kaohsiung,chebyshev,True,,-0.10436015528092754,1931
+deflated,2022-04-11,Taichung,t,False,O2,,288
+deflated,2022-04-11,Taichung,bootstrap_t,False,O2,,288
+deflated,2022-04-11,Taichung,hall,False,O2,,288
+deflated,2022-04-11,Taichung,chebyshev,False,O2,,288
+deflated,2022-04-11,Yingge,t,False,O2,,317
+deflated,2022-04-11,Yingge,bootstrap_t,False,O2,,317
+deflated,2022-04-11,Yingge,hall,False,O2,,317
+deflated,2022-04-11,Yingge,chebyshev,False,O2,,317
+deflated,2022-04-11,Nangang,t,False,O2,,237
+deflated,2022-04-11,Nangang,bootstrap_t,False,O2,,237
+deflated,2022-04-11,Nangang,hall,False,O2,,237
+deflated,2022-04-11,Nangang,chebyshev,False,O2,,237
+deflated,2022-04-11,Daan Forest Park,t,False,O2,,315
+deflated,2022-04-11,Daan Forest Park,bootstrap_t,False,O2,,315
+deflated,2022-04-11,Daan Forest Park,hall,False,O2,,315
+deflated,2022-04-11,Daan Forest Park,chebyshev,False,O2,,315
+deflated,2022-04-11,Pingtung,t,False,O2,,526
+deflated,2022-04-11,Pingtung,bootstrap_t,False,O2,,526
+deflated,2022-04-11,Pingtung,hall,False,O2,,526
+deflated,2022-04-11,Pingtung,chebyshev,False,O2,,526
+deflated,2022-04-11,Tainan,t,False,O2,,1036
+deflated,2022-04-11,Tainan,bootstrap_t,False,O2,,1036
+deflated,2022-04-11,Tainan,hall,False,O2,,1036
+deflated,2022-04-11,Tainan,chebyshev,False,O2,,1036
+deflated,2022-04-11,Taipei,t,False,O2,,201
+deflated,2022-04-11,Taipei,bootstrap_t,False,O2,,201
+deflated,2022-04-11,Taipei,hall,False,O2,,201
+deflated,2022-04-11,Taipei,chebyshev,False,O2,,201
+deflated,2022-04-11,Central Park,t,False,O2,,145
+deflated,2022-04-11,Central Park,bootstrap_t,False,O2,,145
+deflated,2022-04-11,Central Park,hall,False,O2,,145
+deflated,2022-04-11,Central Park,chebyshev,False,O2,,145
+deflated,2022-04-11,Songshan,t,False,O2,,204
+deflated,2022-04-11,Songshan,bootstrap_t,False,O2,,204
+deflated,2022-04-11,Songshan,hall,False,O2,,204
+deflated,2022-04-11,Songshan,chebyshev,False,O2,,204
+deflated,2022-04-11,Yilan,t,False,O2,,160
+deflated,2022-04-11,Yilan,bootstrap_t,False,O2,,160
+deflated,2022-04-11,Yilan,hall,False,O2,,160
+deflated,2022-04-11,Yilan,chebyshev,False,O2,,160
+deflated,2022-04-11,Gangshan,t,False,O2,,167
+deflated,2022-04-11,Gangshan,bootstrap_t,False,O2,,167
+deflated,2022-04-11,Gangshan,hall,False,O2,,167
+deflated,2022-04-11,Gangshan,chebyshev,False,O2,,167
+deflated,2022-04-11,Taitung,t,False,O2,,68
+deflated,2022-04-11,Taitung,bootstrap_t,False,O2,,68
+deflated,2022-04-11,Taitung,hall,False,O2,,68
+deflated,2022-04-11,Taitung,chebyshev,False,O2,,68
+deflated,2022-04-11,Chiayi,t,False,O2,,6
+deflated,2022-04-11,Chiayi,bootstrap_t,False,O2,,6
+deflated,2022-04-11,Chiayi,hall,False,O2,,6
+deflated,2022-04-11,Chiayi,chebyshev,False,O2,,6
+deflated,2022-04-11,Hualien,t,False,O2,,71
+deflated,2022-04-11,Hualien,bootstrap_t,False,O2,,71
+deflated,2022-04-11,Hualien,hall,False,O2,,71
+deflated,2022-04-11,Hualien,chebyshev,False,O2,,71
+deflated,2022-04-11,Yunlin,t,False,O2,,77
+deflated,2022-04-11,Yunlin,bootstrap_t,False,O2,,77
+deflated,2022-04-11,Yunlin,hall,False,O2,,77
+deflated,2022-04-11,Yunlin,chebyshev,False,O2,,77
+deflated,2022-04-11,Changhua,t,False,O2,,46
+deflated,2022-04-11,Changhua,bootstrap_t,False,O2,,46
+deflated,2022-04-11,Changhua,hall,False,O2,,46
+deflated,2022-04-11,Changhua,chebyshev,False,O2,,46
+deflated,2022-04-11,Miaoli,t,False,O2,,134
+deflated,2022-04-11,Miaoli,bootstrap_t,False,O2,,134
+deflated,2022-04-11,Miaoli,hall,False,O2,,134
+deflated,2022-04-11,Miaoli,chebyshev,False,O2,,134
+deflated,2022-04-11,Keelung,t,False,O2,,14
+deflated,2022-04-11,Keelung,bootstrap_t,False,O2,,14
+deflated,2022-04-11,Keelung,hall,False,O2,,14
+deflated,2022-04-11,Keelung,chebyshev,False,O2,,14
+deflated,2023-04-11,Songzhu,t,True,,0.12460439703560577,551
+deflated,2023-04-11,Songzhu,bootstrap_t,True,,0.12460439703560577,551
+deflated,2023-04-11,Songzhu,hall,True,,0.12460439703560577,551
+deflated,2023-04-11,Songzhu,chebyshev,False,O3,,551
+deflated,2023-04-11,Taoyuan,t,False,O4,,843
+deflated,2023-04-11,Taoyuan,bootstrap_t,False,O4,,843
+deflated,2023-04-11,Taoyuan,hall,False,O4,,843
+deflated,2023-04-11,Taoyuan,chebyshev,False,O4,,843
+deflated,2023-04-11,Fu Jen University,t,True,,0.08691952003941993,823
+deflated,2023-04-11,Fu Jen University,bootstrap_t,True,,0.08691952003941993,823
+deflated,2023-04-11,Fu Jen University,hall,True,,0.08691952003941993,823
+deflated,2023-04-11,Fu Jen University,chebyshev,False,O3,,823
+deflated,2023-04-11,Hsinchu,t,True,,0.04529651464567908,647
+deflated,2023-04-11,Hsinchu,bootstrap_t,True,,0.04529651464567908,647
+deflated,2023-04-11,Hsinchu,hall,True,,0.04529651464567908,647
+deflated,2023-04-11,Hsinchu,chebyshev,True,,0.04529651464567908,647
+deflated,2023-04-11,Banqiao,t,False,O3,,756
+deflated,2023-04-11,Banqiao,bootstrap_t,False,O3,,756
+deflated,2023-04-11,Banqiao,hall,False,O3,,756
+deflated,2023-04-11,Banqiao,chebyshev,False,O3,,756
+deflated,2023-04-11,Wenxin Forest Park,t,True,,0.04844478135868381,244
+deflated,2023-04-11,Wenxin Forest Park,bootstrap_t,True,,0.04844478135868381,244
+deflated,2023-04-11,Wenxin Forest Park,hall,True,,0.04844478135868381,244
+deflated,2023-04-11,Wenxin Forest Park,chebyshev,True,,0.04844478135868381,244
+deflated,2023-04-11,Zuoying,t,True,,0.009069289644729656,381
+deflated,2023-04-11,Zuoying,bootstrap_t,True,,0.009069289644729656,381
+deflated,2023-04-11,Zuoying,hall,True,,0.009069289644729656,381
+deflated,2023-04-11,Zuoying,chebyshev,True,,0.009069289644729656,381
+deflated,2023-04-11,Kaohsiung,t,False,O3,,677
+deflated,2023-04-11,Kaohsiung,bootstrap_t,False,O3,,677
+deflated,2023-04-11,Kaohsiung,hall,False,O3,,677
+deflated,2023-04-11,Kaohsiung,chebyshev,False,O3,,677
+deflated,2023-04-11,Taichung,t,False,O2,,53
+deflated,2023-04-11,Taichung,bootstrap_t,False,O2,,53
+deflated,2023-04-11,Taichung,hall,False,O2,,53
+deflated,2023-04-11,Taichung,chebyshev,False,O2,,53
+deflated,2023-04-11,Yingge,t,True,,0.03948282159715107,138
+deflated,2023-04-11,Yingge,bootstrap_t,True,,0.03948282159715107,138
+deflated,2023-04-11,Yingge,hall,True,,0.03948282159715107,138
+deflated,2023-04-11,Yingge,chebyshev,True,,0.03948282159715107,138
+deflated,2023-04-11,Nangang,t,False,O3,,168
+deflated,2023-04-11,Nangang,bootstrap_t,False,O3,,168
+deflated,2023-04-11,Nangang,hall,False,O3,,168
+deflated,2023-04-11,Nangang,chebyshev,False,O3,,168
+deflated,2023-04-11,Daan Forest Park,t,False,O4,,235
+deflated,2023-04-11,Daan Forest Park,bootstrap_t,False,O4,,235
+deflated,2023-04-11,Daan Forest Park,hall,False,O4,,235
+deflated,2023-04-11,Daan Forest Park,chebyshev,False,O4,,235
+deflated,2023-04-11,Pingtung,t,True,,-0.03965702027832393,179
+deflated,2023-04-11,Pingtung,bootstrap_t,True,,-0.03965702027832393,179
+deflated,2023-04-11,Pingtung,hall,True,,-0.03965702027832393,179
+deflated,2023-04-11,Pingtung,chebyshev,True,,-0.03965702027832393,179
+deflated,2023-04-11,Tainan,t,False,O2,,82
+deflated,2023-04-11,Tainan,bootstrap_t,False,O2,,82
+deflated,2023-04-11,Tainan,hall,False,O2,,82
+deflated,2023-04-11,Tainan,chebyshev,False,O2,,82
+deflated,2023-04-11,Taipei,t,False,O2,,150
+deflated,2023-04-11,Taipei,bootstrap_t,False,O2,,150
+deflated,2023-04-11,Taipei,hall,False,O2,,150
+deflated,2023-04-11,Taipei,chebyshev,False,O2,,150
+deflated,2023-04-11,Central Park,t,False,O2,,38
+deflated,2023-04-11,Central Park,bootstrap_t,False,O2,,38
+deflated,2023-04-11,Central Park,hall,False,O2,,38
+deflated,2023-04-11,Central Park,chebyshev,False,O2,,38
+deflated,2023-04-11,Songshan,t,False,O2,,135
+deflated,2023-04-11,Songshan,bootstrap_t,False,O2,,135
+deflated,2023-04-11,Songshan,hall,False,O2,,135
+deflated,2023-04-11,Songshan,chebyshev,False,O2,,135
+deflated,2023-04-11,Yilan,t,False,O2,,108
+deflated,2023-04-11,Yilan,bootstrap_t,False,O2,,108
+deflated,2023-04-11,Yilan,hall,False,O2,,108
+deflated,2023-04-11,Yilan,chebyshev,False,O2,,108
+deflated,2023-04-11,Gangshan,t,False,O2,,59
+deflated,2023-04-11,Gangshan,bootstrap_t,False,O2,,59
+deflated,2023-04-11,Gangshan,hall,False,O2,,59
+deflated,2023-04-11,Gangshan,chebyshev,False,O2,,59
+deflated,2023-04-11,Taitung,t,False,O2,,28
+deflated,2023-04-11,Taitung,bootstrap_t,False,O2,,28
+deflated,2023-04-11,Taitung,hall,False,O2,,28
+deflated,2023-04-11,Taitung,chebyshev,False,O2,,28
+deflated,2023-04-11,Chiayi,t,False,O2,,37
+deflated,2023-04-11,Chiayi,bootstrap_t,False,O2,,37
+deflated,2023-04-11,Chiayi,hall,False,O2,,37
+deflated,2023-04-11,Chiayi,chebyshev,False,O2,,37
+deflated,2023-04-11,Hualien,t,False,O2,,24
+deflated,2023-04-11,Hualien,bootstrap_t,False,O2,,24
+deflated,2023-04-11,Hualien,hall,False,O2,,24
+deflated,2023-04-11,Hualien,chebyshev,False,O2,,24
+deflated,2023-04-11,Yunlin,t,False,O2,,28
+deflated,2023-04-11,Yunlin,bootstrap_t,False,O2,,28
+deflated,2023-04-11,Yunlin,hall,False,O2,,28
+deflated,2023-04-11,Yunlin,chebyshev,False,O2,,28
+deflated,2023-04-11,Changhua,t,False,O2,,22
+deflated,2023-04-11,Changhua,bootstrap_t,False,O2,,22
+deflated,2023-04-11,Changhua,hall,False,O2,,22
+deflated,2023-04-11,Changhua,chebyshev,False,O2,,22
+deflated,2023-04-11,Miaoli,t,False,O2,,4
+deflated,2023-04-11,Miaoli,bootstrap_t,False,O2,,4
+deflated,2023-04-11,Miaoli,hall,False,O2,,4
+deflated,2023-04-11,Miaoli,chebyshev,False,O2,,4
+deflated,2023-04-11,Keelung,t,False,O2,,10
+deflated,2023-04-11,Keelung,bootstrap_t,False,O2,,10
+deflated,2023-04-11,Keelung,hall,False,O2,,10
+deflated,2023-04-11,Keelung,chebyshev,False,O2,,10

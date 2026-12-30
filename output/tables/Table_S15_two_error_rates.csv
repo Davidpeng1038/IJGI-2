@@ -1,0 +1,8 @@
+﻿Rule,Nominal: miscal./released,"Per audit, % (95% interval)","Per release, % (95% interval)",Deflated: miscal./released,"Per audit, % (95% interval) ","Per release, % (95% interval) "
+"Release all, uncalibrated",62/119,52.1 (38.3–65.3),52.1 (38.3–65.3),75/119,63.0 (50.4–74.8),63.0 (50.4–74.8)
+Release all after 30-label calibration,50/117,42.0 (32.2–51.7),42.7 (32.5–52.7),38/117,31.9 (24.0–40.3),32.5 (24.6–40.7)
+Single-round probe (30 + 10 labels),44/105,37.0 (26.9–47.1),41.9 (31.1–52.7),32/108,26.9 (18.3–35.8),29.6 (20.8–38.4)
+One round with DMVA-sized V and sampling margin,21/53,17.6 (9.6–26.2),39.6 (30.4–46.9),19/55,16.0 (9.1–23.5),34.5 (23.9–46.0)
+"Several rounds, bias gate only",22/54,18.5 (10.0–27.6),40.7 (31.1–48.5),20/56,16.8 (10.0–24.2),35.7 (26.3–46.4)
+"DMVA (bias, Q and S gates)",15/29,12.6 (5.1–21.0),51.7 (40.0–62.5),9/33,7.6 (2.8–12.9),27.3 (17.2–37.1)
+Always Observe,0/0,0,–,0/0,0,–

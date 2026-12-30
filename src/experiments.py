@@ -1,4 +1,4 @@
-"""Real-data experiments behind Tables 6-10 and Figures 2-5."""
+"""Real-data experiments behind Tables 6-9 and S18 and Figures 2-5."""
 import numpy as np, pandas as pd
 from .config import *
 from .models import frame, vector
