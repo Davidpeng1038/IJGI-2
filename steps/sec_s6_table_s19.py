@@ -1,4 +1,4 @@
-"""Section S6.3, Table S19: release decisions by level of clustering (from output/spatial, written by run_spatial.py)."""
+"""Section S6.3, Table S19: release decisions by level of clustering (from output/spatial, written by analyses/run_spatial.py)."""
 import pandas as pd
 from src.config import *
 from src.io import save_table, DASH

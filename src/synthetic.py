@@ -4,7 +4,7 @@ from scipy.stats import norm, t as tdist
 from .config import *
 from .audit import stage_b, check, m_min, GUARDS
 
-FAULTS = ("late", "record", "address", "sealed", "size", "se", "probe")
+FAULTS = ("late", "record", "address", "sealed", "probe_sealed", "size", "se", "probe")
 
 def random_case(rng, fault=None):
     mmin = rng.uniform(20, 60); rho = rng.uniform(0, .6); nv = int(mmin * rng.uniform(1.7, 2.4)) + 4
@@ -21,6 +21,7 @@ def random_case(rng, fault=None):
     if fault == "record": V[j][:m] = (P if j == 0 else V[j-1])[:m]
     if fault == "address": addr[V[j][:m]] = addr[(P if j == 0 else V[j-1])[:m]]
     if fault == "sealed": E = E.copy(); E[:m] = V[j][:m]           # wrong role table: V records also sealed
+    if fault == "probe_sealed": E = np.r_[P[:m], E]                  # wrong role table: P records also sealed
     if fault == "size": V[j] = V[j][:max(2, int(mmin*.5))]
     if fault == "se": p[V[j]] = y[V[j]] * 1.02
     if fault == "probe": P = P[:rng.integers(3, N_PROBE)]
@@ -37,17 +38,18 @@ def run_one(rng, fault, off=()):
 
 def invariants(n=20_000, n_off=4_000):
     rng = np.random.default_rng(SEED); rows = []
-    k = dict(Release=0, Observe=0); viol = 0; by = {}
+    k = dict(Release=0, Observe=0); viol = core = 0; by = {}
     for i in range(n):
         f = None if rng.random() < .5 else str(rng.choice(FAULTS)); r, b = run_one(rng, f)
-        k[r["decision"]] += 1; viol += bool(b); by[f or "none"] = by.get(f or "none", 0) + (r["decision"] == "Release")
-    rows.append(("None (complete program)", n, k["Release"], k["Observe"], viol))
-    for off in [(g,) for g in GUARDS] + [("record", "address")]:
-        k = dict(Release=0, Observe=0); viol = 0
+        k[r["decision"]] += 1; viol += bool(b); core += any(not s.startswith("(vi)") for s in b); by[f or "none"] = by.get(f or "none", 0) + (r["decision"] == "Release")
+    rows.append(("None (complete program)", n, k["Release"], k["Observe"], viol, core))
+    FAULT = dict(roles="probe_sealed")                                 # fault injected to test a safeguard; otherwise the one of the same name
+    for off in [(g,) for g in GUARDS] + [("roles", "record"), ("roles", "address"), ("roles", "sealed"), ("roles", "record", "address")]:
+        k = dict(Release=0, Observe=0); viol = core = 0
         for i in range(n_off):
-            r, b = run_one(rng, "record" if len(off) == 2 else off[0], off); k[r["decision"]] += 1; viol += bool(b)
-        rows.append((" + ".join(off), n_off, k["Release"], k["Observe"], viol))
-    return pd.DataFrame(rows, columns=["safeguard_disabled", "inputs", "release", "observe", "inputs_with_violation"])
+            r, b = run_one(rng, FAULT.get(off[0], off[0]) if len(off) == 1 else off[1], off); k[r["decision"]] += 1; viol += bool(b); core += any(not s.startswith("(vi)") for s in b)
+        rows.append((" + ".join(off), n_off, k["Release"], k["Observe"], viol, core))
+    return pd.DataFrame(rows, columns=["safeguard_disabled", "inputs", "release", "observe", "inputs_with_violation", "inputs_violating_i_to_v"])
 
 def false_release(rng, reps=100_000, rounds=3, k=100, sigma=.245, normal=False, drift=0., bound=0., within=None, project=None, heavy=False,
                   exceed=None, alpha=ALPHA, tau=TAU, chunk=10_000):

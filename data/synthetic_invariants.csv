@@ -1,10 +1,14 @@
-safeguard_disabled,inputs,release,observe,inputs_with_violation
-None (complete program),20000,11449,8551,0
-probe,4000,3145,855,3145
-late,4000,3191,809,1048
-size,4000,3112,888,797
-record,4000,1975,2025,0
-address,4000,3184,816,1055
-sealed,4000,3127,873,1880
-se,4000,4000,0,4000
-record + address,4000,3158,842,1506
+safeguard_disabled,inputs,release,observe,inputs_with_violation,inputs_violating_i_to_v
+None (complete program),20000,9053,10947,0,0
+roles,4000,3202,798,4000,4000
+probe,4000,3101,899,3101,3101
+late,4000,3163,837,1007,1007
+size,4000,3093,907,850,850
+record,4000,0,4000,0,0
+address,4000,0,4000,0,0
+sealed,4000,0,4000,0,0
+se,4000,4000,0,4000,4000
+roles + record,4000,1973,2027,4000,0
+roles + address,4000,3168,832,4000,1099
+roles + sealed,4000,3156,844,4000,1920
+roles + record + address,4000,3133,867,4000,1505

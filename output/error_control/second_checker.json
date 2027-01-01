@@ -2,13 +2,15 @@
  "random_inputs": {
   "inputs": 20000,
   "violations": 0,
-  "release": 11371,
-  "interference_tests": 5868,
+  "release": 9179,
+  "interference_tests": 5450,
   "interference_failures": 0,
-  "smallest_margin": 9.484494910005914e-07,
-  "broken_precondition_inputs": 2000,
-  "sealed_price_read": 2000,
-  "warnings": 0,
+  "smallest_margin": 3.5918885336050366e-06,
+  "role_conflict_inputs": 2000,
+  "role_conflict_returned_O5": 2000,
+  "role_conflict_price_read": 0,
+  "without_check_sealed_price_read": 2000,
+  "without_check_warnings": 0,
   "first_violations": []
  },
  "simulations": {

@@ -4,7 +4,7 @@ from functools import lru_cache
 from scipy.stats import t as tdist, norm, rankdata
 from .config import *
 
-GUARDS = ("probe", "late", "size", "record", "address", "sealed", "se")
+GUARDS = ("roles", "probe", "late", "size", "record", "address", "sealed", "se")
 
 @lru_cache(None)
 def tq(p, df): return float(tdist.ppf(p, df))
@@ -29,6 +29,15 @@ def m_min(d, sigma, delta=DELTA, alpha=ALPHA, rounds=J, eta=ETA, tau=TAU):
 def factor(method, b, shrink):
     return 1.0 if method == "none" else 1 + b if method == "level" else 1 + shrink * b
 
+def role_conflict(case):
+    """Step B1: True if any two of P, V_1..V_J and E share a record or an address. Uses identifiers and addresses only; reads no price."""
+    rec, adr = set(), set()
+    for idx in (case["P"], *case["V"], case["E"]):
+        r, a = set(idx.tolist()), set(case["addr"][idx].tolist())
+        if r & rec or a & adr: return True
+        rec |= r; adr |= a
+    return False
+
 def round_stats(y, p, addr, rho, q_level):
     e = p/y - 1; ke = keff(addr, rho)
     s = e.std(ddof=1) if len(e) > 1 else 0.0
@@ -51,6 +60,9 @@ def stage_b(case, d, mmin, method="level", shrink=1.0, rho=0.0, tau=TAU, alpha=A
     def done(decision, code, model, info=None):
         log.append(("decision", decision, code, model, info)); return dict(decision=decision, code=code, rounds=tested, model=model, log=log)
     log.append(("rules", dict(mmin=mmin, d=d, tau=tau, alpha=alpha, rounds=rounds, rho=rho, gates=gates)))
+    if "roles" not in off:                                                                    # B1: roles first, before any label is read
+        conflict = role_conflict(case); log.append(("roles", "conflict" if conflict else "disjoint"))
+        if conflict: return done("Observe", "O5", "source")
     if mmin is None or d >= tau: return done("Observe", "O1", "source")
     if len(P) < N_PROBE and "probe" not in off: return done("Observe", "O2", "source")
     C = P; yc = read("P", P); used_rec = set(P.tolist()); used_addr = set(addr[P].tolist())
@@ -93,6 +105,10 @@ def check(case, log):
     reads = [(i, x[1], x[2]) for i, x in enumerate(log) if x[0] == "read"]
     vs = [(i, r, ix) for i, r, ix in reads if r.startswith("V")]
     if len(vs) > rules["rounds"]: bad.append("(i) more than J rounds")
+    sets = [(set(ix.tolist()), {addr[n] for n in ix.tolist()}) for ix in (case["P"], *case["V"], case["E"])]
+    clash = any(sets[a][0] & sets[b][0] or sets[a][1] & sets[b][1] for a in range(len(sets)) for b in range(a))
+    if clash and (code != "O5" or any(i < dec for i, _, _ in reads)): bad.append("(vi) roles overlap, but the audit went on")
+    if code == "O5" and not clash: bad.append("(vi) O5 although the roles are disjoint")
     E = set(case["E"].tolist())
     if any(i < dec and (r == "E" or E & set(ix.tolist())) for i, r, ix in reads): bad.append("(ii) sealed label read before the decision")
     seen = set()

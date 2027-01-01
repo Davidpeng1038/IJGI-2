@@ -1,0 +1,462 @@
+=== checks.check_roles
+                            audits  role_tables  records_P_V  addresses_P_V  records_V_V  addresses_V_V  records_P_E  addresses_P_E  records_V_E  addresses_V_E
+          Audits, default schedule          130            0              0            0              0            0              0            0              0
+Audits, probe ends 60 days earlier          130            0              0            0              0            0              0            0              0
+  Audits, random probes (20 draws)         2600            0              0            0              0            0              0            0              0
+         Audits, six months of use          130            0              0            0              0            0              0            0              0
+         Stage A, default schedule          130            0              0            0              0            0              0            0              0
+        Stage A, six months of use          182            0              0            0              0            0              0            0              0
+PASSED
+
+=== src.models outer_reference
+models: all predictions cached
+
+=== src.models inner12_nominal_2018-04-11
+models: all predictions cached
+
+=== src.models inner12_nominal_2019-04-11
+models: all predictions cached
+
+=== src.models inner12_nominal_2020-04-11
+models: all predictions cached
+
+=== analyses.run_spatial
+   price rule                                 variant  unit_dates  released  miscalibrated  share_pct  NB2  lost  gained  median_se_ratio  median_clusters  median_labels  tested
+ nominal bias Address, Equation (3) (as in the paper)         119        54             22      40.74  -12     0       0              NaN              NaN          131.0      57
+ nominal bias                 Address, cluster-robust         119        54             22      40.74  -12     0       0             0.99            115.0          131.0      57
+ nominal bias              100 m grid, cluster-robust         119        53             22      41.51  -13     1       0             1.16             90.0          131.0      57
+ nominal bias              250 m grid, cluster-robust         119        52             21      40.38  -11     2       0             1.26             71.0          131.0      57
+ nominal bias              500 m grid, cluster-robust         119        51             21      41.18  -12     3       0             1.40             41.0          131.0      57
+ nominal bias      100 m grid, cluster-robust + roles         119        48             19      39.58   -9     6       0             1.14             96.0          134.5      52
+ nominal bias      250 m grid, cluster-robust + roles         119        41             17      41.46  -10    13       0             1.21             71.0          140.0      44
+ nominal dmva Address, Equation (3) (as in the paper)         119        29             15      51.72  -16     0       0              NaN              NaN          131.0      57
+ nominal dmva                 Address, cluster-robust         119        29             15      51.72  -16     0       0             0.99            115.0          131.0      57
+ nominal dmva              100 m grid, cluster-robust         119        29             15      51.72  -16     0       0             1.16             90.0          131.0      57
+ nominal dmva              250 m grid, cluster-robust         119        28             15      53.57  -17     1       0             1.26             71.0          131.0      57
+ nominal dmva              500 m grid, cluster-robust         119        29             15      51.72  -16     0       0             1.40             41.0          131.0      57
+ nominal dmva      100 m grid, cluster-robust + roles         119        22             11      50.00  -11    12       5             1.14             96.0          134.5      52
+ nominal dmva      250 m grid, cluster-robust + roles         119        16              9      56.25  -11    14       1             1.21             71.0          140.0      44
+deflated bias Address, Equation (3) (as in the paper)         119        56             20      35.71   -4     0       0              NaN              NaN          143.0      59
+deflated bias                 Address, cluster-robust         119        56             20      35.71   -4     0       0             1.00            123.0          143.0      59
+deflated bias              100 m grid, cluster-robust         119        55             19      34.55   -2     1       0             1.19             95.0          143.0      59
+deflated bias              250 m grid, cluster-robust         119        55             19      34.55   -2     1       0             1.28             70.0          143.0      59
+deflated bias              500 m grid, cluster-robust         119        54             18      33.33    0     2       0             1.46             40.0          143.0      59
+deflated bias      100 m grid, cluster-robust + roles         119        48             15      31.25    3     8       0             1.14            100.0          144.0      51
+deflated bias      250 m grid, cluster-robust + roles         119        36             12      33.33    0    20       0             1.23             73.0          144.5      44
+deflated dmva Address, Equation (3) (as in the paper)         119        33              9      27.27    6     0       0              NaN              NaN          143.0      59
+deflated dmva                 Address, cluster-robust         119        33              9      27.27    6     0       0             1.00            123.0          143.0      59
+deflated dmva              100 m grid, cluster-robust         119        32              9      28.12    5     1       0             1.19             95.0          143.0      59
+deflated dmva              250 m grid, cluster-robust         119        31              9      29.03    4     2       0             1.28             70.0          143.0      59
+deflated dmva              500 m grid, cluster-robust         119        31              9      29.03    4     2       0             1.46             40.0          143.0      59
+deflated dmva      100 m grid, cluster-robust + roles         119        24              7      29.17    3    12       3             1.14            100.0          144.0      51
+deflated dmva      250 m grid, cluster-robust + roles         119        18              7      38.89   -3    16       1             1.23             73.0          144.5      44
+sales within 10 km of two or more hubs: 68.7%
+   price                 drift  covariate  units  spearman     p  partial_given_labels  p_partial
+ nominal absolute (Equation 6) nearest_km     23     0.363 0.086                 0.354      0.097
+ nominal absolute (Equation 6)    overlap     23    -0.499 0.017                -0.514      0.012
+ nominal absolute (Equation 6)      moran     23     0.016 0.945                 0.129      0.552
+ nominal absolute (Equation 6) log_labels     23    -0.099 0.655                   NaN        NaN
+ nominal                signed nearest_km     23    -0.286 0.186                -0.427      0.043
+ nominal                signed    overlap     23     0.344 0.110                 0.538      0.008
+ nominal                signed      moran     23    -0.272 0.202                -0.135      0.546
+ nominal                signed log_labels     23    -0.250 0.250                   NaN        NaN
+deflated absolute (Equation 6) nearest_km     23     0.331 0.124                 0.213      0.330
+deflated absolute (Equation 6)    overlap     23    -0.517 0.013                -0.411      0.054
+deflated absolute (Equation 6)      moran     23    -0.306 0.151                -0.041      0.856
+deflated absolute (Equation 6) log_labels     23    -0.393 0.067                   NaN        NaN
+deflated                signed nearest_km     23    -0.222 0.309                -0.363      0.090
+deflated                signed    overlap     23     0.305 0.155                 0.503      0.019
+deflated                signed      moran     23    -0.294 0.175                -0.156      0.473
+deflated                signed log_labels     23    -0.266 0.224                   NaN        NaN
+   price  km_from  km_to  pairs  correlation  p_one_sided
+ nominal      0.0   20.0     34        0.141        0.028
+ nominal     20.0   50.0     40       -0.057        0.530
+ nominal     50.0  100.0     44       -0.139        0.877
+ nominal    100.0  500.0    207       -0.061        0.729
+ nominal      NaN    NaN    117        0.216          NaN
+deflated      0.0   20.0     34        0.224        0.007
+deflated     20.0   50.0     40        0.026        0.177
+deflated     50.0  100.0     44       -0.232        0.981
+deflated    100.0  500.0    207       -0.075        0.844
+deflated      NaN    NaN    117        0.347          NaN
+rows without km: share of the variance of signed drift explained by the cut-off date
+
+=== analyses.run_spatial --short
+   index       hub                                 variant     d decision code     k     G      b    se     U    Q    S
+regional   Songzhu Address, Equation (3) (as in the paper) 0.153  Release      554.0   NaN -0.014 0.010 0.183 True True
+regional   Songzhu                 Address, cluster-robust 0.153  Release      554.0 427.0 -0.014 0.010 0.183 True True
+regional   Songzhu              100 m grid, cluster-robust 0.153  Release      554.0 310.0 -0.014 0.012 0.186 True True
+regional   Songzhu              250 m grid, cluster-robust 0.153  Release      554.0 177.0 -0.014 0.014 0.191 True True
+regional   Songzhu              500 m grid, cluster-robust 0.153  Release      554.0  82.0 -0.014 0.017 0.195 True True
+regional   Songzhu      100 m grid, cluster-robust + roles 0.153  Release      546.0 314.0 -0.004 0.011 0.176 True True
+regional   Songzhu      250 m grid, cluster-robust + roles 0.153  Release      548.0 166.0 -0.020 0.013 0.195 True True
+regional Kaohsiung Address, Equation (3) (as in the paper) 0.153  Release      472.0   NaN -0.006 0.014 0.183 True True
+regional Kaohsiung                 Address, cluster-robust 0.153  Release      472.0 428.0 -0.006 0.014 0.182 True True
+regional Kaohsiung              100 m grid, cluster-robust 0.153  Release      472.0 310.0 -0.006 0.015 0.184 True True
+regional Kaohsiung              250 m grid, cluster-robust 0.153  Release      472.0 172.0 -0.006 0.018 0.188 True True
+regional Kaohsiung              500 m grid, cluster-robust 0.153  Release      472.0  74.0 -0.006 0.023 0.196 True True
+regional Kaohsiung      100 m grid, cluster-robust + roles 0.153  Release      468.0 312.0 -0.010 0.015 0.187 True True
+regional Kaohsiung      250 m grid, cluster-robust + roles 0.153  Release      477.0 165.0 -0.009 0.018 0.191 True True
+
+=== steps.sec_s6_table_s19
+  table: Table_S19_clustering
+
+=== checks.check_A3_and_monitoring
+81 unit-dates; right-skewed: 81; median skewness 3.7
+nominal false-release rate per round: 0.0167
+                  mean  median     max
+k30_plus_tau    0.0645  0.0572  0.1671
+k30_minus_tau   0.0029  0.0020  0.0135
+k100_plus_tau   0.0529  0.0496  0.1308
+k100_minus_tau  0.0044  0.0039  0.0138
+k300_plus_tau   0.0390  0.0350  0.1250
+k300_minus_tau  0.0067  0.0062  0.0148
+share of unit-dates above the nominal rate:
+k30_plus_tau      1.0
+k30_minus_tau     0.0
+k100_plus_tau     1.0
+k100_minus_tau    0.0
+k300_plus_tau     1.0
+k300_minus_tau    0.0
+
+monitoring: probability of any suspension when the bias is exactly at the tolerance
+  normal quantile, bias +0.20: 0.0532 (nominal 0.05)
+  normal quantile, bias -0.20: 0.0527 (nominal 0.05)
+  t quantile, bias +0.20: 0.0251 (nominal 0.05)
+  t quantile, bias -0.20: 0.0249 (nominal 0.05)
+
+=== analyses.run_error_control
+=== S15
+  table: Table_S15_two_error_rates
+=== S16
+  table: Table_S16_exceedance
+                                      Bound        Unit-dates Exceeded Rate (95% interval) Excess beyond 1.645 standard errors
+            90th percentile, nominal prices        April 2019    12/25  48.0% (27.8–68.7%)                                   3
+            90th percentile, nominal prices        April 2020    13/24  54.2% (32.8–74.4%)                                   8
+            90th percentile, nominal prices        April 2021    10/24  41.7% (22.1–63.4%)                                   5
+            90th percentile, nominal prices        April 2022     2/24    8.3% (1.0–27.0%)                                   0
+            90th percentile, nominal prices        April 2023     1/20    5.0% (0.1–24.9%)                                   0
+            90th percentile, nominal prices All cut-off dates   38/117  32.5% (24.1–41.8%)                                  16
+           90th percentile, deflated prices        April 2019     6/25   24.0% (9.4–45.1%)                                   1
+           90th percentile, deflated prices        April 2020     9/24  37.5% (18.8–59.4%)                                   5
+           90th percentile, deflated prices        April 2021     5/24   20.8% (7.1–42.2%)                                   0
+           90th percentile, deflated prices        April 2022     2/24    8.3% (1.0–27.0%)                                   0
+           90th percentile, deflated prices        April 2023     1/20    5.0% (0.1–24.9%)                                   0
+           90th percentile, deflated prices All cut-off dates   23/117  19.7% (12.9–28.0%)                                   6
+Six months of use, regional index (primary)               All    6/113    5.3% (2.0–11.2%)                                   –
+Six months of use, regional index (primary)         *d* < *τ*     3/33    9.1% (1.9–24.3%)                                   –
+Six months of use, regional index (primary)         *d* ≥ *τ*     3/80    3.8% (0.8–10.6%)                                   –
+          Six months of use, national index               All    3/113     2.7% (0.6–7.6%)                                   –
+          Six months of use, national index         *d* < *τ*     3/36    8.3% (1.8–22.5%)                                   –
+          Six months of use, national index         *d* ≥ *τ*     0/77     0.0% (0.0–4.7%)                                   –
+       Six months of use, no index updating               All    7/113    6.2% (2.5–12.3%)                                   –
+       Six months of use, no index updating         *d* < *τ*     2/27    7.4% (0.9–24.3%)                                   –
+       Six months of use, no index updating         *d* ≥ *τ*     5/86    5.8% (1.9–13.0%)                                   –
+=== S17
+nominal 81 unit-dates; multiple of the t quantile needed with 100 labels: median 1.28, largest 1.84
+deflated 81 unit-dates; multiple of the t quantile needed with 100 labels: median 1.30, largest 1.85
+   price       bound  unit_dates  one_round_k100  one_round_k300  three_rounds_k100  three_rounds_k300  passed_k100  passed_k300  max_one_round_k100  max_one_round_k300
+ nominal           t          81          0.0522          0.0392             0.1468             0.1123       0.7150       0.9369              0.1325              0.1252
+ nominal bootstrap_t          81          0.0394          0.0284             0.1125             0.0823       0.6024       0.8680              0.1048              0.1110
+ nominal        hall          81          0.0382          0.0274             0.1091             0.0795       0.5715       0.8388              0.1022              0.1112
+ nominal   chebyshev          81          0.0000          0.0000             0.0000             0.0000       0.0207       0.1619              0.0005              0.0000
+deflated           t          81          0.0549          0.0405             0.1541             0.1154       0.7154       0.9342              0.1360              0.1898
+deflated bootstrap_t          81          0.0419          0.0295             0.1193             0.0849       0.5997       0.8600              0.1072              0.1727
+deflated        hall          81          0.0406          0.0284             0.1158             0.0818       0.5690       0.8316              0.1050              0.1708
+deflated   chebyshev          81          0.0000          0.0000             0.0000             0.0000       0.0240       0.1661              0.0002              0.0000
+nominal t released 29 lost 0 gained 0
+deflated t released 33 lost 0 gained 0
+nominal bootstrap_t released 29 lost 0 gained 0
+deflated bootstrap_t released 33 lost 0 gained 0
+nominal hall released 29 lost 0 gained 0
+deflated hall released 32 lost 1 gained 0
+nominal chebyshev released 23 lost 6 gained 0
+deflated chebyshev released 24 lost 9 gained 0
+  table: Table_S17_tail_calibration
+*t* quantile (as specified)  5.2%  3.9% 14.7% 11.2% 71.5% 93.7% 29 (15) 33 (9)
+              Bootstrap-*t*  3.9%  2.8% 11.2%  8.2% 60.2% 86.8% 29 (15) 33 (9)
+      Hall’s transformation  3.8%  2.7% 10.9%  7.9% 57.2% 83.9% 29 (15) 32 (9)
+           Chebyshev factor <0.1% <0.1% <0.1% <0.1%  2.1% 16.2% 23 (14) 24 (9)
+               Nominal rate  1.7%  1.7%  5.0%  5.0%     –     –       –      –
+=== short
+      hub  labels     d       bound   mean    se     U  release
+  Songzhu     554 0.153           t -0.014 0.010 0.183     True
+  Songzhu     554 0.153 bootstrap_t -0.014 0.010 0.183     True
+  Songzhu     554 0.153        hall -0.014 0.010 0.183     True
+  Songzhu     554 0.153   chebyshev -0.014 0.010 0.183     True
+Kaohsiung     472 0.153           t -0.006 0.014 0.183     True
+Kaohsiung     472 0.153 bootstrap_t -0.006 0.014 0.183     True
+Kaohsiung     472 0.153        hall -0.006 0.014 0.183     True
+Kaohsiung     472 0.153   chebyshev -0.006 0.014 0.210    False
+
+=== analyses.run_spatial_calibration
+Songzhu 8431
+Taoyuan 9724
+Fu Jen University 4541
+Hsinchu 5882
+Banqiao 4056
+Wenxin Forest Park 3682
+Zuoying 4879
+Kaohsiung 5003
+Taichung 1572
+Yingge 1188
+Nangang 987
+Daan Forest Park 1128
+Pingtung 1462
+Tainan 1954
+Taipei 831
+Central Park 636
+Songshan 762
+Yilan 867
+Gangshan 764
+Taitung 279
+Chiayi 219
+Hualien 235
+Yunlin 302
+Changhua 113
+Miaoli 240
+Keelung 71
+                      before  after   n  reduction
+design labels method                              
+before 30     gp       0.310  0.211  26     31.939
+              idw      0.310  0.203  26     34.490
+              level    0.310  0.219  26     29.313
+leak   30     gp       0.331  0.189  26     42.890
+              idw      0.331  0.188  26     43.002
+              level    0.331  0.195  26     41.145
+random 10     gp       0.310  0.200  26     35.407
+              idw      0.310  0.197  26     36.247
+              level    0.310  0.205  26     33.951
+       30     gp       0.310  0.186  26     40.153
+              idw      0.310  0.177  26     42.832
+              level    0.310  0.197  26     36.417
+       100    gp       0.293  0.165  24     43.826
+              idw      0.293  0.157  24     46.631
+              level    0.293  0.191  24     34.937
+  table: Table_S7_spatial_calibration
+
+=== analyses.run_text_values
+3.3    largest understatement of SE by Equation (3), % of the correct value: 5.27
+3.7    hubs with corrected coordinates: Pingtung, Tainan, Yilan, Taitung, Hualien, Keelung
+3.7    sales in the 18 shared areas: 190164
+3.7    sales in the 8 added units: 108929
+3.7    sales per unit, range: 298 to 46343
+3.8    share of sales not assigned to the nearest hub, %: 5.03
+3.8    share assigned to the second-nearest hub, %: 4.88
+3.7    sales and units without the coordinate corrections: 285441 sales, 21 units
+4.1    real-data audits checked, violations: [3640, 0]
+4.2    d90 range (all, nominal, deflated): [(np.float64(0.15), np.float64(0.388)), (np.float64(0.15), np.float64(0.388)), (np.float64(0.174), np.float64(0.329))]
+4.2    source units in Stage A by cut-off: {'2019-04-11': {'min': 11, 'max': 12}, '2020-04-11': {'min': 12, 'max': 13}, '2021-04-11': {'min': 18, 'max': 19}, '2022-04-11': {'min': 24, 'max': 25}, '2023-04-11': {'min': 23, 'max': 24}}
+4.2    d_pred undefined (of 260); smallest and largest value: (142, np.float64(0.227), np.float64(0.506))
+4.2    audits with d90 < 0.20: 21
+4.3    nominal: d90 exceeded: 38/117 = 32.5% (24.1 to 41.8)
+4.3    nominal: d90 exceeded by cut-off: {'2019-04-11': 12, '2020-04-11': 13, '2021-04-11': 10, '2022-04-11': 2, '2023-04-11': 1}
+4.3    nominal: d_pred exceeded: 5/49 = 10.2% (3.4 to 22.2)
+4.3    nominal: smallest d_pred at these unit-dates: 0.295
+4.3    deflated: d90 exceeded: 23/117 = 19.7% (12.9 to 28.0)
+4.3    deflated: d90 exceeded by cut-off: {'2019-04-11': 6, '2020-04-11': 9, '2021-04-11': 5, '2022-04-11': 2, '2023-04-11': 1}
+4.3    deflated: d_pred exceeded: 2/49 = 4.1% (0.5 to 14.0)
+4.3    deflated: smallest d_pred at these unit-dates: 0.271
+4.4    nominal: NB(2) of DMVA minus probe: 11 (-25 to 46)
+4.4    nominal: labels, DMVA / probe: 4.55
+4.4    nominal: miscalibrated share, DMVA minus bias gate only (pp): [11.0, 0.9, 23.1]
+4.4    deflated: NB(2) of DMVA minus probe: -6 (-31 to 19)
+4.4    deflated: labels, DMVA / probe: 4.33
+4.4    deflated: miscalibrated share, DMVA minus bias gate only (pp): [-8.4, -17.5, -2.1]
+4.5    primary: bound exceeded: 6/113 = 5.3% (2.0 to 11.2)
+4.5    95th percentile of drift, fewer than 100 eligible labels (n = 37): 0.227
+4.5    95th percentile of drift, at least 100 eligible labels (n = 76): 0.188
+4.5    settings with releases (of 18) and largest number: (5, 3)
+4.5    releases: [['regional', 200, 0.2, '2020-04-11', 'Taoyuan', 458.0, 0.196, -0.065], ['regional', 200, 0.2, '2020-04-11', 'Zuoying', 209.0, 0.168, -0.038], ['regional', 100, 0.2, '2021-04-11', 'Songzhu', 554.0, 0.183, -0.152], ['regional', 200, 0.2, '2021-04-11', 'Songzhu', 272.0, 0.181, -0.152], ['regional', 50, 0.2, '2021-04-11', 'Kaohsiung', 532.0, 0.178, -0.067], ['regional', 100, 0.2, '2021-04-11', 'Kaohsiung', 472.0, 0.183, -0.067], ['national', 200, 0.2, '2021-04-11', 'Songzhu', 276.0, 0.18, -0.184], ['none', 200, 0.2, '2021-04-11', 'Songzhu', 383.0, 0.188, -0.22]]
+4.5    active markets, regional: bound exceeded: 3/76 = 3.9% (0.8 to 11.1)
+4.5    active markets, national: bound exceeded: 1/76 = 1.3% (0.0 to 7.1)
+4.5    active markets, none: bound exceeded: 2/76 = 2.6% (0.3 to 9.2)
+4.6    nominal: miscalibrated share, O3/O4 minus released (pp): -14.9 (-44.4 to 9.1)
+4.6    deflated: miscalibrated share, O3/O4 minus released (pp): -8.9 (-32.8 to 21.2)
+4.6    April 2023, nominal: codes: {'O2': 13, 'Release': 8, 'O3': 3, 'O4': 2}
+4.6    April 2023, nominal: Release: ['Songzhu', 'Fu Jen University', 'Hsinchu', 'Wenxin Forest Park', 'Zuoying', 'Kaohsiung', 'Taichung', 'Pingtung']
+4.6    April 2023, nominal: O2: ['Tainan', 'Taipei', 'Central Park', 'Songshan', 'Yilan', 'Gangshan', 'Taitung', 'Chiayi', 'Hualien', 'Yunlin', 'Changhua', 'Miaoli', 'Keelung']
+4.6    April 2023, nominal: O3: ['Banqiao', 'Yingge', 'Nangang']
+4.6    April 2023, nominal: O4: ['Taoyuan', 'Daan Forest Park']
+4.6    April 2023: released, miscalibrated: (8, 0)
+4.6    one-sided 95% upper limit with no miscalibrated release: 31.2
+4.6    released, miscalibrated by cut-off: {'2019-04-11': (7, 6), '2020-04-11': (4, 4), '2021-04-11': (6, 4), '2022-04-11': (4, 1), '2023-04-11': (8, 0)}
+4.7    Reference run: mean absolute bias, uncalibrated / calibrated, %: (np.float64(26.3), np.float64(19.2))
+4.7    No source sales within 10 km of the hub: mean absolute bias, uncalibrated / calibrated, %: (np.float64(36.6), np.float64(19.6))
+4.7    No business density: mean absolute bias, uncalibrated / calibrated, %: (np.float64(28.2), np.float64(18.3))
+4.7    No city, district or hub identifiers: mean absolute bias, uncalibrated / calibrated, %: (np.float64(45.0), np.float64(18.5))
+4.7    Probe ends 60 days before the cut-off: mean absolute bias, uncalibrated / calibrated, %: (np.float64(26.3), np.float64(20.1))
+4.7    pairs of overlapping units: 27
+4.7    cluster sizes: [8, 5, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+4.7    mean share over random draws, DMVA / probe: (20, np.float64(56.8), np.float64(46.5))
+4.7    bootstrap of clusters: [['nominal', 'cal', 'uncal', 'clusters', -9.4, -24.8, 17.7], ['nominal', 'dmva', 'probe', 'clusters', 9.8, -5.2, 18.4], ['deflated', 'cal', 'uncal', 'clusters', -30.5, -45.5, -11.1], ['deflated', 'dmva', 'probe', 'clusters', -2.4, -10.3, 12.5]]
+4.4    bootstrap of units: [['nominal', 'cal', 'uncal', 'units', -9.4, -26.6, 9.0], ['nominal', 'dmva', 'probe', 'units', 9.8, -6.1, 24.6], ['nominal', 'smallest_check10', 'same number as dmva', 'count of miscalibrated', 14.0, 29.0, nan], ['deflated', 'cal', 'uncal', 'units', -30.5, -45.5, -15.0], ['deflated', 'dmva', 'probe', 'units', -2.4, -13.0, 6.9], ['deflated', 'smallest_check10', 'same number as dmva', 'count of miscalibrated', 15.0, 33.0, nan]]
+4.7    Moran's I of errors in the sealed period, 116 unit-dates: median, range: (np.float64(0.23), np.float64(-0.02), np.float64(0.83))
+4.7    level component of the mean squared error, 119 unit-dates: median, %: 38.5
+
+=== checks.check_independent --real
+{
+ "inputs": 20000,
+ "violations": 0,
+ "release": 9179,
+ "interference_tests": 5450,
+ "interference_failures": 0,
+ "smallest_margin": 3.5918885336050366e-06,
+ "role_conflict_inputs": 2000,
+ "role_conflict_returned_O5": 2000,
+ "role_conflict_price_read": 0,
+ "without_check_sealed_price_read": 2000,
+ "without_check_warnings": 0,
+ "first_violations": []
+}
+{
+ "repetitions": 100000,
+ "agreement_with_equation_2": 100000,
+ "rate_all_rounds": 0.04839,
+ "rate_with_stopping_rule": 0.04008,
+ "exact_rate_1_3_5_rounds": [
+  0.05,
+  0.0492,
+  0.049
+ ],
+ "single_round_repetitions": 10000000,
+ "single_round_rate": 0.0500417,
+ "single_round_interval": [
+  0.0499,
+  0.0502
+ ],
+ "power": {
+  "d=0.00": {
+   "labels_equation_5": 86,
+   "exact_pass_rate": 0.9459,
+   "labels_for_0_95": 88
+  },
+  "d=0.02": {
+   "labels_equation_5": 134,
+   "exact_pass_rate": 0.9473,
+   "labels_for_0_95": 136
+  },
+  "d=0.05": {
+   "labels_equation_5": 342,
+   "exact_pass_rate": 0.9488,
+   "labels_for_0_95": 345
+  }
+ }
+}
+{
+ "audits": 3640,
+ "violations": 0,
+ "decisions_differing_from_published": 0,
+ "interference_tests": 818,
+ "interference_failures": 0,
+ "first_violations": []
+}
+PASSED
+
+=== checks.check_additions
+nominal: stand-alone 18/37, overlapping 20/80, difference 23.6 pp, 95% bootstrap [ 4.6 44.1], permutation p = 0.0255
+  correct/miscalibrated releases (Table 7): {'uncalibrated': (57, 62), 'calibrated': (67, 50), 'probe': (61, 44), 'one_round': (32, 21), 'bias_only': (32, 22), 'dmva': (14, 15), 'observe': (0, 0)}
+  best rule for loss ratio 0.000 to 1.000: calibrated
+  best rule for loss ratio 1.001 to 1.260: probe
+  best rule for loss ratio 1.261 to 1.523: one_round
+  best rule for loss ratio 1.524 to 5.000: observe
+  labels per correct release: DMVA 1674, probe 77
+deflated: stand-alone 13/37, overlapping 10/80, difference 22.6 pp, 95% bootstrap [ 4.5 44.3], permutation p = 0.0071
+  correct/miscalibrated releases (Table 7): {'uncalibrated': (44, 75), 'calibrated': (79, 38), 'probe': (76, 32), 'one_round': (36, 19), 'bias_only': (36, 20), 'dmva': (24, 9), 'observe': (0, 0)}
+  best rule for loss ratio 0.000 to 0.500: calibrated
+  best rule for loss ratio 0.501 to 2.260: probe
+  best rule for loss ratio 2.261 to 2.666: dmva
+  best rule for loss ratio 2.667 to 5.000: observe
+  labels per correct release: DMVA 963, probe 62
+
+=== checks.check_miaoli
+moved by 4.6 km; 623 sales
+models: outer_reference_nominal_2019-04-11: 26 fits in 16 s
+models: outer_reference_nominal_2020-04-11: 26 fits in 22 s
+models: outer_reference_nominal_2021-04-11: 26 fits in 30 s
+models: outer_reference_nominal_2022-04-11: 26 fits in 37 s
+models: outer_reference_nominal_2023-04-11: 26 fits in 40 s
+DMVA decisions changed: 7 of 130
+    cutoff              hub  rel_dmva  rel_dmva_new
+2019-04-11          Hsinchu      True         False
+2020-04-11          Hsinchu     False          True
+2020-04-11 Daan Forest Park     False          True
+2021-04-11          Zuoying      True         False
+2021-04-11        Kaohsiung      True         False
+2021-04-11         Taichung      True         False
+2021-04-11          Nangang      True         False
+recorded DMVA minus probe (pp): [9.8, -6.1, 24.6]
+moved DMVA minus probe (pp): [8.7, -7.4, 26.3]
+
+=== steps.zz_compare
+       item                                                            quantity           R6 reference_run
+       Data                                               Sales after filtering       299093        299093
+       Data                                                           Addresses        38529         38529
+       Data                                                    Repeated records         2216          2216
+    Table 4                              Audits with level calibration (of 260)          142           149
+    Table 4                                Audits with empirical Bayes (of 260)          118           111
+    Table 4                                                     sigma_w minimum         0.21         0.231
+    Table 4                                                     sigma_w maximum         0.38         0.444
+    Table 4                                                       rho_c minimum         0.61         0.735
+    Table 4                                                       rho_c maximum         0.84         0.888
+    Table 5                                        Rate: 3 rounds of 100 labels        0.049         0.049
+    Table 5                            Rate: within-address correlation ignored        0.091         0.090
+    Table 5                              Rate: project correlation 0.05 ignored        0.111         0.111
+    Table 5                         Rate: bound exceeded in all rounds together        0.145         0.145
+    Table 5                                  Rate: bound exceeded independently        0.301         0.311
+Section 4.2                           Default audits returning Observe (of 260)          260           260
+Section 4.2                                  Smallest 90th-percentile statistic         0.15         0.150
+Section 4.2                                   Largest 90th-percentile statistic         0.39         0.388
+  Figure 3a                              p90 absolute change, nominal, 6 months         0.12         0.124
+  Figure 3a                             p90 absolute change, nominal, 30 months         0.29         0.294
+  Figure 3a                             p90 absolute change, deflated, 6 months         0.11         0.121
+  Figure 3a                            p90 absolute change, deflated, 30 months         0.17         0.214
+  Figure 3a                              Mean change at 30 months, nominal (pp)        -17.7         -17.0
+  Figure 3a                             Mean change at 30 months, deflated (pp)         -2.9          -2.3
+    Table 6                                  Nominal, d=0, delta=0.10: released           30            29
+    Table 6                             Nominal, d=0, delta=0.10: miscalibrated           13            15
+    Table 6                              Nominal, d=0, delta=0.10: coverage (%)         22.7          18.7
+    Table 6                                Nominal, d=0, delta=0.10: drift (pp)        -14.8         -16.6
+    Table 6                                 Deflated, d=0, delta=0.10: released           32            33
+    Table 6                            Deflated, d=0, delta=0.10: miscalibrated            8             9
+    Table 6                             Deflated, d=0, delta=0.10: coverage (%)         37.8          31.5
+    Table 6                               Deflated, d=0, delta=0.10: drift (pp)         -3.0          -4.1
+   Figure 4                          Nominal: 90th percentile exceeded (of 117)           40   38 (of 117)
+   Figure 4                         Deflated: 90th percentile exceeded (of 117)           23   23 (of 117)
+   Figure 4                                    Nominal: d_pred exceeded (of 49)            1     5 (of 49)
+   Figure 4                                   Deflated: d_pred exceeded (of 49)            2     2 (of 49)
+    Table 7                                            Nominal share (%): uncal         54.6          52.1
+    Table 7                                              Nominal share (%): cal         42.7          42.7
+    Table 7                                            Nominal share (%): probe         43.4          41.9
+    Table 7                                        Nominal share (%): one_round         38.7          39.6
+    Table 7                                        Nominal share (%): bias_only         39.4          40.7
+    Table 7                                             Nominal share (%): dmva         43.3          51.7
+    Table 7                                           Deflated share (%): uncal         61.3          63.0
+    Table 7                                             Deflated share (%): cal         25.6          32.5
+    Table 7                                           Deflated share (%): probe         21.7          29.6
+    Table 7                                       Deflated share (%): one_round         22.8          34.5
+    Table 7                                       Deflated share (%): bias_only         23.3          35.7
+    Table 7                                            Deflated share (%): dmva         25.0          27.3
+    Table 7                                      Nominal: DMVA minus probe (pp)         -0.1           9.8
+    Table 7                                     Deflated: DMVA minus probe (pp)          3.3          -2.4
+    Table 8                                    All units, regional: d below tau            7            38
+    Table 8                              All units, regional: exceeded (of 111)            2    6 (of 113)
+    Table 8                                       All units, regional: released            0             0
+    Table 8                                       All units, national: released            0             0
+    Table 8                                           All units, none: released            0             0
+    Table 8                                          Active, regional: released            1             2
+    Table 8                                          Active, national: released            2             0
+    Table 8                                              Active, none: released            2             0
+    Table 9                            Nominal: Release / O2 / O3-O4 unit-dates 30 / 57 / 30  29 / 70 / 18
+    Table 9                           Deflated: Release / O2 / O3-O4 unit-dates 32 / 59 / 26  33 / 70 / 14
+  Table S18                                           Difference: Reference run         -0.1           9.8
+  Table S18                 Difference: No source sales within 10 km of the hub          6.2           5.9
+  Table S18                                     Difference: No business density          7.1          13.9
+  Table S18                    Difference: No city, district or hub identifiers         -1.4           3.7
+  Table S18                   Difference: Probe ends 60 days before the cut-off          2.1           5.0
+  Table S18 Difference: Probe at random from the preceding 12 months (one draw)         -3.1          14.1
+
+=== analyses.run_supplementary_tables
+Table S1 written
+Tables S8-S13 written
+

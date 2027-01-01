@@ -1,7 +1,7 @@
 ﻿Path,Control,Check
 Same sale in two units,Each sale belongs to one hub,0 sales
 Same address in source and target unit,None needed after the check,0 addresses occur in two units
-Same record or address in two label roles,At most two labels per address; addresses in P or the validation windows removed from E; overlap checked in B3,0 shared addresses between E and P or V
+Same record or address in two label roles,"At most two labels per address; addresses in P or the validation windows removed from E; overlap of V checked again in B3; overlap of any two roles, including P and E, checked in B1 before any label is read",0 records or addresses shared between E and P or V
 Later source sales in training,Training sales dated before t_0 (outer) or t_0′ (inner),Enforced in the code
 Target labels in Stage A,Inner models exclude h and g; Stage A uses no label of h and none dated from t_0 on,Assertion in the code
 Outcome read before the decision,Label reads logged by role; E opened last,"Independent checker, 0 violations in 20,000 inputs"

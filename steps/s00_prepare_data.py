@@ -1,4 +1,4 @@
-"""Repair and filter the register extract -> data/housing_clean.csv, hubs.csv, cleaning_log.csv; tidy the ridership files."""
+"""Repair and filter the register extract -> data/housing_clean.csv, hubs.csv, cleaning_log.csv."""
 import pandas as pd
 from src.config import *
 from src import data

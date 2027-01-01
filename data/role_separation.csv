@@ -1,0 +1,7 @@
+audits,role_tables,records_P_V,addresses_P_V,records_V_V,addresses_V_V,records_P_E,addresses_P_E,records_V_E,addresses_V_E
+"Audits, default schedule",130,0,0,0,0,0,0,0,0
+"Audits, probe ends 60 days earlier",130,0,0,0,0,0,0,0,0
+"Audits, random probes (20 draws)",2600,0,0,0,0,0,0,0,0
+"Audits, six months of use",130,0,0,0,0,0,0,0,0
+"Stage A, default schedule",130,0,0,0,0,0,0,0,0
+"Stage A, six months of use",182,0,0,0,0,0,0,0,0

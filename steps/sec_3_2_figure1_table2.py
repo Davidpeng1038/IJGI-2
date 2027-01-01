@@ -12,11 +12,11 @@ def figure1():
     box(2, 74, 96, 18, "", "#EAF1FB", BLUE, lw=1.6); box(2, 17, 96, 53, "", "#FCF0EA", ORANGE, lw=1.6)
     ax.text(4, 89.3, r"Stage A   Development audit (source units only; labels dated before $t_0$)", color=BLUE, weight="bold", fontsize=9.8, va="center")
     ax.text(4, 67.3, r"Stage B   Release audit (once per target unit $h$)", color=ORANGE, weight="bold", fontsize=9.8, va="center")
-    A = ["A1  Withhold each\nsource unit in turn;\nrecord its bias", "A2  Withhold pairs;\nimitate Stage B in\n" + r"[$t_0^{\prime}$, $t_0$)", "A3  Select $m_{cal}$;\nestimate $\\sigma_w$, $\\rho_c$ and\ndrift statistic $\\hat{d}$", "A4  Derive $m_{min}$;\nfreeze rules $\\Theta$ and\nthe source model"]
+    A = ["A1  Withhold each\nsource unit in turn;\nrecord its bias", "A2  Withhold pairs;\nimitate Stage B in\n" + r"[$t_0'$, $t_0$)", "A3  Select $m_{cal}$;\nestimate $\\sigma_w$, $\\rho_c$ and\ndrift statistic $\\hat{d}$", "A4  Derive $m_{min}$;\nfreeze rules $\\Theta$ and\nthe source model"]
     for i, t in enumerate(A):
         box(4+23.6*i, 76, 21.2, 10.6, t)
         if i: line([(4+23.6*i-2.4, 81.3), (4+23.6*i, 81.3)])
-    B = [(57, "B1  Assign $P$, $V_1,\\ldots,V_J$ and $E$ by date and address.\n$m_{min}$ defined and $P$ complete?"), (47.6, "B2  Fit $m_{cal}$ on $C_j$; freeze the candidate\nbefore any label of $V_j$ is read"),
+    B = [(57, "B1  Assign $P$, $V_1,\\ldots,V_J$ and $E$ by date and address.\nRoles disjoint? $m_{min}$ defined? $P$ complete?"), (47.6, "B2  Fit $m_{cal}$ on $C_j$; freeze the candidate\nbefore any label of $V_j$ is read"),
          (38.2, "B3  $V_j$ on time, large enough, and disjoint from\n$P$, earlier $V$ and $E$? Then read its labels"), (28.8, "B4  $U_j \\leq \\tau$, gate $Q$ and gate $S$ all met?"), (19.4, "B5  Last round, or improvement below $\\varepsilon$?")]
     for i, (y, t) in enumerate(B):
         box(25, y, 47, 6.8, t)
@@ -24,7 +24,7 @@ def figure1():
     line([(65, 74), (65, 63.8)]); lab(66, 72, r"frozen $\Theta$")
     for y, t in ((55.7, "yes"), (36.9, "yes"), (27.5, "no")): lab(49.4, y, t)
     box(79, 36.6, 16.5, 10, "Observe\n+ reason code", K, K, "white", 9, bold=True); box(5, 28.5, 13, 7.2, "Release", BLUE, BLUE, "white", 10, bold=True)
-    line([(72, 60.4), (87, 46.6)]); lab(81, 55.2, "no (O1, O2)"); line([(72, 41.6), (79, 41.6)]); lab(75.5, 43.3, "no", ha="center"); lab(75.5, 39.6, "O2, O5", ha="center")
+    line([(72, 60.4), (87, 46.6)]); lab(80.8, 55.2, "no (O1, O2, O5)"); line([(72, 41.6), (79, 41.6)]); lab(75.5, 43.3, "no", ha="center"); lab(75.5, 39.6, "O2, O5", ha="center")
     line([(72, 22.8), (87, 36.6)]); lab(80.5, 27, "yes (O3, O4)"); line([(25, 32.2), (18, 32.2)]); lab(20, 33.9, "yes", ha="center")
     line([(25, 22.8), (22, 22.8), (22, 51), (25, 51)], BLUE); lab(4, 44.2, "no: $V_j$ joins\n$C_{j+1}$ and is\nnever reused\nfor validation", BLUE)
     box(23, 4, 51, 7.5, "After every decision is logged: open $E$;\nreport bias, miscalibrated releases and coverage", "#EFEFEF")
