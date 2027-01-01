@@ -1,9 +1,0 @@
-﻿Setting,Rate,Bound
-"Known standard error, overprediction",0.049,0.050
-"Known standard error, underprediction",0.049,0.050
-"Estimated standard error, t quantile",0.049,0.050
-"Estimated standard error, normal quantile",0.053,none
-"30 labels, sigma_w = 0.12, t quantile",0.049,0.050
-"30 labels, sigma_w = 0.12, normal quantile",0.061,none
-"Bound exceeded with probability 0.10, same in all rounds, normal quantile",0.147,0.150
-"Bound exceeded with probability 0.10, independent rounds, normal quantile",0.309,0.321
